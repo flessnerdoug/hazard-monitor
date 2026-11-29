@@ -1,6 +1,81 @@
 {
  "items": [
   {
+   "id": "d90eb4ed5db5",
+   "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+   "source": "ScienceDaily",
+   "kind": "news",
+   "published": "2026-11-29T04:15:58Z",
+   "summary": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago.",
+   "topics": [],
+   "first_seen": "2026-11-29T18:58:38Z"
+  },
+  {
+   "id": "49ed462d15f6",
+   "title": "SWOT's High‐Resolution Observations Reveal Smaller, Stronger Eddies Across Multiple Ocean Regions",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL123665?af=R",
+   "source": "Geophysical Research Letters",
+   "kind": "research",
+   "published": "2026-11-28T15:12:30Z",
+   "summary": "",
+   "topics": [
+    "Oceans & Sea Level"
+   ],
+   "first_seen": "2026-11-29T18:58:38Z"
+  },
+  {
+   "id": "ec9da1bceda6",
+   "title": "Apparent Land‐Atmosphere Coupling Depends More on Soil Moisture Depth Than on Timescale",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126735?af=R",
+   "source": "Geophysical Research Letters",
+   "kind": "research",
+   "published": "2026-11-28T15:10:35Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-11-29T18:58:38Z"
+  },
+  {
+   "id": "db634eba8b3a",
+   "title": "Sedimentary Evidence for Flood‐Driven Sediment Delivery From the Greenland Ice Sheet to Disko Bay Fjords",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025GL120784?af=R",
+   "source": "Geophysical Research Letters",
+   "kind": "research",
+   "published": "2026-11-28T15:09:41Z",
+   "summary": "",
+   "topics": [
+    "Rain & Flooding",
+    "Ice & Polar"
+   ],
+   "first_seen": "2026-11-29T18:58:38Z"
+  },
+  {
+   "id": "0ef0e621e5dc",
+   "title": "Topographic Confinement in the Western Pacific Creates a Vertical Conduit for Deep‐Ocean Oxygen and PMOC Closure",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125195?af=R",
+   "source": "Geophysical Research Letters",
+   "kind": "research",
+   "published": "2026-11-28T15:01:50Z",
+   "summary": "",
+   "topics": [
+    "Oceans & Sea Level"
+   ],
+   "first_seen": "2026-11-29T18:58:38Z"
+  },
+  {
+   "id": "156b2c899c1d",
+   "title": "Even in Low‐Accumulation Dronning Maud Land, Antarctica, Stable Water Isotopes Record Interannual Temperature Variability",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL123309?af=R",
+   "source": "Geophysical Research Letters",
+   "kind": "research",
+   "published": "2026-11-28T11:45:52Z",
+   "summary": "",
+   "topics": [
+    "Ice & Polar"
+   ],
+   "first_seen": "2026-11-29T18:58:38Z"
+  },
+  {
    "id": "8a58437467cc",
    "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
    "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
@@ -31,7 +106,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2327-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-27T21:24:03Z",
+   "published": "2026-11-27T21:07:59Z",
    "summary": "",
    "topics": [
     "Heat"
@@ -402,7 +477,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2305-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-26T21:24:03Z",
+   "published": "2026-11-26T21:07:59Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-26T19:56:58Z"
@@ -1172,7 +1247,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2267-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-23T21:24:03Z",
+   "published": "2026-11-23T21:07:59Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-23T22:24:30Z"
@@ -1183,7 +1258,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2277-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-23T21:24:03Z",
+   "published": "2026-11-23T21:07:59Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-23T22:24:30Z"
@@ -3704,7 +3779,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2251-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-12T21:24:03Z",
+   "published": "2026-11-12T21:07:59Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-12T18:40:19Z"
@@ -4653,12 +4728,25 @@
    "first_seen": "2026-11-10T18:25:21Z"
   },
   {
+   "id": "01abd2465b63",
+   "title": "Researchers develop AI tool to improve crisis communication",
+   "url": "https://phys.org/news/2026-11-ai-tool-crisis-communication.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-11-09T21:20:13Z",
+   "summary": "During a disaster, emergency managers need quick, reliable data to make decisions, but the vast and changing stream of information that emerges during a crisis can make it difficult to distinguish facts from noise.",
+   "topics": [
+    "Forecasting & AI"
+   ],
+   "first_seen": "2026-11-10T18:25:21Z"
+  },
+  {
    "id": "f5ede06deac3",
    "title": "TurboMeter: an attribution framework for aviation turbulence events in a changing climate",
    "url": "https://doi.org/10.5194/wcd-7-2229-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-09T21:24:03Z",
+   "published": "2026-11-09T21:07:59Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-09T21:15:19Z"
@@ -4669,7 +4757,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2213-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-09T21:24:03Z",
+   "published": "2026-11-09T21:07:59Z",
    "summary": "",
    "topics": [
     "Ice & Polar"
@@ -4682,25 +4770,12 @@
    "url": "https://doi.org/10.5194/wcd-7-2193-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-09T21:24:03Z",
+   "published": "2026-11-09T21:07:59Z",
    "summary": "",
    "topics": [
     "Rain & Flooding"
    ],
    "first_seen": "2026-11-09T21:15:19Z"
-  },
-  {
-   "id": "01abd2465b63",
-   "title": "Researchers develop AI tool to improve crisis communication",
-   "url": "https://phys.org/news/2026-11-ai-tool-crisis-communication.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-11-09T21:20:13Z",
-   "summary": "During a disaster, emergency managers need quick, reliable data to make decisions, but the vast and changing stream of information that emerges during a crisis can make it difficult to distinguish facts from noise.",
-   "topics": [
-    "Forecasting & AI"
-   ],
-   "first_seen": "2026-11-10T18:25:21Z"
   },
   {
    "id": "2e7ea8a401df",
@@ -5015,17 +5090,6 @@
    "first_seen": "2026-11-07T16:42:47Z"
   },
   {
-   "id": "e76274d980c3",
-   "title": "The moisture mode-to-gravity wave spectrum as a framework to define tropical weather systems",
-   "url": "https://doi.org/10.5194/wcd-7-2171-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-11-06T21:24:03Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-11-06T17:47:45Z"
-  },
-  {
    "id": "0a067274b7b9",
    "title": "New method measures microplastics in the air using an uncrewed aerial system",
    "url": "https://phys.org/news/2026-11-method-microplastics-air-uncrewed-aerial.html",
@@ -5037,6 +5101,17 @@
     "Ice & Polar"
    ],
    "first_seen": "2026-11-07T16:42:47Z"
+  },
+  {
+   "id": "e76274d980c3",
+   "title": "The moisture mode-to-gravity wave spectrum as a framework to define tropical weather systems",
+   "url": "https://doi.org/10.5194/wcd-7-2171-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-11-06T21:07:59Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-11-06T17:47:45Z"
   },
   {
    "id": "3255a35e8610",
@@ -5421,7 +5496,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2133-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-05T21:24:03Z",
+   "published": "2026-11-05T21:07:59Z",
    "summary": "",
    "topics": [
     "Severe Storms",
@@ -5435,7 +5510,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2155-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-05T21:24:03Z",
+   "published": "2026-11-05T21:07:59Z",
    "summary": "",
    "topics": [
     "Oceans & Sea Level"
@@ -6806,7 +6881,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2107-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-10-30T21:24:03Z",
+   "published": "2026-10-30T21:07:59Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-10-30T16:55:19Z"
@@ -7088,7 +7163,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2087-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-10-29T21:24:03Z",
+   "published": "2026-10-29T21:07:59Z",
    "summary": "",
    "topics": [
     "Hurricanes & Tropical"
@@ -9392,7 +9467,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2065-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-10-20T20:24:03Z",
+   "published": "2026-10-20T20:07:59Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-10-21T01:46:18Z"
@@ -10837,7 +10912,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2015-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-10-14T20:24:03Z",
+   "published": "2026-10-14T20:07:59Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-10-21T01:46:18Z"
@@ -10848,7 +10923,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2043-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-10-14T20:24:03Z",
+   "published": "2026-10-14T20:07:59Z",
    "summary": "",
    "topics": [
     "Hurricanes & Tropical",
@@ -11005,7 +11080,7 @@
    "url": "https://doi.org/10.5194/wcd-7-1995-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-10-13T20:24:03Z",
+   "published": "2026-10-13T20:07:59Z",
    "summary": "",
    "topics": [
     "Air Quality"
@@ -11018,7 +11093,7 @@
    "url": "https://doi.org/10.5194/wcd-7-1977-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-10-13T20:24:03Z",
+   "published": "2026-10-13T20:07:59Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-10-21T01:46:18Z"
@@ -11571,7 +11646,7 @@
    "url": "https://doi.org/10.5194/wcd-7-1951-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-10-06T20:24:03Z",
+   "published": "2026-10-06T20:07:59Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-10-21T01:46:18Z"
@@ -11778,7 +11853,7 @@
    "url": "https://doi.org/10.5194/wcd-7-1919-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-09-30T20:24:03Z",
+   "published": "2026-09-30T20:07:59Z",
    "summary": "",
    "topics": [
     "Heat"
@@ -11961,19 +12036,6 @@
    "summary": "An area of Amazon forest roughly the size of the US state of New Jersey has remained standing due to… The post Analysis: Lula presidency saved at least 20,000km2 of Brazilian Amazon since 2022 appeared first on Carbon Brief .",
    "topics": [
     "Emissions & Policy"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "af81695fb777",
-   "title": "1.7-billion-year-old fossils reveal a crucial clue to the rise of complex life",
-   "url": "https://www.sciencedaily.com/releases/2026/09/260925005447.htm",
-   "source": "ScienceDaily",
-   "kind": "news",
-   "published": "2026-09-27T11:55:50Z",
-   "summary": "Scientists studying ancient Australian rocks uncovered more than 12,000 fossils from some of the oldest known eukaryotes on Earth. These early complex cells lived in settings ranging from coastal mudflats to the open sea, but only where oxygen was available.",
-   "topics": [
-    "Oceans & Sea Level"
    ],
    "first_seen": "2026-10-21T01:46:18Z"
   }
