@@ -1,17 +1,495 @@
 {
  "items": [
   {
+   "id": "f2c1100c9c0a",
+   "title": "Satellite images can reveal the recovery of degraded areas",
+   "url": "https://phys.org/news/2026-12-satellite-images-reveal-recovery-degraded.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-03T13:00:02Z",
+   "summary": "Forest regeneration takes time and patience. On the ground, the return of plant life begins subtly: a seed that overcomes dry soil, a native tree sprout reaching for the sun and young foliage returning to cover soil where there was once only degraded pasture or farmland.",
+   "topics": [
+    "Forecasting & AI"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "5ba9936321b5",
+   "title": "Cocoa agroforestry systems store 20% more carbon in the soil, study finds",
+   "url": "https://phys.org/news/2026-12-cocoa-agroforestry-carbon-soil.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-03T12:40:03Z",
+   "summary": "Soils where cocoa is grown alongside other trees stored approximately 20% more carbon than those used exclusively for cocoa cultivation.",
+   "topics": [
+    "Emissions & Policy"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "7de4c8eb9822",
+   "title": "Warm winters prompt Nebraska park to switch to synthetic ice skating rink",
+   "url": "https://yaleclimateconnections.org/2026/12/warm-winters-prompt-nebraska-park-to-switch-to-synthetic-ice-skating-rink/",
+   "source": "Yale Climate Connections",
+   "kind": "news",
+   "published": "2026-12-03T11:59:00Z",
+   "summary": "The Eugene T. Mahoney State Park installed a plastic skating surface.",
+   "topics": [],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "3f590f06a2dc",
+   "title": "Analysis of systematic biases in equatorial resolved and parameterized wave forcing of the quasi-biennial oscillation in a multi-model ensemble",
+   "url": "https://doi.org/10.5194/wcd-7-2375-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-12-03T10:31:53Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "588bc768e11c",
+   "title": "Hong Kong logs hottest December day on record",
+   "url": "https://phys.org/news/2026-12-hong-kong-hottest-december-day.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-03T10:20:01Z",
+   "summary": "On Thursday, Hong Kong logged its hottest December day since records began over a century ago, the city's meteorological agency said. The city also witnessed its warmest autumn.",
+   "topics": [
+    "Heat"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "89e1db3339c8",
+   "title": "'Crazy' November record heat was so far above normal that it hit levels not expected until the 2030s",
+   "url": "https://phys.org/news/2026-12-crazy-november-2030s.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-03T09:57:38Z",
+   "summary": "Earth's average temperature for November spiked so far above normal that it not only shattered a record—it soared to a level of warmth many climate models didn't expect for seven or eight more years, according to data published Wednesday.",
+   "topics": [
+    "Heat"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "e9c760a96dbc",
+   "title": "Q&A: Cities need living soils",
+   "url": "https://phys.org/news/2026-12-qa-cities-soils.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-03T03:20:02Z",
+   "summary": "A key part of urban climate adaptation lies beneath our feet: living soils absorb rainwater and support plants that provide shade and cool their surroundings.",
+   "topics": [],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "76a97f5a98d6",
+   "title": "Satellite measures floodwater heights in Australian wetlands to within ten centimeters",
+   "url": "https://phys.org/news/2026-12-satellite-floodwater-heights-australian-wetlands.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-03T02:20:01Z",
+   "summary": "Researchers from The Australian National University (ANU) have used new satellite technology to measure water levels in Australia's rivers and wetlands with an accuracy of better than 10 centimeters (4 inches), providing unprecedented insight into how water moves through the country's remote…",
+   "topics": [
+    "Rain & Flooding",
+    "Forecasting & AI"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "a5ce1ab0acb3",
+   "title": "Vanishing sea ice threatens Southern Ocean isopod species diversity",
+   "url": "https://phys.org/news/2026-12-sea-ice-threatens-southern-ocean.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-03T01:40:01Z",
+   "summary": "An international team led by Senckenberg researchers Dr. Angelika Brandt and Dr. Davide Di Franco has investigated how the decline in Antarctic sea ice could affect the extraordinary diversity of rare deep-sea isopods.",
+   "topics": [
+    "Ice & Polar",
+    "Oceans & Sea Level"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "81ca671526a9",
+   "title": "UV LIDAR for continuous wind and temperature measurements in the middle atmosphere",
+   "url": "https://phys.org/news/2026-12-uv-lidar-temperature-middle-atmosphere.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-03T00:40:09Z",
+   "summary": "Weather forecasts and climate simulations place different demands on measurement data. Weather models need current data to capture the state of the atmosphere as accurately as possible.",
+   "topics": [
+    "Forecasting & AI"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "3a1022860f90",
+   "title": "Hot weather increases bear conflicts in British Columbia, Canada, study finds",
+   "url": "https://phys.org/news/2026-12-hot-weather-conflicts-british-columbia.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-02T23:20:08Z",
+   "summary": "A study of nearly 74,000 wildlife reports finds that unusually hot weather increases conflict with bears in British Columbia, while hunting and predator culling are not linked to fewer conflicts.",
+   "topics": [],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "27c3c5211ee7",
+   "title": "NASA data capture El Niño's Kelvin waves off California coastline",
+   "url": "https://phys.org/news/2026-12-nasa-capture-el-nio-kelvin.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-02T23:10:01Z",
+   "summary": "El Niño's impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide flooding.",
+   "topics": [
+    "Rain & Flooding",
+    "Oceans & Sea Level",
+    "El Niño & La Niña"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "d1ac38120890",
+   "title": "What 22 years of elephant seal tracking can tell us about the spread of bird flu",
+   "url": "https://phys.org/news/2026-12-years-elephant-tracking-bird-flu.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-02T23:00:01Z",
+   "summary": "Southern elephant seals spend about 85% of their lives at sea and can swim thousands of kilometers across the Southern Ocean on a single feeding trip. When highly pathogenic H5N1 bird flu began killing seals across the region, those journeys took on new significance.",
+   "topics": [
+    "Oceans & Sea Level"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "d52f6fcafbe3",
+   "title": "Shifting ocean fronts shape where squid gather along the Mid-Atlantic shelfbreak",
+   "url": "https://phys.org/news/2026-12-shifting-ocean-fronts-squid-mid.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-02T20:00:08Z",
+   "summary": "Shortfin squid aggregations are closely linked to changing ocean conditions along the Mid-Atlantic shelfbreak, according to a new study from Woods Hole Oceanographic Institution (WHOI).",
+   "topics": [
+    "Oceans & Sea Level"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "1bbfacc7d8e2",
+   "title": "The global ocean is deoxygenating. Why are some tropical waters doing the opposite?",
+   "url": "https://phys.org/news/2026-12-global-ocean-deoxygenating-tropical.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-02T19:40:01Z",
+   "summary": "The changing chemical balance of the ocean is a major consequence of human-driven climate change. Two factors have been particularly concerning: acidification, as more carbon dioxide from pollution produces carbonic acid, and deoxygenation, particularly in upper levels of the ocean.",
+   "topics": [
+    "Oceans & Sea Level",
+    "Emissions & Policy"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "6242642fdaaa",
+   "title": "Methane emissions isotope shift may originate from microbial sources in high northern latitudes",
+   "url": "https://phys.org/news/2026-12-methane-emissions-isotope-shift-microbial.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-02T19:30:01Z",
+   "summary": "Around 2007, a new trend began for methane emissions. A recent study, published in the Proceedings of the National Academy of Sciences, delves further into the changes behind that shift.",
+   "topics": [
+    "Emissions & Policy"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "d26ff2ac5ce8",
+   "title": "How much plastic is in the mud? New AI method reveals the Schlei's microplastic legacy",
+   "url": "https://phys.org/news/2026-12-plastic-mud-ai-method-reveals.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-02T19:20:09Z",
+   "summary": "Microplastics accumulate at the bottom of water bodies, but mapping their distribution across large areas is difficult. A research team led by Matthias Labrenz from the Leibniz Institute for Baltic Sea Research Warnemünde (IOW) has now developed a method that uses machine learning to create…",
+   "topics": [
+    "Forecasting & AI"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "88571b623509",
+   "title": "More than 4,000 species could face record-breaking heat during upcoming El Niño",
+   "url": "https://phys.org/news/2026-12-species-upcoming-el-nio.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-02T17:40:04Z",
+   "summary": "More than 4,000 vertebrate species worldwide could face unprecedented temperatures over the coming months as a result of a new and intense El Niño event. This is according to an early warning system developed by an international team that includes the University at Buffalo.",
+   "topics": [
+    "Heat",
+    "El Niño & La Niña"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "4dc4c01bbe5d",
+   "title": "Energetic Constraints Unify the Land-Sea Contrasts and ITCZ Paradigms of Monsoons and Explain Interannual Monsoon Variability",
+   "url": "https://doi.org/10.1175/jcli-d-26-0011.1",
+   "source": "Journal of Climate",
+   "kind": "research",
+   "published": "2026-12-02T17:27:51Z",
+   "summary": "Monsoons are historically understood as driven by land-sea temperature contrasts. Modern studies, however, link monsoons to seasonal migrations of the inter-tropical convergence zone (ITCZ) – a band of intense precipitation that lies along the rising limb of the tropical overturning circulation.",
+   "topics": [
+    "Rain & Flooding"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "5a4614ade9b6",
+   "title": "Test NOAA News Item",
+   "url": "https://www.noaa.gov/news/test-noaa-news-item",
+   "source": "NOAA News",
+   "kind": "news",
+   "published": "2026-12-02T16:45:23Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "ec85bfc4d1a6",
+   "title": "How the oceans helped lower atmospheric CO₂ during the last ice age",
+   "url": "https://phys.org/news/2026-12-oceans-atmospheric-ice-age.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-02T16:40:06Z",
+   "summary": "Between approximately 130,000 and 21,000 years ago, as Earth transitioned from a relatively warm period into the Last Glacial Maximum—the coldest peak of the last ice age—atmospheric carbon dioxide (CO₂) concentrations declined substantially.",
+   "topics": [
+    "Oceans & Sea Level",
+    "Emissions & Policy"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "6ddecac646bd",
+   "title": "Warmer oceans and wetter monsoon",
+   "url": "https://doi.org/10.1038/s41558-026-02840-5",
+   "source": "Nature Climate Change",
+   "kind": "research",
+   "published": "2026-12-02T16:03:18Z",
+   "summary": "",
+   "topics": [
+    "Rain & Flooding",
+    "Oceans & Sea Level"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "45852a9bf204",
+   "title": "Global vulnerability of Indigenous children",
+   "url": "https://doi.org/10.1038/s41558-026-02838-z",
+   "source": "Nature Climate Change",
+   "kind": "research",
+   "published": "2026-12-02T16:03:13Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "78ee9807bc9b",
+   "title": "Carbon technology’s scalable deployment",
+   "url": "https://doi.org/10.1038/s41558-026-02839-y",
+   "source": "Nature Climate Change",
+   "kind": "research",
+   "published": "2026-12-02T16:03:13Z",
+   "summary": "",
+   "topics": [
+    "Emissions & Policy"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "c2b57363516a",
+   "title": "Plant and microbial contributions to soil carbon",
+   "url": "https://doi.org/10.1038/s41558-026-02837-0",
+   "source": "Nature Climate Change",
+   "kind": "research",
+   "published": "2026-12-02T16:03:07Z",
+   "summary": "",
+   "topics": [
+    "Emissions & Policy"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "d425c6bb4963",
+   "title": "Beneath thawing permafrost surface, microbial communities resist change",
+   "url": "https://phys.org/news/2026-12-beneath-permafrost-surface-microbial-communities.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-02T16:00:12Z",
+   "summary": "A stretch of permafrost in Sweden, located at the southern edge of the Arctic, has been deemed by scientists a \"sentinel\" for ecosystems that are changing as the climate warms.",
+   "topics": [
+    "Ice & Polar"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "03ebb5da23fa",
+   "title": "How Astronomical Cycles can Exacerbate El Niño Impacts",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127813?af=R",
+   "source": "Geophysical Research Letters",
+   "kind": "research",
+   "published": "2026-12-02T15:55:06Z",
+   "summary": "",
+   "topics": [
+    "El Niño & La Niña"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "e40c8492ff6f",
+   "title": "Extreme Wildfire‐Related CO Anomalies in Southeast Australia Linked to Indian Ocean Dipole Variability",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL123869?af=R",
+   "source": "Geophysical Research Letters",
+   "kind": "research",
+   "published": "2026-12-02T15:44:11Z",
+   "summary": "",
+   "topics": [
+    "Wildfire & Smoke",
+    "Oceans & Sea Level"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "99c60b4c9b69",
+   "title": "Three‐Dimensional Hydrothermal Circulation in Subducting Oceanic Crust: Implications for the Nankai Trough, Southwest Japan",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124955?af=R",
+   "source": "Geophysical Research Letters",
+   "kind": "research",
+   "published": "2026-12-02T15:41:00Z",
+   "summary": "",
+   "topics": [
+    "Oceans & Sea Level"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "9573fc15bcdf",
+   "title": "Online food and shopping orders surge when it's boiling hot. But delivery workers pay the price",
+   "url": "https://phys.org/news/2026-12-online-food-surge-hot-delivery.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-02T15:40:16Z",
+   "summary": "The last decade has been the hottest on record, with the rate of global warming increasing in the last three years. This worrying trend, driven by the world's persistent reliance on fossil fuels, has increased the frequency of \"never-before-seen hot weather\" worldwide.",
+   "topics": [
+    "Heat",
+    "Emissions & Policy"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "7ca0f1419868",
+   "title": "EDU-Cloudroots: Exchanging fundamental biosphere-atmospheric research with elementary schools in remote Amazon communities",
+   "url": "https://doi.org/10.1175/bams-d-24-0317.1",
+   "source": "Bulletin of the AMS",
+   "kind": "research",
+   "published": "2026-12-02T15:38:58Z",
+   "summary": "Fundamental research on biosphere–atmosphere interactions is essential for understanding the future of the Amazon rainforest under climate change.",
+   "topics": [],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "89bb527fc7e7",
+   "title": "Strong Ku‐band Altimetric Backscatter From Above the Waterline After Flooding on Antarctic Sea Ice",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126356?af=R",
+   "source": "Geophysical Research Letters",
+   "kind": "research",
+   "published": "2026-12-02T15:15:15Z",
+   "summary": "",
+   "topics": [
+    "Rain & Flooding",
+    "Ice & Polar"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "4c71465ff922",
+   "title": "Where cities flood isn't always where the rain falls",
+   "url": "https://phys.org/news/2026-12-cities-isnt-falls.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-02T14:40:02Z",
+   "summary": "The most dangerous floodwater you experience may come from a storm you never saw.",
+   "topics": [
+    "Rain & Flooding"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "c641212426db",
+   "title": "Wildfire pollution from overseas can significantly affect UK air quality",
+   "url": "https://phys.org/news/2026-12-wildfire-pollution-overseas-significantly-affect.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-02T14:00:01Z",
+   "summary": "Wildfire smoke can travel thousands of miles across national borders, making a significant contribution to air pollution in parts of the U.K., new research has found.",
+   "topics": [
+    "Wildfire & Smoke",
+    "Air Quality"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "8e69ff21b851",
+   "title": "How the physics of slope failure helps AI forecast instability at new sites",
+   "url": "https://phys.org/news/2026-12-physics-slope-failure-ai-instability.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-02T13:20:02Z",
+   "summary": "Researchers have developed an artificial intelligence (AI) framework designed to improve landslide early warning systems and help communities prepare for landslides in some of the world's most vulnerable mountain regions.",
+   "topics": [
+    "Forecasting & AI"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
+   "id": "56a61af63592",
+   "title": "New online tool tracks rising electricity prices across the U.S.",
+   "url": "https://yaleclimateconnections.org/2026/12/new-online-tool-tracks-rising-electricity-prices-across-the-u-s/",
+   "source": "Yale Climate Connections",
+   "kind": "news",
+   "published": "2026-12-02T11:59:00Z",
+   "summary": "The Electricity Price Hub lets users examine how power bills have changed in their state, ZIP code, or utility territory since 2020.",
+   "topics": [],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
    "id": "33f06325e9f9",
    "title": "Past and future evolution of cut-off-low-associated extreme precipitation in Europe",
    "url": "https://doi.org/10.5194/wcd-7-2355-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-02T07:46:28Z",
+   "published": "2026-12-02T10:31:53Z",
    "summary": "",
    "topics": [
     "Rain & Flooding"
    ],
    "first_seen": "2026-12-02T08:25:29Z"
+  },
+  {
+   "id": "dff9a067793c",
+   "title": "Climate change and irrigation are 'supercharging' flood hazards in one of the world's largest river basins",
+   "url": "https://phys.org/news/2026-12-climate-irrigation-supercharging-hazards-world.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-02T09:00:01Z",
+   "summary": "A combination of climate change and expansion of irrigated agriculture has preconditioned the Indus Basin for more frequent and extreme flooding, new research shows.",
+   "topics": [
+    "Rain & Flooding",
+    "Health & Society"
+   ],
+   "first_seen": "2026-12-03T13:04:54Z"
   },
   {
    "id": "d24f9e2eed03",
@@ -1006,6 +1484,19 @@
    "first_seen": "2026-11-27T19:45:59Z"
   },
   {
+   "id": "d57430877676",
+   "title": "Intermodel differences in seasonal and regional CMIP6 divergent atmospheric heat transport",
+   "url": "https://doi.org/10.5194/wcd-7-2327-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-11-27T10:31:53Z",
+   "summary": "",
+   "topics": [
+    "Heat"
+   ],
+   "first_seen": "2026-11-27T19:45:59Z"
+  },
+  {
    "id": "21cb521390f3",
    "title": "Atmospheric Quasi‐Biweekly Oscillations Induce Marine Heatwaves in the Taiwan Strait",
    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127379?af=R",
@@ -1052,19 +1543,6 @@
    "published": "2026-11-27T10:03:30Z",
    "summary": "",
    "topics": [],
-   "first_seen": "2026-11-27T19:45:59Z"
-  },
-  {
-   "id": "d57430877676",
-   "title": "Intermodel differences in seasonal and regional CMIP6 divergent atmospheric heat transport",
-   "url": "https://doi.org/10.5194/wcd-7-2327-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-11-27T07:46:28Z",
-   "summary": "",
-   "topics": [
-    "Heat"
-   ],
    "first_seen": "2026-11-27T19:45:59Z"
   },
   {
@@ -1146,6 +1624,17 @@
    "first_seen": "2026-11-26T19:56:58Z"
   },
   {
+   "id": "92bbbc64d5d2",
+   "title": "Biased MJO causing a lack of QBO–MJO connection in multi-model simulations with a nudged QBO",
+   "url": "https://doi.org/10.5194/wcd-7-2305-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-11-26T10:31:53Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-11-26T19:56:58Z"
+  },
+  {
    "id": "95f3a27273fe",
    "title": "Wildfires raze homes, displace wildlife on Australian island",
    "url": "https://phys.org/news/2026-11-wildfires-raze-homes-displace-wildlife.html",
@@ -1156,17 +1645,6 @@
    "topics": [
     "Wildfire & Smoke"
    ],
-   "first_seen": "2026-11-26T19:56:58Z"
-  },
-  {
-   "id": "92bbbc64d5d2",
-   "title": "Biased MJO causing a lack of QBO–MJO connection in multi-model simulations with a nudged QBO",
-   "url": "https://doi.org/10.5194/wcd-7-2305-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-11-26T07:46:28Z",
-   "summary": "",
-   "topics": [],
    "first_seen": "2026-11-26T19:56:58Z"
   },
   {
@@ -2161,25 +2639,12 @@
    "first_seen": "2026-11-24T20:58:10Z"
   },
   {
-   "id": "f64182916e48",
-   "title": "UK digging new reservoirs to fight persistent droughts",
-   "url": "https://phys.org/news/2026-11-uk-reservoirs-persistent-droughts.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-11-23T10:20:13Z",
-   "summary": "Britain has long had a reputation for rain. But as it adapts to a warmer, drier climate, the U.K. is racing to complete a huge new reservoir, its first in over three decades.",
-   "topics": [
-    "Drought & Water"
-   ],
-   "first_seen": "2026-11-23T22:24:30Z"
-  },
-  {
    "id": "0c199cd1d185",
    "title": "A new simple and accurate measure of baroclinicity in the North Atlantic storm track",
    "url": "https://doi.org/10.5194/wcd-7-2267-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-23T07:46:28Z",
+   "published": "2026-11-23T10:31:53Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-23T22:24:30Z"
@@ -2190,9 +2655,22 @@
    "url": "https://doi.org/10.5194/wcd-7-2277-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-23T07:46:28Z",
+   "published": "2026-11-23T10:31:53Z",
    "summary": "",
    "topics": [],
+   "first_seen": "2026-11-23T22:24:30Z"
+  },
+  {
+   "id": "f64182916e48",
+   "title": "UK digging new reservoirs to fight persistent droughts",
+   "url": "https://phys.org/news/2026-11-uk-reservoirs-persistent-droughts.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-11-23T10:20:13Z",
+   "summary": "Britain has long had a reputation for rain. But as it adapts to a warmer, drier climate, the U.K. is racing to complete a huge new reservoir, its first in over three decades.",
+   "topics": [
+    "Drought & Water"
+   ],
    "first_seen": "2026-11-23T22:24:30Z"
   },
   {
@@ -4561,7 +5039,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2251-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-12T07:46:28Z",
+   "published": "2026-11-12T10:31:53Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-12T18:40:19Z"
@@ -5531,6 +6009,43 @@
    "first_seen": "2026-11-09T21:15:19Z"
   },
   {
+   "id": "f5ede06deac3",
+   "title": "TurboMeter: an attribution framework for aviation turbulence events in a changing climate",
+   "url": "https://doi.org/10.5194/wcd-7-2229-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-11-09T10:31:53Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-11-09T21:15:19Z"
+  },
+  {
+   "id": "93c363655125",
+   "title": "Dynamical precursors to summer temperature extremes on the Antarctic Peninsula",
+   "url": "https://doi.org/10.5194/wcd-7-2213-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-11-09T10:31:53Z",
+   "summary": "",
+   "topics": [
+    "Ice & Polar"
+   ],
+   "first_seen": "2026-11-09T21:15:19Z"
+  },
+  {
+   "id": "d4e700010467",
+   "title": "Understanding the contrasting environments for localised and widespread heavy rainfall in the tropics",
+   "url": "https://doi.org/10.5194/wcd-7-2193-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-11-09T10:31:53Z",
+   "summary": "",
+   "topics": [
+    "Rain & Flooding"
+   ],
+   "first_seen": "2026-11-09T21:15:19Z"
+  },
+  {
    "id": "d7901eef042c",
    "title": "'Burning': Life under the world's dirtiest skies",
    "url": "https://phys.org/news/2026-11-life-world-dirtiest-skies.html",
@@ -5553,43 +6068,6 @@
    "summary": "One of the key expected outcomes from the upcoming COP31 climate summit in Antalya, Turkey, is the launch of a… The post Q&A: What is the Belém-Antalya mechanism for a ‘just transition’? appeared first on Carbon Brief .",
    "topics": [
     "Emissions & Policy"
-   ],
-   "first_seen": "2026-11-09T21:15:19Z"
-  },
-  {
-   "id": "f5ede06deac3",
-   "title": "TurboMeter: an attribution framework for aviation turbulence events in a changing climate",
-   "url": "https://doi.org/10.5194/wcd-7-2229-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-11-09T07:46:28Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-11-09T21:15:19Z"
-  },
-  {
-   "id": "93c363655125",
-   "title": "Dynamical precursors to summer temperature extremes on the Antarctic Peninsula",
-   "url": "https://doi.org/10.5194/wcd-7-2213-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-11-09T07:46:28Z",
-   "summary": "",
-   "topics": [
-    "Ice & Polar"
-   ],
-   "first_seen": "2026-11-09T21:15:19Z"
-  },
-  {
-   "id": "d4e700010467",
-   "title": "Understanding the contrasting environments for localised and widespread heavy rainfall in the tropics",
-   "url": "https://doi.org/10.5194/wcd-7-2193-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-11-09T07:46:28Z",
-   "summary": "",
-   "topics": [
-    "Rain & Flooding"
    ],
    "first_seen": "2026-11-09T21:15:19Z"
   },
@@ -5977,6 +6455,17 @@
    "first_seen": "2026-11-07T16:42:47Z"
   },
   {
+   "id": "e76274d980c3",
+   "title": "The moisture mode-to-gravity wave spectrum as a framework to define tropical weather systems",
+   "url": "https://doi.org/10.5194/wcd-7-2171-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-11-06T10:31:53Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-11-06T17:47:45Z"
+  },
+  {
    "id": "c6f7b9b44886",
    "title": "The Scale Length of Electron Cyclotron Harmonic Wave Power by MMS Satellites",
    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125997?af=R",
@@ -6053,17 +6542,6 @@
     "El Niño & La Niña",
     "Emissions & Policy"
    ],
-   "first_seen": "2026-11-06T17:47:45Z"
-  },
-  {
-   "id": "e76274d980c3",
-   "title": "The moisture mode-to-gravity wave spectrum as a framework to define tropical weather systems",
-   "url": "https://doi.org/10.5194/wcd-7-2171-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-11-06T07:46:28Z",
-   "summary": "",
-   "topics": [],
    "first_seen": "2026-11-06T17:47:45Z"
   },
   {
@@ -6300,6 +6778,33 @@
    "first_seen": "2026-11-05T18:27:58Z"
   },
   {
+   "id": "fc109bd6bc27",
+   "title": "Co-occurrence of atmospheric deserts over Europe with strong positive temperature anomalies, thunderstorms, and dust events",
+   "url": "https://doi.org/10.5194/wcd-7-2133-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-11-05T10:31:53Z",
+   "summary": "",
+   "topics": [
+    "Severe Storms",
+    "Air Quality"
+   ],
+   "first_seen": "2026-11-05T18:27:58Z"
+  },
+  {
+   "id": "a80596971db0",
+   "title": "Boreal autumn to winter North Atlantic atmosphere–ocean coupling in large ensemble climate simulations",
+   "url": "https://doi.org/10.5194/wcd-7-2155-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-11-05T10:31:53Z",
+   "summary": "",
+   "topics": [
+    "Oceans & Sea Level"
+   ],
+   "first_seen": "2026-11-05T18:27:58Z"
+  },
+  {
    "id": "789089d6582b",
    "title": "Mountains Modulate the Response of Precipitation Flashiness to Warming in High‐Resolution Simulations Over the Western US",
    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125264?af=R",
@@ -6322,33 +6827,6 @@
    "summary": "Australia has designated a seabed storage site near its northern coast where a Japanese company plans to store massive amounts of carbon pollution using a technology that has divided climate scientists.",
    "topics": [
     "Emissions & Policy"
-   ],
-   "first_seen": "2026-11-05T18:27:58Z"
-  },
-  {
-   "id": "fc109bd6bc27",
-   "title": "Co-occurrence of atmospheric deserts over Europe with strong positive temperature anomalies, thunderstorms, and dust events",
-   "url": "https://doi.org/10.5194/wcd-7-2133-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-11-05T07:46:28Z",
-   "summary": "",
-   "topics": [
-    "Severe Storms",
-    "Air Quality"
-   ],
-   "first_seen": "2026-11-05T18:27:58Z"
-  },
-  {
-   "id": "a80596971db0",
-   "title": "Boreal autumn to winter North Atlantic atmosphere–ocean coupling in large ensemble climate simulations",
-   "url": "https://doi.org/10.5194/wcd-7-2155-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-11-05T07:46:28Z",
-   "summary": "",
-   "topics": [
-    "Oceans & Sea Level"
    ],
    "first_seen": "2026-11-05T18:27:58Z"
   },
@@ -7677,6 +8155,17 @@
    "first_seen": "2026-10-31T15:56:38Z"
   },
   {
+   "id": "68cdb4b1f734",
+   "title": "Large-scale drivers of compounding hot and dry events in three breadbasket regions",
+   "url": "https://doi.org/10.5194/wcd-7-2107-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-10-30T10:31:53Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-10-30T16:55:19Z"
+  },
+  {
    "id": "722d297baac7",
    "title": "Atmospheric stabilization of the East Antarctic ice sheet under warming",
    "url": "https://doi.org/10.1038/s41558-026-02791-x",
@@ -7701,17 +8190,6 @@
    "topics": [
     "Wildfire & Smoke"
    ],
-   "first_seen": "2026-10-30T16:55:19Z"
-  },
-  {
-   "id": "68cdb4b1f734",
-   "title": "Large-scale drivers of compounding hot and dry events in three breadbasket regions",
-   "url": "https://doi.org/10.5194/wcd-7-2107-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-10-30T07:46:28Z",
-   "summary": "",
-   "topics": [],
    "first_seen": "2026-10-30T16:55:19Z"
   },
   {
@@ -8010,6 +8488,19 @@
    "first_seen": "2026-10-29T17:16:25Z"
   },
   {
+   "id": "bf18ab46b384",
+   "title": "Climate change effects on analogues of contrasting extratropical cyclones over the UK, Ireland and France",
+   "url": "https://doi.org/10.5194/wcd-7-2087-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-10-29T10:31:53Z",
+   "summary": "",
+   "topics": [
+    "Hurricanes & Tropical"
+   ],
+   "first_seen": "2026-10-29T17:16:25Z"
+  },
+  {
    "id": "fbe448bf1ce1",
    "title": "Philippine island fights rising seas with nature, not concrete",
    "url": "https://phys.org/news/2026-10-philippine-island-seas-nature-concrete.html",
@@ -8060,19 +8551,6 @@
    "summary": "China’s exports in 2026 of clean-energy technologies, such as solar panels, batteries and electric vehicles, are on track to cut… The post Analysis: China’s clean-tech exports in 2026 to avoid as much CO2 as Brazil emits in a year appeared first on Carbon Brief .",
    "topics": [
     "Emissions & Policy"
-   ],
-   "first_seen": "2026-10-29T17:16:25Z"
-  },
-  {
-   "id": "bf18ab46b384",
-   "title": "Climate change effects on analogues of contrasting extratropical cyclones over the UK, Ireland and France",
-   "url": "https://doi.org/10.5194/wcd-7-2087-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-10-29T07:46:28Z",
-   "summary": "",
-   "topics": [
-    "Hurricanes & Tropical"
    ],
    "first_seen": "2026-10-29T17:16:25Z"
   },
@@ -10294,6 +10772,17 @@
    "first_seen": "2026-10-21T01:46:18Z"
   },
   {
+   "id": "ad544b6c57fd",
+   "title": "Grid-spacing sensitivity of Rossby wave breaking to mesoscale diabatic processes",
+   "url": "https://doi.org/10.5194/wcd-7-2065-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-10-20T09:31:53Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-10-21T01:46:18Z"
+  },
+  {
    "id": "55499631b755",
    "title": "Targeting high-value uses to unlock the mitigation potential of clean hydrogen",
    "url": "https://doi.org/10.1038/s41558-026-02766-y",
@@ -10313,17 +10802,6 @@
    "source": "Nature Climate Change",
    "kind": "research",
    "published": "2026-10-20T09:02:16Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "ad544b6c57fd",
-   "title": "Grid-spacing sensitivity of Rossby wave breaking to mesoscale diabatic processes",
-   "url": "https://doi.org/10.5194/wcd-7-2065-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-10-20T06:46:28Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-10-21T01:46:18Z"
@@ -11677,7 +12155,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2015-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-10-14T06:46:28Z",
+   "published": "2026-10-14T09:31:53Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-10-21T01:46:18Z"
@@ -11688,7 +12166,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2043-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-10-14T06:46:28Z",
+   "published": "2026-10-14T09:31:53Z",
    "summary": "",
    "topics": [
     "Hurricanes & Tropical",
@@ -11816,7 +12294,7 @@
    "url": "https://doi.org/10.5194/wcd-7-1995-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-10-13T06:46:28Z",
+   "published": "2026-10-13T09:31:53Z",
    "summary": "",
    "topics": [
     "Air Quality"
@@ -11829,7 +12307,7 @@
    "url": "https://doi.org/10.5194/wcd-7-1977-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-10-13T06:46:28Z",
+   "published": "2026-10-13T09:31:53Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-10-21T01:46:18Z"
@@ -12466,95 +12944,6 @@
    "summary": "The Congo Air Boundary (CAB) is a synoptic-scale dryline and convergence zone that is a defining feature of the southern African tropical-edge climate from August to November, playing a central role in both the timing of rainfall onset and projections of regional drying.",
    "topics": [
     "Rain & Flooding"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "bf4616bab8df",
-   "title": "Assessing the plausibility of unprecedented events: a process-based approach applied to month-long heatwaves in Western Europe",
-   "url": "https://doi.org/10.5194/wcd-7-1919-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-09-30T20:53:03Z",
-   "summary": "",
-   "topics": [
-    "Heat"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "13c8aaceafbb",
-   "title": "The interannual variability of the day-night compound hot days in the Yangtze River Basin: dynamic origins and seasonal predictability",
-   "url": "https://doi.org/10.1175/jcli-d-26-0039.1",
-   "source": "Journal of Climate",
-   "kind": "research",
-   "published": "2026-09-30T16:53:30Z",
-   "summary": "Day-night compound hot days (CHDs) poses substantially greater risks to human health, ecosystems, and socioeconomic systems than that heat extremes occurring only during the day or night.",
-   "topics": [
-    "Heat",
-    "Health & Society"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "a6c467989a2f",
-   "title": "Analysis: Wind and solar save UK from gas imports worth £5.9bn during Hormuz crisis",
-   "url": "https://www.carbonbrief.org/analysis-wind-and-solar-save-uk-from-gas-imports-worth-5-9bn-during-hormuz-crisis",
-   "source": "Carbon Brief",
-   "kind": "news",
-   "published": "2026-09-30T14:12:01Z",
-   "summary": "The UK has avoided the need for gas imports worth £5.9bn since the start of the Hormuz crisis as a… The post Analysis: Wind and solar save UK from gas imports worth £5.9bn during Hormuz crisis appeared first on Carbon Brief .",
-   "topics": [
-    "Emissions & Policy"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "2ea01d52f3a8",
-   "title": "AI in Weather and Climate: Emerging Applications, Methods, and Research Directions",
-   "url": "https://doi.org/10.1175/bams-d-26-0310.1",
-   "source": "Bulletin of the AMS",
-   "kind": "research",
-   "published": "2026-09-30T13:44:11Z",
-   "summary": "",
-   "topics": [
-    "Forecasting & AI"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "7e9f1afc23b0",
-   "title": "International Summer School Program on Climate Change and Related Risks: Capacity Building for Advancing Global Climate Governance",
-   "url": "https://doi.org/10.1175/bams-d-26-0309.1",
-   "source": "Bulletin of the AMS",
-   "kind": "research",
-   "published": "2026-09-30T13:44:11Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "4a26e6bd2327",
-   "title": "Olive ridley sea turtles nest in California for the first time",
-   "url": "https://www.noaa.gov/stories/first-ever-olive-ridley-sea-turtle-nested-in-california-ext",
-   "source": "NOAA News",
-   "kind": "news",
-   "published": "2026-09-30T13:21:42Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "9aaca8c74d79",
-   "title": "Ocean heatwaves are hiding months of extra warming",
-   "url": "https://www.sciencedaily.com/releases/2026/09/260928100603.htm",
-   "source": "ScienceDaily",
-   "kind": "news",
-   "published": "2026-09-30T12:15:10Z",
-   "summary": "Marine heatwaves may be only the most intense part of much longer warming events, with elevated temperatures sometimes lingering for months.",
-   "topics": [
-    "Heat",
-    "Oceans & Sea Level"
    ],
    "first_seen": "2026-10-21T01:46:18Z"
   }
