@@ -1,6 +1,349 @@
 {
  "items": [
   {
+   "id": "d86babc502a9",
+   "title": "Irrigating green spaces and saving drinking water",
+   "url": "https://phys.org/news/2026-12-irrigating-green-spaces.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-11T03:40:01Z",
+   "summary": "Increasing the amount of green space in towns and cities is firmly enshrined in the Austrian Strategy for Adaptation to Climate Change.",
+   "topics": [
+    "Health & Society"
+   ],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "38002573f806",
+   "title": "NASA upgrades weather models for weeks, months ahead",
+   "url": "https://phys.org/news/2026-12-nasa-weather-weeks-months.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-11T01:30:01Z",
+   "summary": "With a historically strong El Niño this winter, many people may have questions about their local weather outlook: Will it be rainier than normal in three weeks? How much will it cost to heat my home this year?",
+   "topics": [
+    "Heat",
+    "El Niño & La Niña",
+    "Forecasting & AI"
+   ],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "39efd13c8448",
+   "title": "Wildfires could finally come with a forecast",
+   "url": "https://phys.org/news/2026-12-wildfires.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-11T00:10:01Z",
+   "summary": "After evacuating his home during the Eaton Fire, USC Viterbi researcher Assad Oberai returned to a question his team had been working on for years: Can we predict where a wildfire will spread once it starts?",
+   "topics": [
+    "Wildfire & Smoke",
+    "Forecasting & AI"
+   ],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "8f64e8acbb89",
+   "title": "Detecting pre-collapse seismic signals for Nepal's deadly August flood",
+   "url": "https://phys.org/news/2026-12-pre-collapse-seismic-nepal-deadly.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-10T22:50:02Z",
+   "summary": "About 20 days before a catastrophic rock-ice collapse unleashed a deadly August 2026 flood in Nepal, there were seismic signals that suggested the slope was progressively becoming less stable.",
+   "topics": [
+    "Rain & Flooding"
+   ],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "8cdc77aad7a9",
+   "title": "Turbulence over the Atlantic ITCZ – Is the upper troposphere above doldrums less turbulent?",
+   "url": "https://doi.org/10.5194/wcd-7-2481-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-12-10T22:09:21Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "46004416afbd",
+   "title": "How to diagnose barotropic Rossby wave resonance along a circumglobal jetstream?",
+   "url": "https://doi.org/10.5194/wcd-7-2501-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-12-10T22:09:21Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "7b56d9081db5",
+   "title": "How tsunamis redraw coastlines, rivers and borders",
+   "url": "https://phys.org/news/2026-12-tsunamis-redraw-coastlines-rivers-borders.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-10T21:50:03Z",
+   "summary": "Tsunamis' devastating effects are well known. But in addition to causing massive loss of life and destroying coastal infrastructure, they are also powerful geological forces that can drastically alter the coastal landscape, as they do today and did thousands of years ago.",
+   "topics": [
+    "Oceans & Sea Level",
+    "Health & Society"
+   ],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "b74500a48a53",
+   "title": "Heat waves cause billions in economic damage—much of it out of sight",
+   "url": "https://phys.org/news/2026-12-billions-economic-sight.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-10T20:40:08Z",
+   "summary": "Flooded homes, collapsed bridges and damaged roads provide some of the most dramatic images of extreme weather. But some of the most devastating consequences of climate change are less visible, occurring inside our buildings, across our infrastructure and, increasingly, through the loss of human…",
+   "topics": [
+    "Heat",
+    "Rain & Flooding",
+    "Health & Society"
+   ],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "4d4864ea81a4",
+   "title": "Unprecedented permafrost landslides in the Northwest Territories: New clues to what triggered them",
+   "url": "https://phys.org/news/2026-12-unprecedented-permafrost-landslides-northwest-territories.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-10T19:40:04Z",
+   "summary": "Two massive permafrost landslides in the Northwest Territories have moved whole frozen hillsides—about 20 meters (66 feet) thick and containing more than 22 million cubic meters (780 million cubic feet) of ground—into valleys more than a kilometer (0.6 miles) below, according to new research out of…",
+   "topics": [
+    "Ice & Polar"
+   ],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "22a81429d4e9",
+   "title": "A sustainable systems guide for speeding up solutions to climate change, other global crises",
+   "url": "https://phys.org/news/2026-12-sustainable-solutions-climate-global-crises.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-10T19:00:04Z",
+   "summary": "Greg Keoleian, co-director of the University of Michigan's Center for Sustainable Systems, would be the first to tell you things don't look great. \"We're facing a global crisis that threatens our planet's life-support systems.",
+   "topics": [],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "a4d2b28bf272",
+   "title": "Rising seas could cause a mass exodus from New Jersey’s coast",
+   "url": "https://yaleclimateconnections.org/2026/12/rising-seas-could-cause-a-mass-exodus-from-new-jerseys-coast/",
+   "source": "Yale Climate Connections",
+   "kind": "news",
+   "published": "2026-12-10T18:37:11Z",
+   "summary": "Two coastal counties could lose a third of their population by 2055 as flooding, insurance costs, and declining property values take their toll.",
+   "topics": [
+    "Rain & Flooding",
+    "Oceans & Sea Level",
+    "Health & Society"
+   ],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "1fc9f52206a2",
+   "title": "Europe's extreme summer cost France far more than the damage suggests",
+   "url": "https://phys.org/news/2026-12-europe-extreme-summer-france.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-10T18:10:05Z",
+   "summary": "France elects a new president in April 2027, and polls put purchasing power far ahead of climate issues among voters' worries.",
+   "topics": [],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "bcf94443a79b",
+   "title": "Supercomputer-trained AI combines weather forecasts and updates in one step",
+   "url": "https://phys.org/news/2026-12-supercomputer-ai-combines-weather.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-10T17:50:01Z",
+   "summary": "Researchers used the world's fastest supercomputer for open science to develop a new computing technique that solves a longtime dilemma of scientific modeling: how to efficiently combine computer simulations with incomplete observations.",
+   "topics": [
+    "Forecasting & AI"
+   ],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "cacd4295c11d",
+   "title": "Scientists convert CO₂ and waste carbon into CO via electrified catalysis",
+   "url": "https://phys.org/news/2026-12-scientists-carbon-electrified-catalysis.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-10T16:20:08Z",
+   "summary": "Chinese researchers have developed an electrified catalysis strategy that converts carbon dioxide (CO2) and waste carbon into carbon monoxide (CO), offering a low-carbon method for producing valuable chemical feedstocks and addressing both waste utilization and greenhouse gas mitigation.",
+   "topics": [
+    "Emissions & Policy"
+   ],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "366476af76d6",
+   "title": "Fast-eroding mountains add carbon to atmosphere, research shows",
+   "url": "https://phys.org/news/2026-12-fast-eroding-mountains-carbon-atmosphere.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-10T15:40:07Z",
+   "summary": "Mountains that erode slowly are best for pulling carbon dioxide from the atmosphere, whereas ones that erode quickly can be a source of carbon emissions, according to new research by Oregon State University scientists.",
+   "topics": [
+    "Emissions & Policy"
+   ],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "cf07cf47c8a9",
+   "title": "Global food supplies at risk as land degradation and water crises converge, UN warns",
+   "url": "https://phys.org/news/2026-12-global-food-degradation-crises-converge.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-10T15:00:02Z",
+   "summary": "With nearly one-quarter of the world's agricultural land degraded and more than half of global food production occurring in areas with declining or unreliable water storage, a major new U.N.",
+   "topics": [
+    "Health & Society"
+   ],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "8a9a145ae7f5",
+   "title": "Indonesia wildfires burned over 3.5 million hectares: Monitor",
+   "url": "https://phys.org/news/2026-12-indonesia-wildfires-million-hectares.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-10T14:00:11Z",
+   "summary": "Indonesian wildfires that caused a regional haze crisis burned more than 3.5 million hectares (8.6 million acres) in the first 11 months of the year, a monitor analyzing satellite data said on Thursday.",
+   "topics": [
+    "Wildfire & Smoke",
+    "Forecasting & AI"
+   ],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "1be830058259",
+   "title": "More than 92% of the climate refugia identified in central Chile lie outside protected areas",
+   "url": "https://phys.org/news/2026-12-climate-refugia-central-chile-areas.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-10T13:00:01Z",
+   "summary": "A study published in the journal Conservation Science and Practice identified strategic areas that could help conserve biodiversity in central Chile in the face of climate change.",
+   "topics": [],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "7e8c03874fb1",
+   "title": "Do soils dry with warming?",
+   "url": "https://doi.org/10.1175/jcli-d-26-0273.1",
+   "source": "Journal of Climate",
+   "kind": "research",
+   "published": "2026-12-10T12:32:23Z",
+   "summary": "A common view is that soils dry with warming, on average, but evidence for this claim is surprisingly limited. We investigate it using a model hierarchy spanning a wide range of complexity, including full-complexity climate models, idealized climate models with varied continental geometry and…",
+   "topics": [],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "47cc2345dfd0",
+   "title": "Square Island on Aqua Planet: Expansion of continental dry zones under CO2 increase",
+   "url": "https://doi.org/10.1175/jcli-d-26-0105.1",
+   "source": "Journal of Climate",
+   "kind": "research",
+   "published": "2026-12-10T12:32:22Z",
+   "summary": "Subtropical land regions are projected to experience drying under increasing greenhouse gas concentrations. The magnitude and mechanisms of this response vary strongly across different regions around the globe.",
+   "topics": [
+    "Emissions & Policy"
+   ],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "280200eab3d0",
+   "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
+   "source": "ScienceDaily",
+   "kind": "news",
+   "published": "2026-12-10T12:01:33Z",
+   "summary": "NASA’s Europa Clipper captured spectacular infrared and crescent views of Earth during a flyby that accelerated its journey to Jupiter.",
+   "topics": [],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "44d9f3f5dc1b",
+   "title": "Tribal groups are bringing bison back. Solar energy is powering their work",
+   "url": "https://yaleclimateconnections.org/2026/12/tribal-groups-are-bringing-bison-back-solar-energy-is-powering-their-work/",
+   "source": "Yale Climate Connections",
+   "kind": "news",
+   "published": "2026-12-10T11:59:00Z",
+   "summary": "The Northern Cheyenne tribe in Montana is using a solar and battery system on their remote ranch.",
+   "topics": [],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "dbffadd64e6f",
+   "title": "2027 'very likely' to be hottest on record: UK weather agency",
+   "url": "https://phys.org/news/2026-12-hottest-uk-weather-agency.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-10T11:50:01Z",
+   "summary": "Next year is \"very likely\" to be the warmest on record across the globe, the U.K.'s Met Office national weather service predicted Thursday.",
+   "topics": [
+    "Heat"
+   ],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "043608add513",
+   "title": "Record November temps hit 1 billion people: Copernicus data",
+   "url": "https://phys.org/news/2026-12-november-temps-billion-people-copernicus.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-10T11:31:16Z",
+   "summary": "More than 1 billion people experienced their hottest November on record last month, according to AFP calculations based on European climate data, as El Niño supercharges temperatures around the world.",
+   "topics": [
+    "Heat",
+    "El Niño & La Niña"
+   ],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "b9cc89b502e2",
+   "title": "UN land report: Five key takeaways for climate, food, nature and people",
+   "url": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
+   "source": "Carbon Brief",
+   "kind": "news",
+   "published": "2026-12-10T06:00:00Z",
+   "summary": "Land degradation and desertification pose a “grave and immediate threat” to people and nature, according to a new UN report.… The post UN land report: Five key takeaways for climate, food, nature and people appeared first on Carbon Brief .",
+   "topics": [
+    "Emissions & Policy"
+   ],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "96f60b594c63",
+   "title": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+   "source": "ScienceDaily",
+   "kind": "news",
+   "published": "2026-12-10T03:10:07Z",
+   "summary": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded. Scientists discovered volcanic rocks in an unexpected location where conditions are generally considered unfavorable for magma formation.",
+   "topics": [
+    "Oceans & Sea Level"
+   ],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "bef5b5b7ec9e",
+   "title": "Researchers develop atmospheric-pressure process to produce plastic feedstock from sawdust",
+   "url": "https://phys.org/news/2026-12-atmospheric-pressure-plastic-feedstock-sawdust.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-10T03:00:03Z",
+   "summary": "Korean researchers have improved a production process that converts discarded wood sawdust into a feedstock for plastics. The team succeeded in producing a bioplastic feedstock with a purity of over 99% while reducing the number of high-pressure reactions and purification steps required in…",
+   "topics": [],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
    "id": "14c92d8665ea",
    "title": "What 800 years of coastal change can tell us about Britain's future",
    "url": "https://phys.org/news/2026-12-years-coastal-britain-future.html",
@@ -208,6 +551,33 @@
    "first_seen": "2026-12-10T01:14:37Z"
   },
   {
+   "id": "b3444d70c4ea",
+   "title": "Flow‐Rate Control of Carbonate Precipitation and Permeability Evolution in Fractured Basalt: Implications to Geologic Carbon Mineralization",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126374?af=R",
+   "source": "Geophysical Research Letters",
+   "kind": "research",
+   "published": "2026-12-09T13:39:17Z",
+   "summary": "",
+   "topics": [
+    "Rain & Flooding",
+    "Emissions & Policy"
+   ],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "51597a9932bd",
+   "title": "Substantial Contribution of Arctic Fog to Cloud Radiative Effect",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125934?af=R",
+   "source": "Geophysical Research Letters",
+   "kind": "research",
+   "published": "2026-12-09T13:12:21Z",
+   "summary": "",
+   "topics": [
+    "Ice & Polar"
+   ],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
    "id": "3c07fa8f952a",
    "title": "What’s the climate impact of biofuels? It depends on what goes into them",
    "url": "https://yaleclimateconnections.org/2026/12/whats-the-climate-impact-of-biofuels-it-depends-on-what-goes-into-them/",
@@ -383,7 +753,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2463-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-08T22:22:16Z",
+   "published": "2026-12-08T22:09:21Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-08T22:11:31Z"
@@ -394,7 +764,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2419-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-08T22:22:16Z",
+   "published": "2026-12-08T22:09:21Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-08T22:11:31Z"
@@ -405,7 +775,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2437-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-08T22:22:16Z",
+   "published": "2026-12-08T22:09:21Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-08T22:11:31Z"
@@ -445,7 +815,7 @@
    "source": "Yale Climate Connections",
    "kind": "news",
    "published": "2026-12-08T19:54:27Z",
-   "summary": "After a 5th-warmest November on record, 2026 is nearly certain to be the warmest year on record for the contiguous U.S.",
+   "summary": "After a fifth-warmest November on record, 2026 is nearly certain to be the warmest year on record for the contiguous U.S.",
    "topics": [],
    "first_seen": "2026-12-08T22:11:31Z"
   },
@@ -729,7 +1099,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2403-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-07T22:22:16Z",
+   "published": "2026-12-07T22:09:21Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-08T01:23:46Z"
@@ -1513,7 +1883,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2375-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-03T22:22:16Z",
+   "published": "2026-12-03T22:09:21Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-03T13:04:54Z"
@@ -1796,7 +2166,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2355-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-02T22:22:16Z",
+   "published": "2026-12-02T22:09:21Z",
    "summary": "",
    "topics": [
     "Rain & Flooding"
@@ -2830,7 +3200,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2327-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-27T22:22:16Z",
+   "published": "2026-11-27T22:09:21Z",
    "summary": "",
    "topics": [
     "Heat"
@@ -3215,7 +3585,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2305-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-26T22:22:16Z",
+   "published": "2026-11-26T22:09:21Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-26T19:56:58Z"
@@ -3972,7 +4342,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2267-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-23T22:22:16Z",
+   "published": "2026-11-23T22:09:21Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-23T22:24:30Z"
@@ -3983,7 +4353,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2277-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-23T22:22:16Z",
+   "published": "2026-11-23T22:09:21Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-23T22:24:30Z"
@@ -6488,7 +6858,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2251-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-12T22:22:16Z",
+   "published": "2026-11-12T22:09:21Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-12T18:40:19Z"
@@ -7457,7 +7827,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2229-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-09T22:22:16Z",
+   "published": "2026-11-09T22:09:21Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-09T21:15:19Z"
@@ -7468,7 +7838,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2213-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-09T22:22:16Z",
+   "published": "2026-11-09T22:09:21Z",
    "summary": "",
    "topics": [
     "Ice & Polar"
@@ -7481,7 +7851,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2193-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-09T22:22:16Z",
+   "published": "2026-11-09T22:09:21Z",
    "summary": "",
    "topics": [
     "Rain & Flooding"
@@ -7833,7 +8203,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2171-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-06T22:22:16Z",
+   "published": "2026-11-06T22:09:21Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-06T17:47:45Z"
@@ -8223,7 +8593,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2133-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-05T22:22:16Z",
+   "published": "2026-11-05T22:09:21Z",
    "summary": "",
    "topics": [
     "Severe Storms",
@@ -8237,7 +8607,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2155-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-05T22:22:16Z",
+   "published": "2026-11-05T22:09:21Z",
    "summary": "",
    "topics": [
     "Oceans & Sea Level"
@@ -9619,7 +9989,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2107-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-10-30T22:22:16Z",
+   "published": "2026-10-30T22:09:21Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-10-30T16:55:19Z"
@@ -13421,7 +13791,7 @@
    "source": "Bulletin of the AMS",
    "kind": "research",
    "published": "2026-10-15T12:06:45Z",
-   "summary": "The Madden–Julian Oscillation (MJO) is the dominant mode of intraseasonal variability in the tropical atmosphere and a central source of subseasonal-to-seasonal (S2S) predictability. Despite decades of progress, theoretical understanding of its forecast horizon remains elusive and contested.",
+   "summary": "The Madden–Julian oscillation (MJO) is the dominant mode of intraseasonal variability in the tropical atmosphere and a central source of subseasonal-to-seasonal (S2S) predictability. Despite decades of progress, theoretical understanding of its forecast horizon remains elusive and contested.",
    "topics": [
     "Forecasting & AI"
    ],
@@ -14318,19 +14688,6 @@
    "summary": "A booklet published by the UK’s opposition Conservative party includes a “cost of net-zero” that appears to have been doubled… The post Factcheck: UK Conservatives double the ‘cost of net-zero’ after spreadsheet blunder appeared first on Carbon Brief .",
    "topics": [
     "Emissions & Policy"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "81d752a8f7f2",
-   "title": "Saildrone research fleet to circle Antarctica for 5 years",
-   "url": "https://www.noaa.gov/news/saildrone-research-fleet-to-circle-antarctica-for-5-years",
-   "source": "NOAA News",
-   "kind": "news",
-   "published": "2026-10-08T17:49:46Z",
-   "summary": "",
-   "topics": [
-    "Ice & Polar"
    ],
    "first_seen": "2026-10-21T01:46:18Z"
   }
