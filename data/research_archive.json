@@ -1,12 +1,38 @@
 {
  "items": [
   {
+   "id": "709ee0db8719",
+   "title": "Scientists build a river in a campus building to study how waterways evolve",
+   "url": "https://phys.org/news/2026-12-scientists-river-campus-waterways-evolve.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-12T16:00:01Z",
+   "summary": "Inside a lab in Blessey Hall at Tulane University, water churns and spills over the banks of an indoor river. A computer-controlled system simulates floods, and precision mapping instruments measure how the water moves as the river winds through a basin of sand.",
+   "topics": [
+    "Rain & Flooding"
+   ],
+   "first_seen": "2026-12-13T02:31:57Z"
+  },
+  {
+   "id": "828934b95a23",
+   "title": "Biodiversity as Europe's strategic asset toward 2050: 127 research priorities for a resilient future",
+   "url": "https://phys.org/news/2026-12-biodiversity-europe-strategic-asset-priorities.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-12T04:20:01Z",
+   "summary": "Europe's food, water, health, security and economy all depend on nature. As the EU works to strengthen its resilience, competitiveness and strategic autonomy while simultaneously delivering on the EU Strategy for Biodiversity 2030 and the Kunming-Montreal Global Biodiversity Framework targets, a…",
+   "topics": [
+    "Health & Society"
+   ],
+   "first_seen": "2026-12-13T02:31:57Z"
+  },
+  {
    "id": "176830310982",
    "title": "On the role of upstream diabatic cooling in modulating the North Pacific storm track: a marine cold air outbreak perspective",
    "url": "https://doi.org/10.5194/wcd-7-2519-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-11T21:43:06Z",
+   "published": "2026-12-11T21:32:08Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-12T03:55:13Z"
@@ -194,6 +220,32 @@
    "first_seen": "2026-12-12T03:55:13Z"
   },
   {
+   "id": "739972f2291e",
+   "title": "Late Miocene Asian Hydroclimatic Transition Dominantly Driven by Asynchronous Forcing From Atmospheric CO2 and Topography",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125814?af=R",
+   "source": "Geophysical Research Letters",
+   "kind": "research",
+   "published": "2026-12-11T11:05:18Z",
+   "summary": "",
+   "topics": [
+    "Emissions & Policy"
+   ],
+   "first_seen": "2026-12-13T02:31:57Z"
+  },
+  {
+   "id": "188ac1040595",
+   "title": "Atmospheric Profile Information Improves Rain‐Snow Partitioning Accuracy",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124626?af=R",
+   "source": "Geophysical Research Letters",
+   "kind": "research",
+   "published": "2026-12-11T11:03:13Z",
+   "summary": "",
+   "topics": [
+    "Snow & Winter"
+   ],
+   "first_seen": "2026-12-13T02:31:57Z"
+  },
+  {
    "id": "9ccc0bfd75ab",
    "title": "Hungry and burned, Indonesian orangutans start over at rehab center",
    "url": "https://phys.org/news/2026-12-hungry-indonesian-orangutans-rehab-center.html",
@@ -205,6 +257,19 @@
     "Wildfire & Smoke"
    ],
    "first_seen": "2026-12-12T03:55:13Z"
+  },
+  {
+   "id": "c20c146b74ba",
+   "title": "Informing Monitoring Strategies for Summertime Ozone and PM2.5 using TEMPO HCHO",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125528?af=R",
+   "source": "Geophysical Research Letters",
+   "kind": "research",
+   "published": "2026-12-11T10:32:16Z",
+   "summary": "",
+   "topics": [
+    "Air Quality"
+   ],
+   "first_seen": "2026-12-13T02:31:57Z"
   },
   {
    "id": "bab6f7be9ca4",
@@ -396,7 +461,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2481-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-10T21:43:06Z",
+   "published": "2026-12-10T21:32:08Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-11T04:03:15Z"
@@ -407,7 +472,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2501-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-10T21:43:06Z",
+   "published": "2026-12-10T21:32:08Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-11T04:03:15Z"
@@ -1074,7 +1139,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2463-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-08T21:43:06Z",
+   "published": "2026-12-08T21:32:08Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-08T22:11:31Z"
@@ -1085,7 +1150,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2419-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-08T21:43:06Z",
+   "published": "2026-12-08T21:32:08Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-08T22:11:31Z"
@@ -1096,7 +1161,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2437-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-08T21:43:06Z",
+   "published": "2026-12-08T21:32:08Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-08T22:11:31Z"
@@ -1420,7 +1485,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2403-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-07T21:43:06Z",
+   "published": "2026-12-07T21:32:08Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-08T01:23:46Z"
@@ -2204,7 +2269,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2375-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-03T21:43:06Z",
+   "published": "2026-12-03T21:32:08Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-03T13:04:54Z"
@@ -2487,7 +2552,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2355-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-02T21:43:06Z",
+   "published": "2026-12-02T21:32:08Z",
    "summary": "",
    "topics": [
     "Rain & Flooding"
@@ -3516,19 +3581,6 @@
    "first_seen": "2026-11-28T18:38:02Z"
   },
   {
-   "id": "d57430877676",
-   "title": "Intermodel differences in seasonal and regional CMIP6 divergent atmospheric heat transport",
-   "url": "https://doi.org/10.5194/wcd-7-2327-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-11-27T21:43:06Z",
-   "summary": "",
-   "topics": [
-    "Heat"
-   ],
-   "first_seen": "2026-11-27T19:45:59Z"
-  },
-  {
    "id": "b0ecc4861267",
    "title": "Why a warmer atmosphere doesn't guarantee more water in rivers",
    "url": "https://phys.org/news/2026-11-warmer-atmosphere-doesnt-rivers.html",
@@ -3541,6 +3593,19 @@
     "Drought & Water"
    ],
    "first_seen": "2026-11-28T18:38:02Z"
+  },
+  {
+   "id": "d57430877676",
+   "title": "Intermodel differences in seasonal and regional CMIP6 divergent atmospheric heat transport",
+   "url": "https://doi.org/10.5194/wcd-7-2327-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-11-27T21:32:08Z",
+   "summary": "",
+   "topics": [
+    "Heat"
+   ],
+   "first_seen": "2026-11-27T19:45:59Z"
   },
   {
    "id": "b518d157e978",
@@ -3906,7 +3971,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2305-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-26T21:43:06Z",
+   "published": "2026-11-26T21:32:08Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-26T19:56:58Z"
@@ -4658,28 +4723,6 @@
    "first_seen": "2026-11-24T20:58:10Z"
   },
   {
-   "id": "0c199cd1d185",
-   "title": "A new simple and accurate measure of baroclinicity in the North Atlantic storm track",
-   "url": "https://doi.org/10.5194/wcd-7-2267-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-11-23T21:43:06Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-11-23T22:24:30Z"
-  },
-  {
-   "id": "fccdf4ca2cb2",
-   "title": "Vertical structure and dynamical regimes of extreme warm events in the Central Mediterranean: a three-dimensional analysis over Rome (Italy)",
-   "url": "https://doi.org/10.5194/wcd-7-2277-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-11-23T21:43:06Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-11-23T22:24:30Z"
-  },
-  {
    "id": "1ff75e47b707",
    "title": "Satellite observations show how rain breaks up Earth's natural sunshades",
    "url": "https://phys.org/news/2026-11-satellite-earth-natural-sunshades.html",
@@ -4690,6 +4733,28 @@
    "topics": [
     "Forecasting & AI"
    ],
+   "first_seen": "2026-11-23T22:24:30Z"
+  },
+  {
+   "id": "0c199cd1d185",
+   "title": "A new simple and accurate measure of baroclinicity in the North Atlantic storm track",
+   "url": "https://doi.org/10.5194/wcd-7-2267-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-11-23T21:32:08Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-11-23T22:24:30Z"
+  },
+  {
+   "id": "fccdf4ca2cb2",
+   "title": "Vertical structure and dynamical regimes of extreme warm events in the Central Mediterranean: a three-dimensional analysis over Rome (Italy)",
+   "url": "https://doi.org/10.5194/wcd-7-2277-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-11-23T21:32:08Z",
+   "summary": "",
+   "topics": [],
    "first_seen": "2026-11-23T22:24:30Z"
   },
   {
@@ -7188,17 +7253,6 @@
    "first_seen": "2026-11-13T18:20:25Z"
   },
   {
-   "id": "89d9d83ace10",
-   "title": "Two distinct modes of North American spring temperature evolution shaped by tropical SST regimes and midlatitude circulation",
-   "url": "https://doi.org/10.5194/wcd-7-2251-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-11-12T21:43:06Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-11-12T18:40:19Z"
-  },
-  {
    "id": "6cced3037f05",
    "title": "Unrealistic emissions scenarios help AI climate models prepare for unfamiliar futures",
    "url": "https://phys.org/news/2026-11-unrealistic-emissions-scenarios-ai-climate.html",
@@ -7212,6 +7266,17 @@
     "Health & Society"
    ],
    "first_seen": "2026-11-13T18:20:25Z"
+  },
+  {
+   "id": "89d9d83ace10",
+   "title": "Two distinct modes of North American spring temperature evolution shaped by tropical SST regimes and midlatitude circulation",
+   "url": "https://doi.org/10.5194/wcd-7-2251-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-11-12T21:32:08Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-11-12T18:40:19Z"
   },
   {
    "id": "7fbf2f53eced",
@@ -8162,7 +8227,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2229-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-09T21:43:06Z",
+   "published": "2026-11-09T21:32:08Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-09T21:15:19Z"
@@ -8173,7 +8238,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2213-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-09T21:43:06Z",
+   "published": "2026-11-09T21:32:08Z",
    "summary": "",
    "topics": [
     "Ice & Polar"
@@ -8186,7 +8251,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2193-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-09T21:43:06Z",
+   "published": "2026-11-09T21:32:08Z",
    "summary": "",
    "topics": [
     "Rain & Flooding"
@@ -8524,7 +8589,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2171-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-06T21:43:06Z",
+   "published": "2026-11-06T21:32:08Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-06T17:47:45Z"
@@ -8925,7 +8990,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2133-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-05T21:43:06Z",
+   "published": "2026-11-05T21:32:08Z",
    "summary": "",
    "topics": [
     "Severe Storms",
@@ -8939,7 +9004,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2155-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-05T21:43:06Z",
+   "published": "2026-11-05T21:32:08Z",
    "summary": "",
    "topics": [
     "Oceans & Sea Level"
