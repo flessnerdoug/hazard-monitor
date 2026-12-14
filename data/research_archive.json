@@ -1,6 +1,117 @@
 {
  "items": [
   {
+   "id": "92df570cc353",
+   "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
+   "url": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
+   "source": "Carbon Brief",
+   "kind": "news",
+   "published": "2026-12-14T01:01:00Z",
+   "summary": "When the fall in China’s carbon dioxide (CO2) emissions accelerated in the third quarter of 2026, the most surprising factor… The post Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2 appeared first on Carbon Brief .",
+   "topics": [
+    "Emissions & Policy"
+   ],
+   "first_seen": "2026-12-14T02:18:38Z"
+  },
+  {
+   "id": "78592f4e2b68",
+   "title": "Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin",
+   "url": "https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-13T23:30:01Z",
+   "summary": "The pace of Earth's warming has increased in recent years, and there's no mystery about the cause. People burning vast amounts of fossil fuels have increased the amount of heat-trapping greenhouse gas pollution in the atmosphere to levels not seen in more than a million years.",
+   "topics": [
+    "Heat",
+    "Ice & Polar",
+    "Oceans & Sea Level",
+    "Emissions & Policy"
+   ],
+   "first_seen": "2026-12-14T02:18:38Z"
+  },
+  {
+   "id": "61d4929c3bad",
+   "title": "Climate management practices—why financial markets practically never reward them",
+   "url": "https://phys.org/news/2026-12-climate-financial-reward.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-13T19:00:01Z",
+   "summary": "Ever since the climate emergency became a reality—and even more so since the signing of the Paris Agreement in 2015—businesses have been stepping up their climate commitments: targets for reducing greenhouse gas (GHG) emissions, environmental certifications, internal carbon pricing… These…",
+   "topics": [
+    "Emissions & Policy"
+   ],
+   "first_seen": "2026-12-14T02:18:38Z"
+  },
+  {
+   "id": "43e45db7abf9",
+   "title": "Marine heat waves that threaten some coral reefs can be forecast years in advance",
+   "url": "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-13T18:40:01Z",
+   "summary": "A study published in Nature Communications by an international team of scientists from Pusan National University and the IBS Center for Climate Physics (ICCP) in South Korea shows that marine heat waves threatening coral reefs can be predicted months to years in advance.",
+   "topics": [
+    "Heat",
+    "Oceans & Sea Level",
+    "Forecasting & AI"
+   ],
+   "first_seen": "2026-12-14T02:18:38Z"
+  },
+  {
+   "id": "a384c266d120",
+   "title": "Why climate impact research systematically underestimates the role of chance",
+   "url": "https://phys.org/news/2026-12-climate-impact-systematically-underestimates-role.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-13T17:00:01Z",
+   "summary": "How reliably can future floods, droughts and other climate impacts be assessed? Researchers at Hamburg University of Technology (TU Hamburg) show that a major source of uncertainty has so far received too little attention in climate impact research: natural fluctuations within the climate system.",
+   "topics": [
+    "Rain & Flooding",
+    "Drought & Water"
+   ],
+   "first_seen": "2026-12-14T02:18:38Z"
+  },
+  {
+   "id": "d21dc7daa56a",
+   "title": "El Niño's heavy, wet snow can trigger dangerous avalanches—a snow scientist explains why, with safety tips for skiers",
+   "url": "https://phys.org/news/2026-12-el-nio-heavy-trigger-dangerous.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-13T14:00:01Z",
+   "summary": "This snow season, El Niño's warmer weather and powerful storms are bringing lots of fresh snow for skiers, snowmobilers and snowboarders across the western U.S., but they're also amplifying the risk of avalanches.",
+   "topics": [
+    "Snow & Winter",
+    "El Niño & La Niña"
+   ],
+   "first_seen": "2026-12-14T02:18:38Z"
+  },
+  {
+   "id": "32cac11c6c97",
+   "title": "Global fossil fuel emissions are finally falling, but there’s a catch",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
+   "source": "ScienceDaily",
+   "kind": "news",
+   "published": "2026-12-13T13:10:55Z",
+   "summary": "Global fossil fuel emissions are expected to fall in 2026, but rising emissions from land-use changes are pushing total carbon dioxide emissions even higher.",
+   "topics": [
+    "Emissions & Policy"
+   ],
+   "first_seen": "2026-12-14T02:18:38Z"
+  },
+  {
+   "id": "eab74a1c4288",
+   "title": "Restoring Britain’s lost rainforests could slash flood peaks by 40%",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261210215129.htm",
+   "source": "ScienceDaily",
+   "kind": "news",
+   "published": "2026-12-13T11:59:39Z",
+   "summary": "Restoring temperate rainforests could slash downstream flood peaks by up to 40%, according to pioneering research from the University of Leeds. Their lush layers of mosses, ferns, and lichens act like giant natural sponges, offering a powerful defense against extreme rainfall.",
+   "topics": [
+    "Rain & Flooding"
+   ],
+   "first_seen": "2026-12-14T02:18:38Z"
+  },
+  {
    "id": "709ee0db8719",
    "title": "Scientists build a river in a campus building to study how waterways evolve",
    "url": "https://phys.org/news/2026-12-scientists-river-campus-waterways-evolve.html",
@@ -12,6 +123,34 @@
     "Rain & Flooding"
    ],
    "first_seen": "2026-12-13T02:31:57Z"
+  },
+  {
+   "id": "ef2183e97ce8",
+   "title": "Deep Argo Reveals Spatial Heterogeneity of Internal Tides in the Deep Southwestern Atlantic Ocean",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL123187?af=R",
+   "source": "Geophysical Research Letters",
+   "kind": "research",
+   "published": "2026-12-12T10:13:48Z",
+   "summary": "",
+   "topics": [
+    "Oceans & Sea Level"
+   ],
+   "first_seen": "2026-12-14T02:18:38Z"
+  },
+  {
+   "id": "6a9038b505ae",
+   "title": "Differential El Niño Predictability in Analog‐Based Water Supply Forecasts",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126375?af=R",
+   "source": "Geophysical Research Letters",
+   "kind": "research",
+   "published": "2026-12-12T10:08:18Z",
+   "summary": "",
+   "topics": [
+    "Drought & Water",
+    "El Niño & La Niña",
+    "Forecasting & AI"
+   ],
+   "first_seen": "2026-12-14T02:18:38Z"
   },
   {
    "id": "828934b95a23",
@@ -27,17 +166,6 @@
    "first_seen": "2026-12-13T02:31:57Z"
   },
   {
-   "id": "176830310982",
-   "title": "On the role of upstream diabatic cooling in modulating the North Pacific storm track: a marine cold air outbreak perspective",
-   "url": "https://doi.org/10.5194/wcd-7-2519-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-12-11T21:32:08Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-12-12T03:55:13Z"
-  },
-  {
    "id": "5b1f67bb519e",
    "title": "Swiss lake mud helps uncover signs of microbial life from 2.7 billion years ago",
    "url": "https://phys.org/news/2026-12-swiss-lake-mud-uncover-microbial.html",
@@ -48,6 +176,17 @@
    "topics": [
     "Oceans & Sea Level"
    ],
+   "first_seen": "2026-12-12T03:55:13Z"
+  },
+  {
+   "id": "176830310982",
+   "title": "On the role of upstream diabatic cooling in modulating the North Pacific storm track: a marine cold air outbreak perspective",
+   "url": "https://doi.org/10.5194/wcd-7-2519-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-12-11T21:15:59Z",
+   "summary": "",
+   "topics": [],
    "first_seen": "2026-12-12T03:55:13Z"
   },
   {
@@ -461,7 +600,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2481-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-10T21:32:08Z",
+   "published": "2026-12-10T21:15:59Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-11T04:03:15Z"
@@ -472,7 +611,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2501-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-10T21:32:08Z",
+   "published": "2026-12-10T21:15:59Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-11T04:03:15Z"
@@ -1139,7 +1278,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2463-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-08T21:32:08Z",
+   "published": "2026-12-08T21:15:59Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-08T22:11:31Z"
@@ -1150,7 +1289,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2419-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-08T21:32:08Z",
+   "published": "2026-12-08T21:15:59Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-08T22:11:31Z"
@@ -1161,7 +1300,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2437-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-08T21:32:08Z",
+   "published": "2026-12-08T21:15:59Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-08T22:11:31Z"
@@ -1485,7 +1624,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2403-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-07T21:32:08Z",
+   "published": "2026-12-07T21:15:59Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-08T01:23:46Z"
@@ -2269,7 +2408,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2375-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-03T21:32:08Z",
+   "published": "2026-12-03T21:15:59Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-03T13:04:54Z"
@@ -2547,19 +2686,6 @@
    "first_seen": "2026-12-03T13:04:54Z"
   },
   {
-   "id": "33f06325e9f9",
-   "title": "Past and future evolution of cut-off-low-associated extreme precipitation in Europe",
-   "url": "https://doi.org/10.5194/wcd-7-2355-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-12-02T21:32:08Z",
-   "summary": "",
-   "topics": [
-    "Rain & Flooding"
-   ],
-   "first_seen": "2026-12-02T08:25:29Z"
-  },
-  {
    "id": "e469d005e9ec",
    "title": "NOAA advances the future of fire detection",
    "url": "https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection",
@@ -2571,6 +2697,19 @@
     "Wildfire & Smoke"
    ],
    "first_seen": "2026-12-04T19:33:28Z"
+  },
+  {
+   "id": "33f06325e9f9",
+   "title": "Past and future evolution of cut-off-low-associated extreme precipitation in Europe",
+   "url": "https://doi.org/10.5194/wcd-7-2355-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-12-02T21:15:59Z",
+   "summary": "",
+   "topics": [
+    "Rain & Flooding"
+   ],
+   "first_seen": "2026-12-02T08:25:29Z"
   },
   {
    "id": "d52f6fcafbe3",
@@ -3600,7 +3739,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2327-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-27T21:32:08Z",
+   "published": "2026-11-27T21:15:59Z",
    "summary": "",
    "topics": [
     "Heat"
@@ -3971,7 +4110,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2305-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-26T21:32:08Z",
+   "published": "2026-11-26T21:15:59Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-26T19:56:58Z"
@@ -4741,7 +4880,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2267-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-23T21:32:08Z",
+   "published": "2026-11-23T21:15:59Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-23T22:24:30Z"
@@ -4752,7 +4891,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2277-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-23T21:32:08Z",
+   "published": "2026-11-23T21:15:59Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-23T22:24:30Z"
@@ -7273,7 +7412,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2251-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-12T21:32:08Z",
+   "published": "2026-11-12T21:15:59Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-12T18:40:19Z"
@@ -8222,12 +8361,25 @@
    "first_seen": "2026-11-10T18:25:21Z"
   },
   {
+   "id": "01abd2465b63",
+   "title": "Researchers develop AI tool to improve crisis communication",
+   "url": "https://phys.org/news/2026-11-ai-tool-crisis-communication.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-11-09T21:20:13Z",
+   "summary": "During a disaster, emergency managers need quick, reliable data to make decisions, but the vast and changing stream of information that emerges during a crisis can make it difficult to distinguish facts from noise.",
+   "topics": [
+    "Forecasting & AI"
+   ],
+   "first_seen": "2026-11-10T18:25:21Z"
+  },
+  {
    "id": "f5ede06deac3",
    "title": "TurboMeter: an attribution framework for aviation turbulence events in a changing climate",
    "url": "https://doi.org/10.5194/wcd-7-2229-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-09T21:32:08Z",
+   "published": "2026-11-09T21:15:59Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-09T21:15:19Z"
@@ -8238,7 +8390,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2213-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-09T21:32:08Z",
+   "published": "2026-11-09T21:15:59Z",
    "summary": "",
    "topics": [
     "Ice & Polar"
@@ -8251,25 +8403,12 @@
    "url": "https://doi.org/10.5194/wcd-7-2193-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-09T21:32:08Z",
+   "published": "2026-11-09T21:15:59Z",
    "summary": "",
    "topics": [
     "Rain & Flooding"
    ],
    "first_seen": "2026-11-09T21:15:19Z"
-  },
-  {
-   "id": "01abd2465b63",
-   "title": "Researchers develop AI tool to improve crisis communication",
-   "url": "https://phys.org/news/2026-11-ai-tool-crisis-communication.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-11-09T21:20:13Z",
-   "summary": "During a disaster, emergency managers need quick, reliable data to make decisions, but the vast and changing stream of information that emerges during a crisis can make it difficult to distinguish facts from noise.",
-   "topics": [
-    "Forecasting & AI"
-   ],
-   "first_seen": "2026-11-10T18:25:21Z"
   },
   {
    "id": "2e7ea8a401df",
@@ -8584,17 +8723,6 @@
    "first_seen": "2026-11-07T16:42:47Z"
   },
   {
-   "id": "e76274d980c3",
-   "title": "The moisture mode-to-gravity wave spectrum as a framework to define tropical weather systems",
-   "url": "https://doi.org/10.5194/wcd-7-2171-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-11-06T21:32:08Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-11-06T17:47:45Z"
-  },
-  {
    "id": "0a067274b7b9",
    "title": "New method measures microplastics in the air using an uncrewed aerial system",
    "url": "https://phys.org/news/2026-11-method-microplastics-air-uncrewed-aerial.html",
@@ -8606,6 +8734,17 @@
     "Ice & Polar"
    ],
    "first_seen": "2026-11-07T16:42:47Z"
+  },
+  {
+   "id": "e76274d980c3",
+   "title": "The moisture mode-to-gravity wave spectrum as a framework to define tropical weather systems",
+   "url": "https://doi.org/10.5194/wcd-7-2171-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-11-06T21:15:59Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-11-06T17:47:45Z"
   },
   {
    "id": "3255a35e8610",
@@ -8990,7 +9129,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2133-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-05T21:32:08Z",
+   "published": "2026-11-05T21:15:59Z",
    "summary": "",
    "topics": [
     "Severe Storms",
@@ -9004,7 +9143,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2155-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-05T21:32:08Z",
+   "published": "2026-11-05T21:15:59Z",
    "summary": "",
    "topics": [
     "Oceans & Sea Level"
@@ -15003,17 +15142,6 @@
    "topics": [
     "Rain & Flooding"
    ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "a48122794665",
-   "title": "NASA spots a giant patch of Moon-like rock on Earth",
-   "url": "https://www.sciencedaily.com/releases/2026/10/261008102707.htm",
-   "source": "ScienceDaily",
-   "kind": "news",
-   "published": "2026-10-11T15:30:06Z",
-   "summary": "An astronaut aboard the International Space Station photographed a remarkable formation in Madagascar that looks surprisingly similar to the Moon’s bright highlands.",
-   "topics": [],
    "first_seen": "2026-10-21T01:46:18Z"
   }
  ]
