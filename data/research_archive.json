@@ -1,6 +1,254 @@
 {
  "items": [
   {
+   "id": "16e96128aae9",
+   "title": "Forever chemicals abundant in L.A. homes, soil after 2025 wildfires",
+   "url": "https://phys.org/news/2026-12-chemicals-abundant-la-homes-soil.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-15T05:00:02Z",
+   "summary": "In the weeks following the 2025 wildfires in Los Angeles, high levels of per- and polyfluoroalkyl substances (PFAS)—including trifluoroacetic acid (TFA), an understudied, potentially toxic PFAS currently unregulated in the U.S.—were found in soil and ash at homes both within and outside burn zones,…",
+   "topics": [
+    "Wildfire & Smoke"
+   ],
+   "first_seen": "2026-12-15T08:12:48Z"
+  },
+  {
+   "id": "c6cb2044436e",
+   "title": "World's water crisis shaped by unequal drought recovery",
+   "url": "https://phys.org/news/2026-12-world-crisis-unequal-drought-recovery.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-14T23:00:04Z",
+   "summary": "Imagine two river basins after a severe drought. One replenishes its water storage before the next dry spell arrives. The other is still running a water deficit when drought strikes again. Repeat those patterns over years, and the consequences for water security diverge sharply.",
+   "topics": [
+    "Drought & Water"
+   ],
+   "first_seen": "2026-12-15T08:12:48Z"
+  },
+  {
+   "id": "1f62e9d873ff",
+   "title": "Researchers find evidence of explosive volcanic eruptions deep in the Pacific",
+   "url": "https://phys.org/news/2026-12-evidence-explosive-volcanic-eruptions-deep.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-14T22:40:04Z",
+   "summary": "The Pacific Ocean is known for the numerous volcanoes that make up its Ring of Fire. While volcanoes on land often feature explosive eruptions, high pressure makes these eruptions unlikely underwater.",
+   "topics": [
+    "Wildfire & Smoke",
+    "Oceans & Sea Level"
+   ],
+   "first_seen": "2026-12-15T08:12:48Z"
+  },
+  {
+   "id": "a72d976dea97",
+   "title": "From forests to grasslands, mostly undisturbed ecosystems keep absorbing carbon despite climate extremes",
+   "url": "https://phys.org/news/2026-12-forests-grasslands-undisturbed-ecosystems-absorbing.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-14T21:40:06Z",
+   "summary": "As carbon dioxide levels in Earth's atmosphere continue to rise, researchers are looking to land-based ecosystems for potent solutions.",
+   "topics": [
+    "Emissions & Policy"
+   ],
+   "first_seen": "2026-12-15T08:12:48Z"
+  },
+  {
+   "id": "e00c70e48abb",
+   "title": "Rapidly growing African cities face mounting challenge from unmanaged waste",
+   "url": "https://phys.org/news/2026-12-rapidly-african-cities-mounting-unmanaged.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-14T21:00:08Z",
+   "summary": "Rapidly growing cities across Africa are facing a mounting challenge from unmanaged waste, with new research from The University of Manchester revealing how the expansion of urban areas and gaps in infrastructure are shaping where waste builds up.",
+   "topics": [
+    "Health & Society"
+   ],
+   "first_seen": "2026-12-15T08:12:48Z"
+  },
+  {
+   "id": "5076d76a7908",
+   "title": "The UK land use paradox: Demanding more could mean achieving less for climate, nature and food",
+   "url": "https://phys.org/news/2026-12-uk-paradox-demanding-climate-nature.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-14T20:20:06Z",
+   "summary": "The United Kingdom risks missing climate, nature and food goals unless rival visions for the countryside find common ground, researchers warn.",
+   "topics": [],
+   "first_seen": "2026-12-15T08:12:48Z"
+  },
+  {
+   "id": "c02b83fb2679",
+   "title": "Old bottles, new plastic: PET recycling also yields hydrogen",
+   "url": "https://phys.org/news/2026-12-bottles-plastic-pet-recycling-yields.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-14T19:40:08Z",
+   "summary": "Waste plastic bottles could be transformed into high-value chemicals and clean hydrogen using a new recycling process developed through research led by Imperial College London, in collaboration with researchers at the University of Surrey.",
+   "topics": [
+    "Emissions & Policy"
+   ],
+   "first_seen": "2026-12-15T08:12:48Z"
+  },
+  {
+   "id": "31da7b9e6c9d",
+   "title": "Classified aerial photographs help researchers in climate study",
+   "url": "https://phys.org/news/2026-12-aerial-climate.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-14T19:20:10Z",
+   "summary": "As the climate warms, permafrost, or ground that was previously frozen year-round, is beginning to thaw across increasingly large areas of peatland.",
+   "topics": [
+    "Ice & Polar"
+   ],
+   "first_seen": "2026-12-15T08:12:48Z"
+  },
+  {
+   "id": "f0d5b8e8b51f",
+   "title": "Rare UV images reveal a new lightning behavior",
+   "url": "https://phys.org/news/2026-12-rare-uv-images-reveal-lightning.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-14T19:20:06Z",
+   "summary": "Photographs of lightning taken in the visible range are striking. But capturing the flashes in the ultraviolet (UV) spectrum is very hard to do, as the atmosphere quickly attenuates UV light.",
+   "topics": [
+    "Severe Storms"
+   ],
+   "first_seen": "2026-12-15T08:12:48Z"
+  },
+  {
+   "id": "125bd9253e38",
+   "title": "Systematic biases in reanalysis-based fire weather risk over China",
+   "url": "https://doi.org/10.1175/jcli-d-25-0708.1",
+   "source": "Journal of Climate",
+   "kind": "research",
+   "published": "2026-12-14T18:38:54Z",
+   "summary": "Reanalysis datasets are widely used to assess fire weather risk, providing continuous, multi-variable, and gap-free inputs for calculating the fire weather index (FWI). Yet, their accuracy—especially for long-term trends and extreme events—remains unclear.",
+   "topics": [
+    "Wildfire & Smoke"
+   ],
+   "first_seen": "2026-12-15T08:12:48Z"
+  },
+  {
+   "id": "06e624d7e2ec",
+   "title": "Trends and variability of hail outbreaks in the United States and their link to weather regimes",
+   "url": "https://doi.org/10.1175/jcli-d-26-0372.1",
+   "source": "Journal of Climate",
+   "kind": "research",
+   "published": "2026-12-14T18:38:54Z",
+   "summary": "Hailstorms in the United States produce major economic losses and have an occurrence frequency that appears to have a long-term positive trend. Here we contribute an updated examination of such hail activity and relevant environmental parameters over the period 1990–2024.",
+   "topics": [
+    "Severe Storms",
+    "Health & Society"
+   ],
+   "first_seen": "2026-12-15T08:12:48Z"
+  },
+  {
+   "id": "1b10d15b00d5",
+   "title": "Attributing and Detecting Changes in Tropical Cyclone Activity to Global Warming using a Hybrid Machine Learning General Circulation Model",
+   "url": "https://doi.org/10.1175/jcli-d-26-0113.1",
+   "source": "Journal of Climate",
+   "kind": "research",
+   "published": "2026-12-14T18:38:49Z",
+   "summary": "Limited observations have made it challenging to detect and attribute changes in tropical cyclone (TC) activity to anthropogenic influences.",
+   "topics": [
+    "Hurricanes & Tropical",
+    "Forecasting & AI"
+   ],
+   "first_seen": "2026-12-15T08:12:48Z"
+  },
+  {
+   "id": "ee08a7052343",
+   "title": "Super El Niño may double the chance of La Niña the following year, raising US Atlantic hurricane risk",
+   "url": "https://phys.org/news/2026-12-super-el-nio-chance-la.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-14T18:10:01Z",
+   "summary": "So far, this year's El Niño has been called one of the strongest on record, with flooding in California and Peru, extreme temperatures in the Pacific, and worsened drought and fires in places like the Amazon and Indonesia.",
+   "topics": [
+    "Hurricanes & Tropical",
+    "Rain & Flooding",
+    "Drought & Water",
+    "Wildfire & Smoke",
+    "El Niño & La Niña"
+   ],
+   "first_seen": "2026-12-15T08:12:48Z"
+  },
+  {
+   "id": "86b9dbe220dd",
+   "title": "Rewilding pumas could boost Patagonia's carbon capture",
+   "url": "https://phys.org/news/2026-12-rewilding-pumas-boost-patagonia-carbon.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-14T17:40:07Z",
+   "summary": "Restoring pumas and their guanaco prey in Patagonian grassland ecosystems could increase the amount of carbon captured and stored in vegetation, a new study by researchers at the Yale School of the Environment and Fundación Rewilding Chile found.",
+   "topics": [
+    "Emissions & Policy"
+   ],
+   "first_seen": "2026-12-15T08:12:48Z"
+  },
+  {
+   "id": "ad795bcb5d8c",
+   "title": "Why the icebergs holding back Greenland's glaciers can suddenly break apart",
+   "url": "https://phys.org/news/2026-12-icebergs-greenland-glaciers-suddenly.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-14T15:00:08Z",
+   "summary": "Along the coast of Greenland, enormous glaciers flow slowly toward the sea, where towering walls of ice break off into fjords crowded with icebergs.",
+   "topics": [
+    "Ice & Polar"
+   ],
+   "first_seen": "2026-12-15T08:12:48Z"
+  },
+  {
+   "id": "880ac7294163",
+   "title": "Fermented pineapple waste helps diseased tomato leaves use sunlight as efficiently as healthy ones",
+   "url": "https://phys.org/news/2026-12-fermented-pineapple-diseased-tomato-sunlight.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-14T14:40:03Z",
+   "summary": "Crop diseases cause annual losses of approximately 20% to 40% in yields globally, with conventional agriculture relying primarily on synthetic fungicides for control.",
+   "topics": [
+    "Health & Society"
+   ],
+   "first_seen": "2026-12-15T08:12:48Z"
+  },
+  {
+   "id": "a81d23c193cb",
+   "title": "One of the strongest El Niños on record is about to peak: What science can tell us",
+   "url": "https://phys.org/news/2026-12-strongest-el-nios-peak-science.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-14T13:40:05Z",
+   "summary": "The El Niño gathering pace in the tropical Pacific is on track to peak in December. When it does, it's likely to be one of the strongest on record.",
+   "topics": [
+    "El Niño & La Niña"
+   ],
+   "first_seen": "2026-12-15T08:12:48Z"
+  },
+  {
+   "id": "6a19ee6a6c08",
+   "title": "Parts of the U.S. grid are now dirtier than China’s",
+   "url": "https://yaleclimateconnections.org/2026/12/parts-of-the-u-s-grid-are-now-dirtier-than-chinas/",
+   "source": "Yale Climate Connections",
+   "kind": "news",
+   "published": "2026-12-14T12:00:00Z",
+   "summary": "See if your region is one of the 12 that have fallen behind.",
+   "topics": [],
+   "first_seen": "2026-12-15T08:12:48Z"
+  },
+  {
+   "id": "02189d3028a9",
+   "title": "How a student wind turbine competition inspired a future engineer",
+   "url": "https://yaleclimateconnections.org/2026/12/how-a-student-wind-turbine-competition-inspired-a-future-engineer/",
+   "source": "Yale Climate Connections",
+   "kind": "news",
+   "published": "2026-12-14T11:59:00Z",
+   "summary": "The KidWind Challenge gives young people hands-on experience designing and testing small wind turbines.",
+   "topics": [],
+   "first_seen": "2026-12-15T08:12:48Z"
+  },
+  {
    "id": "92df570cc353",
    "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
    "url": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
@@ -176,17 +424,6 @@
    "topics": [
     "Oceans & Sea Level"
    ],
-   "first_seen": "2026-12-12T03:55:13Z"
-  },
-  {
-   "id": "176830310982",
-   "title": "On the role of upstream diabatic cooling in modulating the North Pacific storm track: a marine cold air outbreak perspective",
-   "url": "https://doi.org/10.5194/wcd-7-2519-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-12-11T21:15:59Z",
-   "summary": "",
-   "topics": [],
    "first_seen": "2026-12-12T03:55:13Z"
   },
   {
@@ -568,6 +805,17 @@
    "first_seen": "2026-12-11T04:03:15Z"
   },
   {
+   "id": "176830310982",
+   "title": "On the role of upstream diabatic cooling in modulating the North Pacific storm track: a marine cold air outbreak perspective",
+   "url": "https://doi.org/10.5194/wcd-7-2519-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-12-10T23:53:12Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-12-12T03:55:13Z"
+  },
+  {
    "id": "8f64e8acbb89",
    "title": "Detecting pre-collapse seismic signals for Nepal's deadly August flood",
    "url": "https://phys.org/news/2026-12-pre-collapse-seismic-nepal-deadly.html",
@@ -592,28 +840,6 @@
     "Oceans & Sea Level",
     "Health & Society"
    ],
-   "first_seen": "2026-12-11T04:03:15Z"
-  },
-  {
-   "id": "8cdc77aad7a9",
-   "title": "Turbulence over the Atlantic ITCZ – Is the upper troposphere above doldrums less turbulent?",
-   "url": "https://doi.org/10.5194/wcd-7-2481-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-12-10T21:15:59Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-12-11T04:03:15Z"
-  },
-  {
-   "id": "46004416afbd",
-   "title": "How to diagnose barotropic Rossby wave resonance along a circumglobal jetstream?",
-   "url": "https://doi.org/10.5194/wcd-7-2501-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-12-10T21:15:59Z",
-   "summary": "",
-   "topics": [],
    "first_seen": "2026-12-11T04:03:15Z"
   },
   {
@@ -881,6 +1107,28 @@
     "Oceans & Sea Level"
    ],
    "first_seen": "2026-12-10T01:14:37Z"
+  },
+  {
+   "id": "8cdc77aad7a9",
+   "title": "Turbulence over the Atlantic ITCZ – Is the upper troposphere above doldrums less turbulent?",
+   "url": "https://doi.org/10.5194/wcd-7-2481-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-12-09T23:53:12Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-12-11T04:03:15Z"
+  },
+  {
+   "id": "46004416afbd",
+   "title": "How to diagnose barotropic Rossby wave resonance along a circumglobal jetstream?",
+   "url": "https://doi.org/10.5194/wcd-7-2501-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-12-09T23:53:12Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-12-11T04:03:15Z"
   },
   {
    "id": "3ec8eac7c76d",
@@ -1273,39 +1521,6 @@
    "first_seen": "2026-12-10T01:14:37Z"
   },
   {
-   "id": "96829ade87d3",
-   "title": "Contrasting the gravity wave forcing between nudged and free-running models and ERA5 reanalysis",
-   "url": "https://doi.org/10.5194/wcd-7-2463-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-12-08T21:15:59Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-12-08T22:11:31Z"
-  },
-  {
-   "id": "3721a1c13ee0",
-   "title": "Surface impacts of Sudden Stratospheric Warmings (SSWs): similar dynamical pathways of 2018 and 2019 SSWs in stratosphere-nudging experiments",
-   "url": "https://doi.org/10.5194/wcd-7-2419-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-12-08T21:15:59Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-12-08T22:11:31Z"
-  },
-  {
-   "id": "33afc88fbd82",
-   "title": "Potential vorticity modification by turbulence in the upper troposphere and lower stratosphere – Part 1: Mechanistic understanding in an upper-level jet-front system",
-   "url": "https://doi.org/10.5194/wcd-7-2437-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-12-08T21:15:59Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-12-08T22:11:31Z"
-  },
-  {
    "id": "1231d9199a1d",
    "title": "How self‑driving electric cars could slash demand for domestic air travel—and cut emissions",
    "url": "https://phys.org/news/2026-12-selfdriving-electric-cars-slash-demand.html",
@@ -1595,6 +1810,39 @@
    "first_seen": "2026-12-08T22:11:31Z"
   },
   {
+   "id": "96829ade87d3",
+   "title": "Contrasting the gravity wave forcing between nudged and free-running models and ERA5 reanalysis",
+   "url": "https://doi.org/10.5194/wcd-7-2463-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-12-07T23:53:12Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-12-08T22:11:31Z"
+  },
+  {
+   "id": "3721a1c13ee0",
+   "title": "Surface impacts of Sudden Stratospheric Warmings (SSWs): similar dynamical pathways of 2018 and 2019 SSWs in stratosphere-nudging experiments",
+   "url": "https://doi.org/10.5194/wcd-7-2419-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-12-07T23:53:12Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-12-08T22:11:31Z"
+  },
+  {
+   "id": "33afc88fbd82",
+   "title": "Potential vorticity modification by turbulence in the upper troposphere and lower stratosphere – Part 1: Mechanistic understanding in an upper-level jet-front system",
+   "url": "https://doi.org/10.5194/wcd-7-2437-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-12-07T23:53:12Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-12-08T22:11:31Z"
+  },
+  {
    "id": "4e30f5af825b",
    "title": "Eruptions in what is now China may explain why life took millions of years to recover after a mass extinction",
    "url": "https://phys.org/news/2026-12-eruptions-china-life-millions-years.html",
@@ -1616,17 +1864,6 @@
    "topics": [
     "Air Quality"
    ],
-   "first_seen": "2026-12-08T01:23:46Z"
-  },
-  {
-   "id": "ab0a6184566b",
-   "title": "3-D atmospheric circulation teleconnections in the Northern Hemisphere",
-   "url": "https://doi.org/10.5194/wcd-7-2403-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-12-07T21:15:59Z",
-   "summary": "",
-   "topics": [],
    "first_seen": "2026-12-08T01:23:46Z"
   },
   {
@@ -1981,6 +2218,17 @@
     "Snow & Winter",
     "Emissions & Policy"
    ],
+   "first_seen": "2026-12-08T01:23:46Z"
+  },
+  {
+   "id": "ab0a6184566b",
+   "title": "3-D atmospheric circulation teleconnections in the Northern Hemisphere",
+   "url": "https://doi.org/10.5194/wcd-7-2403-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-12-06T23:53:12Z",
+   "summary": "",
+   "topics": [],
    "first_seen": "2026-12-08T01:23:46Z"
   },
   {
@@ -2403,17 +2651,6 @@
    "first_seen": "2026-12-04T19:33:28Z"
   },
   {
-   "id": "3f590f06a2dc",
-   "title": "Analysis of systematic biases in equatorial resolved and parameterized wave forcing of the quasi-biennial oscillation in a multi-model ensemble",
-   "url": "https://doi.org/10.5194/wcd-7-2375-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-12-03T21:15:59Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-12-03T13:04:54Z"
-  },
-  {
    "id": "8be268b6abe7",
    "title": "Charlotte, North Carolina, has ambitious plans to reduce car dependency",
    "url": "https://yaleclimateconnections.org/2026/12/charlotte-north-carolina-has-ambitious-plans-to-reduce-car-dependency/",
@@ -2647,6 +2884,17 @@
    "first_seen": "2026-12-03T13:04:54Z"
   },
   {
+   "id": "3f590f06a2dc",
+   "title": "Analysis of systematic biases in equatorial resolved and parameterized wave forcing of the quasi-biennial oscillation in a multi-model ensemble",
+   "url": "https://doi.org/10.5194/wcd-7-2375-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-12-02T23:53:12Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-12-03T13:04:54Z"
+  },
+  {
    "id": "3a1022860f90",
    "title": "Hot weather increases bear conflicts in British Columbia, Canada, study finds",
    "url": "https://phys.org/news/2026-12-hot-weather-conflicts-british-columbia.html",
@@ -2697,19 +2945,6 @@
     "Wildfire & Smoke"
    ],
    "first_seen": "2026-12-04T19:33:28Z"
-  },
-  {
-   "id": "33f06325e9f9",
-   "title": "Past and future evolution of cut-off-low-associated extreme precipitation in Europe",
-   "url": "https://doi.org/10.5194/wcd-7-2355-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-12-02T21:15:59Z",
-   "summary": "",
-   "topics": [
-    "Rain & Flooding"
-   ],
-   "first_seen": "2026-12-02T08:25:29Z"
   },
   {
    "id": "d52f6fcafbe3",
@@ -3059,6 +3294,19 @@
    "summary": "This year's United Nations climate talks in Antalya, Türkiye, broke up without an agreement. Nearly 200 countries spent two weeks arguing about whether the final agreement could even mention phasing out fossil fuels. Apparently, it could not.",
    "topics": [
     "Emissions & Policy"
+   ],
+   "first_seen": "2026-12-02T08:25:29Z"
+  },
+  {
+   "id": "33f06325e9f9",
+   "title": "Past and future evolution of cut-off-low-associated extreme precipitation in Europe",
+   "url": "https://doi.org/10.5194/wcd-7-2355-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-12-01T23:53:12Z",
+   "summary": "",
+   "topics": [
+    "Rain & Flooding"
    ],
    "first_seen": "2026-12-02T08:25:29Z"
   },
@@ -3734,19 +3982,6 @@
    "first_seen": "2026-11-28T18:38:02Z"
   },
   {
-   "id": "d57430877676",
-   "title": "Intermodel differences in seasonal and regional CMIP6 divergent atmospheric heat transport",
-   "url": "https://doi.org/10.5194/wcd-7-2327-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-11-27T21:15:59Z",
-   "summary": "",
-   "topics": [
-    "Heat"
-   ],
-   "first_seen": "2026-11-27T19:45:59Z"
-  },
-  {
    "id": "b518d157e978",
    "title": "The world is experiencing a string of abnormally hot days—and records are being shattered",
    "url": "https://phys.org/news/2026-11-world-experiencing-abnormally-hot-days.html",
@@ -4105,15 +4340,17 @@
    "first_seen": "2026-11-27T19:45:59Z"
   },
   {
-   "id": "92bbbc64d5d2",
-   "title": "Biased MJO causing a lack of QBO–MJO connection in multi-model simulations with a nudged QBO",
-   "url": "https://doi.org/10.5194/wcd-7-2305-2026",
+   "id": "d57430877676",
+   "title": "Intermodel differences in seasonal and regional CMIP6 divergent atmospheric heat transport",
+   "url": "https://doi.org/10.5194/wcd-7-2327-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-26T21:15:59Z",
+   "published": "2026-11-26T23:53:12Z",
    "summary": "",
-   "topics": [],
-   "first_seen": "2026-11-26T19:56:58Z"
+   "topics": [
+    "Heat"
+   ],
+   "first_seen": "2026-11-27T19:45:59Z"
   },
   {
    "id": "f340aa54b5dd",
@@ -4296,6 +4533,17 @@
    "topics": [
     "Oceans & Sea Level"
    ],
+   "first_seen": "2026-11-26T19:56:58Z"
+  },
+  {
+   "id": "92bbbc64d5d2",
+   "title": "Biased MJO causing a lack of QBO–MJO connection in multi-model simulations with a nudged QBO",
+   "url": "https://doi.org/10.5194/wcd-7-2305-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-11-25T23:53:12Z",
+   "summary": "",
+   "topics": [],
    "first_seen": "2026-11-26T19:56:58Z"
   },
   {
@@ -4875,28 +5123,6 @@
    "first_seen": "2026-11-23T22:24:30Z"
   },
   {
-   "id": "0c199cd1d185",
-   "title": "A new simple and accurate measure of baroclinicity in the North Atlantic storm track",
-   "url": "https://doi.org/10.5194/wcd-7-2267-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-11-23T21:15:59Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-11-23T22:24:30Z"
-  },
-  {
-   "id": "fccdf4ca2cb2",
-   "title": "Vertical structure and dynamical regimes of extreme warm events in the Central Mediterranean: a three-dimensional analysis over Rome (Italy)",
-   "url": "https://doi.org/10.5194/wcd-7-2277-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-11-23T21:15:59Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-11-23T22:24:30Z"
-  },
-  {
    "id": "ff6144f93185",
    "title": "Super El Niño will add to Africa's heat crisis—how governments can protect people before it peaks",
    "url": "https://phys.org/news/2026-11-super-el-nio-africa-crisis.html",
@@ -5230,6 +5456,28 @@
    "topics": [
     "Oceans & Sea Level"
    ],
+   "first_seen": "2026-11-23T22:24:30Z"
+  },
+  {
+   "id": "0c199cd1d185",
+   "title": "A new simple and accurate measure of baroclinicity in the North Atlantic storm track",
+   "url": "https://doi.org/10.5194/wcd-7-2267-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-11-22T23:53:12Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-11-23T22:24:30Z"
+  },
+  {
+   "id": "fccdf4ca2cb2",
+   "title": "Vertical structure and dynamical regimes of extreme warm events in the Central Mediterranean: a three-dimensional analysis over Rome (Italy)",
+   "url": "https://doi.org/10.5194/wcd-7-2277-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-11-22T23:53:12Z",
+   "summary": "",
+   "topics": [],
    "first_seen": "2026-11-23T22:24:30Z"
   },
   {
@@ -5863,7 +6111,7 @@
   },
   {
    "id": "1e6042a3c21d",
-   "title": "Quantifying the role of temporal-scale-dependent precipitation change in mass balance in the Dongkemadi Glacier, Tibetan Plateau",
+   "title": "Quantifying the Role of Temporal-Scale-Dependent Precipitation Change in Mass Balance in the Dongkemadi Glacier, Tibetan Plateau",
    "url": "https://doi.org/10.1175/jcli-d-25-0710.1",
    "source": "Journal of Climate",
    "kind": "research",
@@ -7407,17 +7655,6 @@
    "first_seen": "2026-11-13T18:20:25Z"
   },
   {
-   "id": "89d9d83ace10",
-   "title": "Two distinct modes of North American spring temperature evolution shaped by tropical SST regimes and midlatitude circulation",
-   "url": "https://doi.org/10.5194/wcd-7-2251-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-11-12T21:15:59Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-11-12T18:40:19Z"
-  },
-  {
    "id": "7fbf2f53eced",
    "title": "Toxic Salton Sea dust may trigger lung inflammation and reduce gut microbial diversity",
    "url": "https://phys.org/news/2026-11-toxic-salton-sea-trigger-lung.html",
@@ -7698,6 +7935,17 @@
    "topics": [
     "Health & Society"
    ],
+   "first_seen": "2026-11-12T18:40:19Z"
+  },
+  {
+   "id": "89d9d83ace10",
+   "title": "Two distinct modes of North American spring temperature evolution shaped by tropical SST regimes and midlatitude circulation",
+   "url": "https://doi.org/10.5194/wcd-7-2251-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-11-11T23:53:12Z",
+   "summary": "",
+   "topics": [],
    "first_seen": "2026-11-12T18:40:19Z"
   },
   {
@@ -8374,43 +8622,6 @@
    "first_seen": "2026-11-10T18:25:21Z"
   },
   {
-   "id": "f5ede06deac3",
-   "title": "TurboMeter: an attribution framework for aviation turbulence events in a changing climate",
-   "url": "https://doi.org/10.5194/wcd-7-2229-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-11-09T21:15:59Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-11-09T21:15:19Z"
-  },
-  {
-   "id": "93c363655125",
-   "title": "Dynamical precursors to summer temperature extremes on the Antarctic Peninsula",
-   "url": "https://doi.org/10.5194/wcd-7-2213-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-11-09T21:15:59Z",
-   "summary": "",
-   "topics": [
-    "Ice & Polar"
-   ],
-   "first_seen": "2026-11-09T21:15:19Z"
-  },
-  {
-   "id": "d4e700010467",
-   "title": "Understanding the contrasting environments for localised and widespread heavy rainfall in the tropics",
-   "url": "https://doi.org/10.5194/wcd-7-2193-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-11-09T21:15:59Z",
-   "summary": "",
-   "topics": [
-    "Rain & Flooding"
-   ],
-   "first_seen": "2026-11-09T21:15:19Z"
-  },
-  {
    "id": "2e7ea8a401df",
    "title": "How the Southern Ocean helped fuel Earth's warmest climate in 65 million years",
    "url": "https://phys.org/news/2026-11-southern-ocean-fuel-earth-warmest.html",
@@ -8659,6 +8870,43 @@
    "first_seen": "2026-11-09T21:15:19Z"
   },
   {
+   "id": "f5ede06deac3",
+   "title": "TurboMeter: an attribution framework for aviation turbulence events in a changing climate",
+   "url": "https://doi.org/10.5194/wcd-7-2229-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-11-08T23:53:12Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-11-09T21:15:19Z"
+  },
+  {
+   "id": "93c363655125",
+   "title": "Dynamical precursors to summer temperature extremes on the Antarctic Peninsula",
+   "url": "https://doi.org/10.5194/wcd-7-2213-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-11-08T23:53:12Z",
+   "summary": "",
+   "topics": [
+    "Ice & Polar"
+   ],
+   "first_seen": "2026-11-09T21:15:19Z"
+  },
+  {
+   "id": "d4e700010467",
+   "title": "Understanding the contrasting environments for localised and widespread heavy rainfall in the tropics",
+   "url": "https://doi.org/10.5194/wcd-7-2193-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-11-08T23:53:12Z",
+   "summary": "",
+   "topics": [
+    "Rain & Flooding"
+   ],
+   "first_seen": "2026-11-09T21:15:19Z"
+  },
+  {
    "id": "45dd1c05fb40",
    "title": "Heavy rain can more than double glacier speeds in Alaska",
    "url": "https://phys.org/news/2026-11-heavy-glacier-alaska.html",
@@ -8734,17 +8982,6 @@
     "Ice & Polar"
    ],
    "first_seen": "2026-11-07T16:42:47Z"
-  },
-  {
-   "id": "e76274d980c3",
-   "title": "The moisture mode-to-gravity wave spectrum as a framework to define tropical weather systems",
-   "url": "https://doi.org/10.5194/wcd-7-2171-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-11-06T21:15:59Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-11-06T17:47:45Z"
   },
   {
    "id": "3255a35e8610",
@@ -9113,6 +9350,17 @@
    "first_seen": "2026-11-06T17:47:45Z"
   },
   {
+   "id": "e76274d980c3",
+   "title": "The moisture mode-to-gravity wave spectrum as a framework to define tropical weather systems",
+   "url": "https://doi.org/10.5194/wcd-7-2171-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-11-05T23:53:12Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-11-06T17:47:45Z"
+  },
+  {
    "id": "e8ad38c864f4",
    "title": "Las elecciones de mitad de mandato muestran que los latinos podrían ser una fuerza poderosa en materia climática",
    "url": "https://yaleclimateconnections.org/2026/11/oigan-politicos-esta-bien-hablar-sobre-el-cambio-climatico/",
@@ -9122,33 +9370,6 @@
    "summary": "Los votantes latinos están preocupados por el cambio climático y se encuentran entre los más confiados en su capacidad para generar cambios políticos.",
    "topics": [],
    "first_seen": "2026-11-06T17:47:45Z"
-  },
-  {
-   "id": "fc109bd6bc27",
-   "title": "Co-occurrence of atmospheric deserts over Europe with strong positive temperature anomalies, thunderstorms, and dust events",
-   "url": "https://doi.org/10.5194/wcd-7-2133-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-11-05T21:15:59Z",
-   "summary": "",
-   "topics": [
-    "Severe Storms",
-    "Air Quality"
-   ],
-   "first_seen": "2026-11-05T18:27:58Z"
-  },
-  {
-   "id": "a80596971db0",
-   "title": "Boreal autumn to winter North Atlantic atmosphere–ocean coupling in large ensemble climate simulations",
-   "url": "https://doi.org/10.5194/wcd-7-2155-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-11-05T21:15:59Z",
-   "summary": "",
-   "topics": [
-    "Oceans & Sea Level"
-   ],
-   "first_seen": "2026-11-05T18:27:58Z"
   },
   {
    "id": "ac2cb37f753d",
@@ -9398,6 +9619,33 @@
    "published": "2026-11-05T01:00:01Z",
    "summary": "If you partitioned the entire Earth, from just below the surface to the top of the atmosphere, into 1-kilometer-square chunks, there would be billions of them.",
    "topics": [],
+   "first_seen": "2026-11-05T18:27:58Z"
+  },
+  {
+   "id": "fc109bd6bc27",
+   "title": "Co-occurrence of atmospheric deserts over Europe with strong positive temperature anomalies, thunderstorms, and dust events",
+   "url": "https://doi.org/10.5194/wcd-7-2133-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-11-04T23:53:12Z",
+   "summary": "",
+   "topics": [
+    "Severe Storms",
+    "Air Quality"
+   ],
+   "first_seen": "2026-11-05T18:27:58Z"
+  },
+  {
+   "id": "a80596971db0",
+   "title": "Boreal autumn to winter North Atlantic atmosphere–ocean coupling in large ensemble climate simulations",
+   "url": "https://doi.org/10.5194/wcd-7-2155-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-11-04T23:53:12Z",
+   "summary": "",
+   "topics": [
+    "Oceans & Sea Level"
+   ],
    "first_seen": "2026-11-05T18:27:58Z"
   },
   {
@@ -14843,305 +15091,6 @@
    "published": "2026-10-13T12:06:04Z",
    "summary": "",
    "topics": [],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "7a4de357e42d",
-   "title": "Europe's new Sentinel-3C satellite just sent back spectacular images of Earth",
-   "url": "https://www.sciencedaily.com/releases/2026/10/261011211559.htm",
-   "source": "ScienceDaily",
-   "kind": "news",
-   "published": "2026-10-12T23:48:22Z",
-   "summary": "Europe's Sentinel-3C satellite has returned breathtaking images of Earth just two weeks after launch, revealing the snowy Alps, frozen Arctic islands, and brilliant turquoise Caribbean waters.",
-   "topics": [
-    "Snow & Winter",
-    "Ice & Polar",
-    "Forecasting & AI"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "d47f59bc7653",
-   "title": "Scientists uncover the 2.3-billion-year-old secret that helped keep Earth habitable",
-   "url": "https://www.sciencedaily.com/releases/2026/10/261011211602.htm",
-   "source": "ScienceDaily",
-   "kind": "news",
-   "published": "2026-10-12T21:27:10Z",
-   "summary": "Scientists may have solved a 2.3-billion-year-old mystery about how Earth maintained enough oxygen to support life. Ancient rocks reveal that phosphorus recycling in the oceans created a self-sustaining cycle that helped keep oxygen levels high, even as the planet underwent dramatic environmental…",
-   "topics": [
-    "Oceans & Sea Level"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "d86c3a56587f",
-   "title": "Regional radiative feedbacks as drivers of Pacific SST gradients in a hierarchy of models",
-   "url": "https://doi.org/10.1175/jcli-d-25-0576.1",
-   "source": "Journal of Climate",
-   "kind": "research",
-   "published": "2026-10-12T16:15:59Z",
-   "summary": "We explore the relationship between regional radiative feedbacks and large-scale ocean temperature gradients in the Pacific Ocean in a coupled ocean-atmosphere box model with prescribable regional feedback parameters (λ).",
-   "topics": [
-    "Oceans & Sea Level"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "5a474491c66a",
-   "title": "Patterns and dynamics of boreal summer intraseasonal oscillation teleconnections. Part I: The low-frequency (30–90-day) mode",
-   "url": "https://doi.org/10.1175/jcli-d-26-0167.1",
-   "source": "Journal of Climate",
-   "kind": "research",
-   "published": "2026-10-12T16:15:58Z",
-   "summary": "The mechanisms by which the boreal summer intraseasonal oscillation (BSISO) drives extratropical teleconnections remain less well understood than their boreal-winter counterparts.",
-   "topics": [],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "fb68293e87d3",
-   "title": "Selecting climate solutions creates new institutional authority",
-   "url": "https://doi.org/10.1038/s41558-026-02771-1",
-   "source": "Nature Climate Change",
-   "kind": "research",
-   "published": "2026-10-12T15:54:24Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "b13a8f5d6806",
-   "title": "Interactive: Tracking negotiating texts at the COP17 biodiversity summit",
-   "url": "https://www.carbonbrief.org/interactive-tracking-negotiating-texts-at-the-cop17-biodiversity-summit",
-   "source": "Carbon Brief",
-   "kind": "news",
-   "published": "2026-10-12T14:31:06Z",
-   "summary": "Next week, diplomats from around the world will descend on Yerevan, Armenia, to negotiate a series of decisions under the… The post Interactive: Tracking negotiating texts at the COP17 biodiversity summit appeared first on Carbon Brief .",
-   "topics": [
-    "Emissions & Policy"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "5ffa5430c854",
-   "title": "Contribution of the Pacific Decadal Oscillation to Global Mean Sea Level Trends: Revisited",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124649?af=R",
-   "source": "Geophysical Research Letters",
-   "kind": "research",
-   "published": "2026-10-12T14:09:26Z",
-   "summary": "",
-   "topics": [
-    "Oceans & Sea Level"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "d448317f447c",
-   "title": "Repeatable Velocity Fine Structure of Lightning K‐Leaders From a Single VHF Interferometer Made Three‐Dimensional",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125806?af=R",
-   "source": "Geophysical Research Letters",
-   "kind": "research",
-   "published": "2026-10-12T14:06:18Z",
-   "summary": "",
-   "topics": [
-    "Severe Storms"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "a0f5b25e152b",
-   "title": "Symbiont‐Mediated Molybdenum Cycling Shapes Coral Skeletal Mo Isotopes",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL123572?af=R",
-   "source": "Geophysical Research Letters",
-   "kind": "research",
-   "published": "2026-10-12T14:01:56Z",
-   "summary": "",
-   "topics": [
-    "Oceans & Sea Level"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "1ee0e0c3893e",
-   "title": "Weak Positive Discharges Leading to Lightning Initiation",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125703?af=R",
-   "source": "Geophysical Research Letters",
-   "kind": "research",
-   "published": "2026-10-12T13:57:22Z",
-   "summary": "",
-   "topics": [
-    "Severe Storms"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "feff1c69382c",
-   "title": "Petagram‐Scale Dissolved Organic Carbon Stocks in Alaskan Permafrost Soils",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL123633?af=R",
-   "source": "Geophysical Research Letters",
-   "kind": "research",
-   "published": "2026-10-12T13:53:22Z",
-   "summary": "",
-   "topics": [
-    "Ice & Polar",
-    "Emissions & Policy"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "2c30f482b87f",
-   "title": "Structural Compactness of North Atlantic Tropical Cyclone Seeds in Historical and Projected Climates",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124707?af=R",
-   "source": "Geophysical Research Letters",
-   "kind": "research",
-   "published": "2026-10-12T13:51:29Z",
-   "summary": "",
-   "topics": [
-    "Hurricanes & Tropical"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "3371b13aabb6",
-   "title": "Resolution Dependence of the Climate Feedback Parameter in Km‐Scale Climate Models",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124621?af=R",
-   "source": "Geophysical Research Letters",
-   "kind": "research",
-   "published": "2026-10-12T13:48:56Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "7a138fe9cbf3",
-   "title": "Boundary‐Aware Separation of Vortical and Wavy Motions in the Ocean",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124586?af=R",
-   "source": "Geophysical Research Letters",
-   "kind": "research",
-   "published": "2026-10-12T13:48:54Z",
-   "summary": "",
-   "topics": [
-    "Oceans & Sea Level"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "edfb5a4a6204",
-   "title": "Morphological Characteristics of Tropical Precipitation Features Producing Extreme Instantaneous Rain Rates in GPM and DYAMOND Global Storm Resolving Models",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124306?af=R",
-   "source": "Geophysical Research Letters",
-   "kind": "research",
-   "published": "2026-10-12T13:47:49Z",
-   "summary": "",
-   "topics": [
-    "Rain & Flooding"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "10a4b990b895",
-   "title": "Quantifying Deep Ocean Methane Along the Central Chilean Margin",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124079?af=R",
-   "source": "Geophysical Research Letters",
-   "kind": "research",
-   "published": "2026-10-12T13:40:15Z",
-   "summary": "",
-   "topics": [
-    "Oceans & Sea Level",
-    "Emissions & Policy"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "fba4ef6d4107",
-   "title": "Predominance of Externally Mixed Black Carbon Over the Tibetan Plateau During the Asian Summer Monsoon",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124246?af=R",
-   "source": "Geophysical Research Letters",
-   "kind": "research",
-   "published": "2026-10-12T13:39:17Z",
-   "summary": "",
-   "topics": [
-    "Rain & Flooding",
-    "Emissions & Policy"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "aae73364467e",
-   "title": "Future Northeastward Shift of Extratropical Transition of Tropical Cyclones Over the North Atlantic in Downscaling Projections",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122052?af=R",
-   "source": "Geophysical Research Letters",
-   "kind": "research",
-   "published": "2026-10-12T13:37:32Z",
-   "summary": "",
-   "topics": [
-    "Hurricanes & Tropical"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "7acfe577ecac",
-   "title": "Unexpected Inter‐Annual Variability in Methane Emissions From Western Siberia’s Oil and Gas Sector",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122886?af=R",
-   "source": "Geophysical Research Letters",
-   "kind": "research",
-   "published": "2026-10-12T13:33:25Z",
-   "summary": "",
-   "topics": [
-    "Emissions & Policy"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "5fa8a928b35d",
-   "title": "Reassessing Methanesulfonic Acid as a Sea Ice Proxy: An Example From the Weddell Sea Sector",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124543?af=R",
-   "source": "Geophysical Research Letters",
-   "kind": "research",
-   "published": "2026-10-12T13:32:27Z",
-   "summary": "",
-   "topics": [
-    "Ice & Polar",
-    "Emissions & Policy"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "54f0b7fdf008",
-   "title": "Coherent Turbulence Signatures Preceding Warm Rain Events From Collocated Cloud Radar and Wind Profiler Observations Across China",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125433?af=R",
-   "source": "Geophysical Research Letters",
-   "kind": "research",
-   "published": "2026-10-12T13:24:38Z",
-   "summary": "",
-   "topics": [
-    "Forecasting & AI"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "297e809e91c5",
-   "title": "Interpreting Air Temperature Trends Across the Antarctic Peninsula Between 1979 and 2025",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125798?af=R",
-   "source": "Geophysical Research Letters",
-   "kind": "research",
-   "published": "2026-10-12T13:22:37Z",
-   "summary": "",
-   "topics": [
-    "Ice & Polar"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "d2237c556deb",
-   "title": "NASA captures a stunning transformation in Australia's red outback",
-   "url": "https://www.sciencedaily.com/releases/2026/10/261008102710.htm",
-   "source": "ScienceDaily",
-   "kind": "news",
-   "published": "2026-10-12T08:19:03Z",
-   "summary": "Australia's normally dry, rust-colored outback has erupted into a spectacular carpet of wildflowers after unusually heavy rains, potentially producing its most impressive bloom in nearly 20 years.",
-   "topics": [
-    "Rain & Flooding"
-   ],
    "first_seen": "2026-10-21T01:46:18Z"
   }
  ]
