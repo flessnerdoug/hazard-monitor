@@ -1,6 +1,340 @@
 {
  "items": [
   {
+   "id": "192fbcd06cf4",
+   "title": "Exploring the way methane sinks in Kyoto forests",
+   "url": "https://phys.org/news/2026-12-exploring-methane-kyoto-forests.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-21T19:40:06Z",
+   "summary": "From their canopies to their soil, forests have been working overtime to keep pollution and the climate under control.",
+   "topics": [
+    "Emissions & Policy"
+   ],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
+   "id": "89c2ee57cd6c",
+   "title": "Air pollution linked to faster biological aging in women",
+   "url": "https://phys.org/news/2026-12-air-pollution-linked-faster-biological.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-21T19:00:09Z",
+   "summary": "Women living downwind of a coal-fired power plant in Farakka, eastern India, show signs of faster biological aging than men.",
+   "topics": [
+    "Air Quality"
+   ],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
+   "id": "dbbd23c974f1",
+   "title": "New, experimental high-tide flooding outlook predicts up to 6 months ahead",
+   "url": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
+   "source": "NOAA News",
+   "kind": "news",
+   "published": "2026-12-21T18:36:45Z",
+   "summary": "",
+   "topics": [
+    "Rain & Flooding"
+   ],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
+   "id": "a39b1894cadf",
+   "title": "The holidays are on track to finalize an unsettling U.S. record",
+   "url": "https://yaleclimateconnections.org/2026/12/the-holidays-are-on-track-to-finalize-an-unsettling-u-s-record/",
+   "source": "Yale Climate Connections",
+   "kind": "news",
+   "published": "2026-12-21T18:29:21Z",
+   "summary": "Despite Seattle getting clobbered by a pre-holiday snowstorm, widespread mildness is set to seal the deal on 2026 becoming the nation’s warmest year in history.",
+   "topics": [
+    "Snow & Winter"
+   ],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
+   "id": "f86148976dd4",
+   "title": "Amazon deforestation can mean more rain locally but less across larger areas",
+   "url": "https://phys.org/news/2026-12-amazon-deforestation-locally-larger-areas.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-21T18:20:10Z",
+   "summary": "The Amazon rainforest plays an important role in the regional water cycle. Trees absorb water from the soil and release it into the atmosphere through their leaves. Some of this moisture subsequently falls as rain, either in the same area or farther away.",
+   "topics": [],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
+   "id": "63bdca85abf0",
+   "title": "Interdecadal Change of Winter Marine Cold Spells and Their Driving Processes in the Taiwan Strait during 1985–2025",
+   "url": "https://doi.org/10.1175/jcli-d-25-0678.1",
+   "source": "Journal of Climate",
+   "kind": "research",
+   "published": "2026-12-21T17:38:37Z",
+   "summary": "Despite a global decline in marine cold spells (MCSs) under ongoing warming, the Taiwan Strait has experienced a pronounced increase in wintertime MCS frequency and persistence since ∼2011.",
+   "topics": [],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
+   "id": "9ed978068a1d",
+   "title": "Influence of late-winter Arctic polar vortex on spring ecosystem water use efficiency in Northeast Asia",
+   "url": "https://doi.org/10.1175/jcli-d-26-0026.1",
+   "source": "Journal of Climate",
+   "kind": "research",
+   "published": "2026-12-21T17:38:36Z",
+   "summary": "Given that water use efficiency (WUE) reflects ecosystem adaptability to climate change, understanding drivers behind variations in ecosystem WUE is critical. In this study, we investigate the linkage between Arctic polar vortex variability and spring ecosystem WUE in Northeast Asia (NEA).",
+   "topics": [
+    "Snow & Winter",
+    "Ice & Polar"
+   ],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
+   "id": "83f03ba3fb2e",
+   "title": "Study finds air quality in offices may affect employees' mood",
+   "url": "https://phys.org/news/2026-12-air-quality-offices-affect-employees.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-21T16:40:07Z",
+   "summary": "In open-plan offices across the world, workers spend most of their day under the same lights, in the same air. Lighting, temperature and noise are well-known influences on well-being, but something less visible may also be a factor at work: the chemistry between ozone and the people in the room.",
+   "topics": [
+    "Air Quality"
+   ],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
+   "id": "524ea4f2a937",
+   "title": "The salty depths of ice shelves may creep a bit faster than we thought",
+   "url": "https://phys.org/news/2026-12-salty-depths-ice-shelves-bit.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-21T15:40:04Z",
+   "summary": "Though Antarctica's ice shelves look solid from afar, they are actually slowly flowing as the ice deforms under its own massive weight. This deformation, or creep, occurs in both ice shelves and glaciers.",
+   "topics": [
+    "Ice & Polar"
+   ],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
+   "id": "b0c8cb45f385",
+   "title": "Antarctic sea ice loss reshapes marine ecosystems as krill fishery shifts",
+   "url": "https://phys.org/news/2026-12-antarctic-sea-ice-loss-reshapes.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-21T15:00:08Z",
+   "summary": "Despite Antarctica's remoteness, what happens to the icy continent and its ecosystem is deeply tied to daily life due to its global influence on the climate and nutrient flows.",
+   "topics": [
+    "Ice & Polar"
+   ],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
+   "id": "b99410cc6122",
+   "title": "AI uses dashcam footage to spot overlooked flooding in New York City",
+   "url": "https://phys.org/news/2026-12-ai-dashcam-footage-overlooked-york.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-21T13:40:05Z",
+   "summary": "More than 100,000 New Yorkers live in areas at high risk of flooding that were overlooked by existing monitoring methods, according to a new study from Cornell researchers.",
+   "topics": [
+    "Rain & Flooding",
+    "Forecasting & AI"
+   ],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
+   "id": "8a214d39d21b",
+   "title": "Turning high-yield feedstock crops into domestic oil factories",
+   "url": "https://phys.org/news/2026-12-high-yield-feedstock-crops-domestic.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-21T12:00:05Z",
+   "summary": "There is rising U.S. demand for oil needed to make many industrial and household products, as well as to increase the supply of liquid fuels for aviation, maritime shipping and heavy-duty transport.",
+   "topics": [
+    "Health & Society"
+   ],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
+   "id": "f56efb1db947",
+   "title": "DNA could help track water contamination from leaky septic systems",
+   "url": "https://phys.org/news/2026-12-dna-track-contamination-leaky-septic.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-21T12:00:01Z",
+   "summary": "Researchers at the University of Cincinnati showed how mitochondrial DNA testing can help protect drinking water by tracking sources of contamination.",
+   "topics": [
+    "Health & Society"
+   ],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
+   "id": "a79dfce0475e",
+   "title": "El calentamiento de los mares asesta un golpe devastador al segundo mayor arrecife de barrera del mundo.",
+   "url": "https://yaleclimateconnections.org/2026/12/el-calentamiento-de-los-mares-asesta-un-golpe-devastador-al-segundo-mayor-arrecife-de-barrera-del-mundo/",
+   "source": "Yale Climate Connections",
+   "kind": "news",
+   "published": "2026-12-21T12:00:00Z",
+   "summary": "El arrecife mesoamericano, en el mar Caribe, perdió casi la mitad de su cobertura de coral en dos años.",
+   "topics": [
+    "Oceans & Sea Level"
+   ],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
+   "id": "8415c61ae6bf",
+   "title": "A deadly deer disease that causes bleeding is on the rise in North Dakota",
+   "url": "https://yaleclimateconnections.org/2026/12/a-deadly-deer-disease-that-causes-bleeding-is-on-the-rise-in-north-dakota/",
+   "source": "Yale Climate Connections",
+   "kind": "news",
+   "published": "2026-12-21T11:59:00Z",
+   "summary": "Epizootic hemorrhagic disease is spread by tiny bugs that benefit from longer, warmer seasons.",
+   "topics": [],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
+   "id": "7384c934fcaf",
+   "title": "Daily weather in Zanzibar, 1838-1844: Meteorological observations from the papers of Richard P. Waters",
+   "url": "https://doi.org/10.1175/bams-d-26-0069.1",
+   "source": "Bulletin of the AMS",
+   "kind": "research",
+   "published": "2026-12-21T11:30:18Z",
+   "summary": "Historical daily weather observations are important for understanding extreme events in context and weather variability over multiple timescales. In eastern Africa, few digitized datasets of daily weather exist before the creation of national meteorological networks during the twentieth century.",
+   "topics": [],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
+   "id": "018a55fb9fb1",
+   "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
+   "source": "ScienceDaily",
+   "kind": "news",
+   "published": "2026-12-21T10:18:40Z",
+   "summary": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone layer’s long-term recovery remains on track.",
+   "topics": [
+    "Snow & Winter",
+    "Ice & Polar",
+    "Forecasting & AI",
+    "Air Quality"
+   ],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
+   "id": "33928cc7ad8b",
+   "title": "Funding for local adaptation",
+   "url": "https://doi.org/10.1038/s41558-026-02843-2",
+   "source": "Nature Climate Change",
+   "kind": "research",
+   "published": "2026-12-21T10:03:17Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
+   "id": "a1452c7b7402",
+   "title": "Indonesia seeds clouds hoping to limit floods, landslides",
+   "url": "https://phys.org/news/2026-12-indonesia-seeds-clouds-limit-landslides.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-21T09:24:16Z",
+   "summary": "Planes are crisscrossing the skies over Indonesia's Sumatra and Java islands, seeding clouds in a bid to move rainfall from land to sea as flooding has damaged hundreds of homes across the vast archipelago and claimed at least three lives, officials said Monday.",
+   "topics": [
+    "Rain & Flooding"
+   ],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
+   "id": "62e73b778106",
+   "title": "Compound Heatwave Drought Conditions Amplify Global Fire Activity",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125286?af=R",
+   "source": "Geophysical Research Letters",
+   "kind": "research",
+   "published": "2026-12-21T03:06:26Z",
+   "summary": "",
+   "topics": [
+    "Heat",
+    "Drought & Water",
+    "Wildfire & Smoke"
+   ],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
+   "id": "3510d472d7b4",
+   "title": "Record‐Breaking 2026 Early‐Winter Antarctic Peninsula Heatwave Amplified by Eastward‐Shifting Tropical Convection",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126574?af=R",
+   "source": "Geophysical Research Letters",
+   "kind": "research",
+   "published": "2026-12-21T02:54:15Z",
+   "summary": "",
+   "topics": [
+    "Heat",
+    "Ice & Polar"
+   ],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
+   "id": "acdb65b9b0d3",
+   "title": "Baroclinic Annular Mode Modulates Global Atmospheric Rivers and Extreme Precipitation",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126227?af=R",
+   "source": "Geophysical Research Letters",
+   "kind": "research",
+   "published": "2026-12-21T02:52:53Z",
+   "summary": "",
+   "topics": [
+    "Rain & Flooding"
+   ],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
+   "id": "389dd77042f7",
+   "title": "Using satellites and traditional knowledge to map nature's grocery store",
+   "url": "https://phys.org/news/2026-12-satellites-traditional-knowledge-nature-grocery.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-20T23:30:01Z",
+   "summary": "Wetlands are nature's grocery store, and just as in a grocery store, it's important to know what's in stock and where. Weather conditions, remoteness and accessibility make northern Australia's wetlands notoriously hard to map, but a combination of satellite imagery, Indigenous knowledge and…",
+   "topics": [
+    "Forecasting & AI"
+   ],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
+   "id": "714ff81ab752",
+   "title": "Machine learning finds thousands of previously undetected earthquakes off Puerto Rico",
+   "url": "https://phys.org/news/2026-12-machine-thousands-previously-undetected-earthquakes.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-20T22:00:02Z",
+   "summary": "An SMU-led research team has more than doubled the number of earthquakes detected in a seismically active zone north of Puerto Rico and the Virgin Islands by combining several existing machine learning tools. Many of the earthquakes were small.",
+   "topics": [
+    "Forecasting & AI"
+   ],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
+   "id": "8b06b6b0d031",
+   "title": "Second delay for global climate framework for shipping",
+   "url": "https://phys.org/news/2026-12-delay-global-climate-framework-shipping.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-20T17:00:04Z",
+   "summary": "The shipping industry is still waiting on a new global climate framework. This is the second postponement, as member states of the International Maritime Organization (IMO) have yet again been unable to agree.",
+   "topics": [],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
+   "id": "60a6087441d6",
+   "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
+   "source": "ScienceDaily",
+   "kind": "news",
+   "published": "2026-12-20T14:22:17Z",
+   "summary": "Ancient sediment buried beneath a former secret U.S. military base reveals that Greenland’s ice sheet experienced a dramatic retreat when summers were just 4.7°C (8.5°F) warmer than today.",
+   "topics": [
+    "Ice & Polar"
+   ],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
    "id": "ec175094bdd6",
    "title": "New research uncovers hidden steps in breaking down 'forever chemicals'",
    "url": "https://phys.org/news/2026-12-uncovers-hidden-chemicals.html",
@@ -38,6 +372,31 @@
     "Emissions & Policy"
    ],
    "first_seen": "2026-12-20T15:55:45Z"
+  },
+  {
+   "id": "ec039b7c27cd",
+   "title": "Rising seas are quietly swallowing thousands of acres of American farmland",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035457.htm",
+   "source": "ScienceDaily",
+   "kind": "news",
+   "published": "2026-12-19T15:04:49Z",
+   "summary": "Ghost forests have become striking symbols of rising seas, but coastal farmland may be disappearing even faster. Researchers discovered that saltwater intrusion is transforming farmland into marshland at nearly twice the rate observed in forests, with approximately 25,000 acres of agricultural land…",
+   "topics": [
+    "Oceans & Sea Level",
+    "Health & Society"
+   ],
+   "first_seen": "2026-12-21T20:01:55Z"
+  },
+  {
+   "id": "54444c6ff566",
+   "title": "A single volcanic eruption could plunge Earth into centuries of cold",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212075405.htm",
+   "source": "ScienceDaily",
+   "kind": "news",
+   "published": "2026-12-19T13:30:03Z",
+   "summary": "Scientists have discovered that powerful volcanic eruptions likely triggered Earth's mysterious centuries-long cold periods by setting off a cascading series of climate disruptions.",
+   "topics": [],
+   "first_seen": "2026-12-21T20:01:55Z"
   },
   {
    "id": "b98662c8ca26",
@@ -181,7 +540,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2553-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-18T21:29:07Z",
+   "published": "2026-12-18T21:32:07Z",
    "summary": "",
    "topics": [
     "Rain & Flooding",
@@ -877,7 +1236,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2535-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-16T21:29:07Z",
+   "published": "2026-12-16T21:32:07Z",
    "summary": "",
    "topics": [
     "Rain & Flooding"
@@ -2125,7 +2484,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2519-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-11T21:29:07Z",
+   "published": "2026-12-11T21:32:07Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-12T03:55:13Z"
@@ -2619,7 +2978,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2481-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-10T21:29:07Z",
+   "published": "2026-12-10T21:32:07Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-11T04:03:15Z"
@@ -2630,7 +2989,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2501-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-10T21:29:07Z",
+   "published": "2026-12-10T21:32:07Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-11T04:03:15Z"
@@ -3297,7 +3656,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2463-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-08T21:29:07Z",
+   "published": "2026-12-08T21:32:07Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-08T22:11:31Z"
@@ -3308,7 +3667,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2419-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-08T21:29:07Z",
+   "published": "2026-12-08T21:32:07Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-08T22:11:31Z"
@@ -3319,7 +3678,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2437-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-08T21:29:07Z",
+   "published": "2026-12-08T21:32:07Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-08T22:11:31Z"
@@ -3643,7 +4002,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2403-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-07T21:29:07Z",
+   "published": "2026-12-07T21:32:07Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-08T01:23:46Z"
@@ -4427,7 +4786,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2375-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-03T21:29:07Z",
+   "published": "2026-12-03T21:32:07Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-03T13:04:54Z"
@@ -4710,7 +5069,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2355-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-02T21:29:07Z",
+   "published": "2026-12-02T21:32:07Z",
    "summary": "",
    "topics": [
     "Rain & Flooding"
@@ -5758,7 +6117,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2327-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-27T21:29:07Z",
+   "published": "2026-11-27T21:32:07Z",
    "summary": "",
    "topics": [
     "Heat"
@@ -6037,12 +6396,12 @@
   },
   {
    "id": "1804ab3be046",
-   "title": "Exploring China’s snowbelt through the Eastern CHina cOld-air outbrEak Snowfall (ECHOES) Field Campaign",
+   "title": "Exploring China’s Snowbelt through the Eastern China Cold-Air Outbreak Snowfall (ECHOES) Field Campaign",
    "url": "https://doi.org/10.1175/bams-d-26-0022.1",
    "source": "Bulletin of the AMS",
    "kind": "research",
    "published": "2026-11-27T10:46:01Z",
-   "summary": "The Eastern CHina cOld-air outbrEak Snowfall (ECHOES) is a collective field campaign to study shallow convective snowstorms during the winters of 2024/2025 and 2025/2026.",
+   "summary": "The Eastern China Cold-Air Outbreak Snowfall (ECHOES) is a collective field campaign to study shallow convective snowstorms during the winters of 2024/2025 and 2025/2026.",
    "topics": [
     "Snow & Winter"
    ],
@@ -6129,7 +6488,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2305-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-26T21:29:07Z",
+   "published": "2026-11-26T21:32:07Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-26T19:56:58Z"
@@ -6899,7 +7258,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2267-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-23T21:29:07Z",
+   "published": "2026-11-23T21:32:07Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-23T22:24:30Z"
@@ -6910,7 +7269,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2277-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-23T21:29:07Z",
+   "published": "2026-11-23T21:32:07Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-23T22:24:30Z"
@@ -9219,12 +9578,12 @@
   },
   {
    "id": "fcfea871d67c",
-   "title": "The Greenfield, Iowa, Tornado (2024): Wind-Damage Relationships, Novel LDR Dual-Polarization Analysis, and Integrated DOW/Video Analysis of Turbine Destruction",
+   "title": "The Greenfield, Iowa, Tornado (2024): Wind–Damage Relationships, Novel LDR Dual-Polarization Analysis, and Integrated DOW/Video Analysis of Turbine Destruction",
    "url": "https://doi.org/10.1175/bams-d-25-0235.1",
    "source": "Bulletin of the AMS",
    "kind": "research",
    "published": "2026-11-13T15:02:00Z",
-   "summary": "On 21-May-2024 an intense tornado passed through Greenfield, Iowa, destroying many structures, including several commercial wind turbines, killing four people, tracking over 70 km, and sometimes traveling at speeds exceeding 30 m s −1 .",
+   "summary": "On 21 May 2024, an intense tornado passed through Greenfield, Iowa, destroying many structures, including several commercial wind turbines, killing four people, tracking over 70 km, and sometimes traveling at speeds exceeding 30 m s −1 .",
    "topics": [
     "Severe Storms"
    ],
@@ -9431,7 +9790,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2251-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-12T21:29:07Z",
+   "published": "2026-11-12T21:32:07Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-12T18:40:19Z"
@@ -10385,7 +10744,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2229-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-09T21:29:07Z",
+   "published": "2026-11-09T21:32:07Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-09T21:15:19Z"
@@ -10396,7 +10755,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2213-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-09T21:29:07Z",
+   "published": "2026-11-09T21:32:07Z",
    "summary": "",
    "topics": [
     "Ice & Polar"
@@ -10409,7 +10768,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2193-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-09T21:29:07Z",
+   "published": "2026-11-09T21:32:07Z",
    "summary": "",
    "topics": [
     "Rain & Flooding"
@@ -10747,7 +11106,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2171-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-06T21:29:07Z",
+   "published": "2026-11-06T21:32:07Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-06T17:47:45Z"
@@ -15419,305 +15778,6 @@
    "summary": "A new study, led by IIASA researchers and coauthored by UNEP colleagues, finds that if governments fully implement their methane reduction plans, they could reduce global emissions by 11% between 2020 and 2030.",
    "topics": [
     "Emissions & Policy"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "3a17e0212c2d",
-   "title": "AI helps reveal what sustainability issues companies emphasize",
-   "url": "https://phys.org/news/2026-10-ai-reveal-sustainability-issues-companies.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-19T19:40:06Z",
-   "summary": "Every loaf of bread has a carbon footprint, a supply chain and a workforce behind it. As climate change, food safety and labor rights attract growing attention, corporate disclosures on environmental, social and governance (ESG) issues are becoming increasingly important.",
-   "topics": [
-    "Forecasting & AI",
-    "Emissions & Policy"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "79b62629059d",
-   "title": "Impacts of solar climate intervention on extreme climate events: recent advances, opportunities and challenges",
-   "url": "https://doi.org/10.1175/bams-d-26-0327.1",
-   "source": "Bulletin of the AMS",
-   "kind": "research",
-   "published": "2026-10-19T19:37:32Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "69b36f19f62f",
-   "title": "The Aerosol Model Benchmarking Repository and Standards (AMBRS) Initiative",
-   "url": "https://doi.org/10.1175/bams-d-25-0100.1",
-   "source": "Bulletin of the AMS",
-   "kind": "research",
-   "published": "2026-10-19T19:37:31Z",
-   "summary": "Aerosol processes are a leading source of uncertainty in predicting human impacts on Earth’s energy balance and air quality.",
-   "topics": [
-    "Air Quality"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "351d9bac446b",
-   "title": "Cutting air pollution and greenhouse gases could save Africa billions while improving health",
-   "url": "https://phys.org/news/2026-10-air-pollution-greenhouse-gases-africa.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-19T18:20:08Z",
-   "summary": "Lowering air pollution in Africa has many economic benefits, according to new research by environmental scientists Chris Malley, Kevin Hicks and Caroline Sawe.",
-   "topics": [
-    "Air Quality",
-    "Health & Society"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "74453d1cefb5",
-   "title": "Social norms and infrastructure could help climate transitions stick",
-   "url": "https://phys.org/news/2026-10-social-norms-infrastructure-climate-transitions.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-19T18:20:01Z",
-   "summary": "During the COVID-19 pandemic, air travel declined dramatically. Many view the disruption as a potential tipping point for reducing emissions from the aviation sector.",
-   "topics": [
-    "Emissions & Policy",
-    "Health & Society"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "5608df154794",
-   "title": "Many data centers are located where water resources are limited",
-   "url": "https://phys.org/news/2026-10-centers-resources-limited.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-19T18:00:01Z",
-   "summary": "One-quarter of the world's data centers are located in areas where water demand exceeds supply for at least one month each year, according to a new global analysis.",
-   "topics": [
-    "Drought & Water"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "43cd1f78dd34",
-   "title": "Earth's core may have been leaking hydrogen for billions of years",
-   "url": "https://phys.org/news/2026-10-earth-core-leaking-hydrogen-billions.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-19T17:30:01Z",
-   "summary": "When Earth formed billions of years ago, its metallic core was wrapped in a global ocean of molten rock, which eventually cooled and crystallized to form the mantle.",
-   "topics": [
-    "Oceans & Sea Level",
-    "Emissions & Policy"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "357fb85e789f",
-   "title": "Decadal Changes in the Monthly Variance and Persistence of Simulated Antarctic Sea Ice Anomalies",
-   "url": "https://doi.org/10.1175/jcli-d-26-0199.1",
-   "source": "Journal of Climate",
-   "kind": "research",
-   "published": "2026-10-19T15:59:30Z",
-   "summary": "During the last decade, Antarctic sea ice area has undergone dramatic change, and anomalies have become much larger and longer-lived relative to earlier in the satellite record.",
-   "topics": [
-    "Ice & Polar",
-    "Forecasting & AI"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "eb8a351a7976",
-   "title": "Indian Ocean Dipole Impacts on Autumn Heat and Early Winter Precipitation over the Arabian Peninsula",
-   "url": "https://doi.org/10.1175/jcli-d-25-0683.1",
-   "source": "Journal of Climate",
-   "kind": "research",
-   "published": "2026-10-19T15:59:29Z",
-   "summary": "The Indian Ocean dipole (IOD) exerts a season-spanning influence on Arabian Peninsula (AP) climate, modulating both autumn [September–November (SON)] heat and early winter [October–December (OND)] precipitation.",
-   "topics": [
-    "Heat",
-    "Rain & Flooding",
-    "Oceans & Sea Level"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "1f661d21094d",
-   "title": "Exploring Recent Changes in Tornado Activity via an Environment-Based Tornado Count Model for CMIP6 Applications",
-   "url": "https://doi.org/10.1175/jcli-d-25-0441.1",
-   "source": "Journal of Climate",
-   "kind": "research",
-   "published": "2026-10-19T15:59:29Z",
-   "summary": "Tornadoes cause extreme, localized loss of life and property. Therefore, it is of societal importance to understand how tornado activity may be influenced by climate and climate change.",
-   "topics": [
-    "Severe Storms"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "93a9232c560e",
-   "title": "Nonlinear Amplification of Summer Extreme Heat Events in Northeast China and Mongolia by the Preceding Winter Northeast Pacific Cold Blob and Spring Indo-Pacific Warm Pool SST",
-   "url": "https://doi.org/10.1175/jcli-d-26-0013.1",
-   "source": "Journal of Climate",
-   "kind": "research",
-   "published": "2026-10-19T15:59:28Z",
-   "summary": "Summer extreme heat events pose severe risks to society and ecosystems. This study reveals a significant synergistic effect between the preceding winter negative Northeast Pacific sea surface temperature anomalies (nNEP SSTA), known as the “cold blob”, and spring negative Indo-Pacific Warm Pool SST…",
-   "topics": [
-    "Heat"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "6938f5510a09",
-   "title": "Alaska’s monster tsunami sent water 1,580 feet up a mountain",
-   "url": "https://www.sciencedaily.com/releases/2026/10/261018205047.htm",
-   "source": "ScienceDaily",
-   "kind": "news",
-   "published": "2026-10-19T13:09:18Z",
-   "summary": "A massive landslide in Alaska triggered the second-highest tsunami ever recorded, sending water and debris 1,580 feet up a mountainside just hours after tourists visited the area.",
-   "topics": [],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "dde53cc6739e",
-   "title": "Something strange is happening beneath a volcano near 2 million people",
-   "url": "https://www.sciencedaily.com/releases/2026/10/261018205039.htm",
-   "source": "ScienceDaily",
-   "kind": "news",
-   "published": "2026-10-19T12:35:09Z",
-   "summary": "Scientists have discovered evidence of two hidden magma sources beneath Nicaragua’s Masaya volcano, where satellite observations revealed mysterious ground movements suggesting magma is shifting deep underground.",
-   "topics": [
-    "Forecasting & AI"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "1d0d42764b1f",
-   "title": "More Frequent Atmospheric Rivers and Associated Precipitation Extremes Induced by the Baroclinic Annular Mode",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124953?af=R",
-   "source": "Geophysical Research Letters",
-   "kind": "research",
-   "published": "2026-10-19T11:12:27Z",
-   "summary": "",
-   "topics": [
-    "Rain & Flooding"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "7ee56abfc2ad",
-   "title": "How Microporosity Shapes Carbonate Hydraulic Behavior: A Digital Rock Physics Perspective",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126174?af=R",
-   "source": "Geophysical Research Letters",
-   "kind": "research",
-   "published": "2026-10-19T11:07:14Z",
-   "summary": "",
-   "topics": [
-    "Emissions & Policy"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "cd0cd93fe034",
-   "title": "Researchers advance aquifer mapping using remote sensing and statistical models to improve groundwater management",
-   "url": "https://phys.org/news/2026-10-advance-aquifer-remote-statistical-groundwater.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-19T11:00:02Z",
-   "summary": "Groundwater in many areas of the U.S. and across the globe is being depleted as pumping for drinking water and agriculture outpaces nature's ability to refill aquifers.",
-   "topics": [
-    "Drought & Water",
-    "Health & Society"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "41b1b0d20089",
-   "title": "Indigenous leaders have climate solutions. This group helps them get funding.",
-   "url": "https://yaleclimateconnections.org/2026/10/indigenous-leaders-have-climate-solutions-this-group-helps-them-get-funding/",
-   "source": "Yale Climate Connections",
-   "kind": "news",
-   "published": "2026-10-19T11:00:00Z",
-   "summary": "The Indigenous Earth Fund recently awarded $1 million to Native-led projects that aim to restore the planet.",
-   "topics": [],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "a183bcfd5486",
-   "title": "Rain gardens and trees are helping Pittsburgh reduce flooding",
-   "url": "https://yaleclimateconnections.org/2026/10/rain-gardens-and-trees-are-helping-pittsburgh-reduce-flooding/",
-   "source": "Yale Climate Connections",
-   "kind": "news",
-   "published": "2026-10-19T10:59:00Z",
-   "summary": "‘Green’ infrastructure can help control stormwater and prevent polluted wastewater from overflowing into rivers and streams.",
-   "topics": [
-    "Rain & Flooding",
-    "Health & Society"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "fd0f2c462d4f",
-   "title": "Rare diseases are an overlooked dimension in climate–health adaptation",
-   "url": "https://doi.org/10.1038/s41558-026-02770-2",
-   "source": "Nature Climate Change",
-   "kind": "research",
-   "published": "2026-10-19T09:03:44Z",
-   "summary": "",
-   "topics": [
-    "Health & Society"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "48bc08ffc274",
-   "title": "Factoring daily weather extremes into glacier models reveals greater ice loss and faster sea-level rise",
-   "url": "https://phys.org/news/2026-10-factoring-daily-weather-extremes-glacier.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-19T09:00:01Z",
-   "summary": "A new study led by researchers at ETH Zurich (Switzerland) and the Vrije Universiteit Brussel (Belgium) reveals that glaciers worldwide could lose ice faster than previously projected.",
-   "topics": [
-    "Ice & Polar",
-    "Oceans & Sea Level"
-   ],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "62add83598b3",
-   "title": "Declining Surface Solar Radiation Resources in Polar Regions Under Global Warming",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125763?af=R",
-   "source": "Geophysical Research Letters",
-   "kind": "research",
-   "published": "2026-10-19T03:50:38Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "c1509d8b876e",
-   "title": "Probing Atmospheric Gravity‐Wave‐Relevant Representations in a Weather Foundation Model via Multi‐Method Fine‐Tuning",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124619?af=R",
-   "source": "Geophysical Research Letters",
-   "kind": "research",
-   "published": "2026-10-19T03:41:35Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-10-21T01:46:18Z"
-  },
-  {
-   "id": "c501ebbbe5ea",
-   "title": "Super Typhoon Champi intensifies to a Cat 5 after battering Guam",
-   "url": "https://yaleclimateconnections.org/2026/10/super-typhoon-champi-intensifies-to-a-cat-5-after-battering-guam/",
-   "source": "Yale Climate Connections",
-   "kind": "news",
-   "published": "2026-10-18T18:59:20Z",
-   "summary": "As Champi buzzsaws its way across the Western Pacific this week, the U.S. coast from North Carolina to New Jersey is bracing for several days of high water from a slow-moving nor'easter that could take on subtropical characteristics.",
-   "topics": [
-    "Hurricanes & Tropical"
    ],
    "first_seen": "2026-10-21T01:46:18Z"
   }
