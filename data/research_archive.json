@@ -1,6 +1,19 @@
 {
  "items": [
   {
+   "id": "8846a1cd83a7",
+   "title": "Investigating Inductive Biases for Machine Learning Emulation of Sudden Stratospheric Warmings in Idealized Isca Simulations",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125017?af=R",
+   "source": "Geophysical Research Letters",
+   "kind": "research",
+   "published": "2026-12-26T07:46:00Z",
+   "summary": "",
+   "topics": [
+    "Forecasting & AI"
+   ],
+   "first_seen": "2026-12-26T16:45:18Z"
+  },
+  {
    "id": "8bd18a8d71a5",
    "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
    "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
@@ -1195,7 +1208,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2553-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-18T21:09:03Z",
+   "published": "2026-12-18T21:20:07Z",
    "summary": "",
    "topics": [
     "Rain & Flooding",
@@ -1899,6 +1912,19 @@
    "first_seen": "2026-12-17T17:01:46Z"
   },
   {
+   "id": "cd26c6b889b8",
+   "title": "Leveraging multi-scale moisture dynamical control for topographic heavy rainfall: a monsoon-wide classification strategy with high-resolution downscaling over Taiwan",
+   "url": "https://doi.org/10.5194/wcd-7-2535-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-12-16T21:20:07Z",
+   "summary": "",
+   "topics": [
+    "Rain & Flooding"
+   ],
+   "first_seen": "2026-12-16T20:07:30Z"
+  },
+  {
    "id": "6a9b90bb2dca",
    "title": "Distinct Ordovician carbonate ramp discovered in China",
    "url": "https://phys.org/news/2026-12-distinct-ordovician-carbonate-ramp-china.html",
@@ -1921,19 +1947,6 @@
    "summary": "The world is now on course to exceed 1.5°C of global warming, but new research finds that accelerating efforts to protect and restore nature and better manage working lands—including forests, farmlands and grazing areas—could significantly shorten the time spent above that critical threshold.",
    "topics": [],
    "first_seen": "2026-12-17T17:01:46Z"
-  },
-  {
-   "id": "cd26c6b889b8",
-   "title": "Leveraging multi-scale moisture dynamical control for topographic heavy rainfall: a monsoon-wide classification strategy with high-resolution downscaling over Taiwan",
-   "url": "https://doi.org/10.5194/wcd-7-2535-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-12-16T21:09:03Z",
-   "summary": "",
-   "topics": [
-    "Rain & Flooding"
-   ],
-   "first_seen": "2026-12-16T20:07:30Z"
   },
   {
    "id": "46e4827cb402",
@@ -3147,6 +3160,17 @@
    "first_seen": "2026-12-13T02:31:57Z"
   },
   {
+   "id": "176830310982",
+   "title": "On the role of upstream diabatic cooling in modulating the North Pacific storm track: a marine cold air outbreak perspective",
+   "url": "https://doi.org/10.5194/wcd-7-2519-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-12-11T21:20:07Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-12-12T03:55:13Z"
+  },
+  {
    "id": "5b1f67bb519e",
    "title": "Swiss lake mud helps uncover signs of microbial life from 2.7 billion years ago",
    "url": "https://phys.org/news/2026-12-swiss-lake-mud-uncover-microbial.html",
@@ -3157,17 +3181,6 @@
    "topics": [
     "Oceans & Sea Level"
    ],
-   "first_seen": "2026-12-12T03:55:13Z"
-  },
-  {
-   "id": "176830310982",
-   "title": "On the role of upstream diabatic cooling in modulating the North Pacific storm track: a marine cold air outbreak perspective",
-   "url": "https://doi.org/10.5194/wcd-7-2519-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-12-11T21:09:03Z",
-   "summary": "",
-   "topics": [],
    "first_seen": "2026-12-12T03:55:13Z"
   },
   {
@@ -3620,7 +3633,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2481-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-10T21:09:03Z",
+   "published": "2026-12-10T21:20:07Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-11T04:03:15Z"
@@ -3631,7 +3644,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2501-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-10T21:09:03Z",
+   "published": "2026-12-10T21:20:07Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-11T04:03:15Z"
@@ -4319,25 +4332,12 @@
    "first_seen": "2026-12-10T01:14:37Z"
   },
   {
-   "id": "1231d9199a1d",
-   "title": "How self‑driving electric cars could slash demand for domestic air travel—and cut emissions",
-   "url": "https://phys.org/news/2026-12-selfdriving-electric-cars-slash-demand.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-12-08T21:10:06Z",
-   "summary": "The air route between Melbourne and Sydney is the busiest in the country and one of the busiest in the world.",
-   "topics": [
-    "Emissions & Policy"
-   ],
-   "first_seen": "2026-12-08T22:11:31Z"
-  },
-  {
    "id": "96829ade87d3",
    "title": "Contrasting the gravity wave forcing between nudged and free-running models and ERA5 reanalysis",
    "url": "https://doi.org/10.5194/wcd-7-2463-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-08T21:09:03Z",
+   "published": "2026-12-08T21:20:07Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-08T22:11:31Z"
@@ -4348,7 +4348,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2419-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-08T21:09:03Z",
+   "published": "2026-12-08T21:20:07Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-08T22:11:31Z"
@@ -4359,9 +4359,22 @@
    "url": "https://doi.org/10.5194/wcd-7-2437-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-08T21:09:03Z",
+   "published": "2026-12-08T21:20:07Z",
    "summary": "",
    "topics": [],
+   "first_seen": "2026-12-08T22:11:31Z"
+  },
+  {
+   "id": "1231d9199a1d",
+   "title": "How self‑driving electric cars could slash demand for domestic air travel—and cut emissions",
+   "url": "https://phys.org/news/2026-12-selfdriving-electric-cars-slash-demand.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-08T21:10:06Z",
+   "summary": "The air route between Melbourne and Sydney is the busiest in the country and one of the busiest in the world.",
+   "topics": [
+    "Emissions & Policy"
+   ],
    "first_seen": "2026-12-08T22:11:31Z"
   },
   {
@@ -4670,7 +4683,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2403-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-07T21:09:03Z",
+   "published": "2026-12-07T21:20:07Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-08T01:23:46Z"
@@ -5454,7 +5467,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2375-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-03T21:09:03Z",
+   "published": "2026-12-03T21:20:07Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-12-03T13:04:54Z"
@@ -5750,7 +5763,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2355-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-12-02T21:09:03Z",
+   "published": "2026-12-02T21:20:07Z",
    "summary": "",
    "topics": [
     "Rain & Flooding"
@@ -6785,7 +6798,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2327-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-27T21:09:03Z",
+   "published": "2026-11-27T21:20:07Z",
    "summary": "",
    "topics": [
     "Heat"
@@ -7156,7 +7169,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2305-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-26T21:09:03Z",
+   "published": "2026-11-26T21:20:07Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-26T19:56:58Z"
@@ -7926,7 +7939,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2267-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-23T21:09:03Z",
+   "published": "2026-11-23T21:20:07Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-23T22:24:30Z"
@@ -7937,7 +7950,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2277-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-23T21:09:03Z",
+   "published": "2026-11-23T21:20:07Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-23T22:24:30Z"
@@ -10458,7 +10471,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2251-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-12T21:09:03Z",
+   "published": "2026-11-12T21:20:07Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-12T18:40:19Z"
@@ -11425,7 +11438,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2229-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-09T21:09:03Z",
+   "published": "2026-11-09T21:20:07Z",
    "summary": "",
    "topics": [],
    "first_seen": "2026-11-09T21:15:19Z"
@@ -11436,7 +11449,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2213-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-09T21:09:03Z",
+   "published": "2026-11-09T21:20:07Z",
    "summary": "",
    "topics": [
     "Ice & Polar"
@@ -11449,7 +11462,7 @@
    "url": "https://doi.org/10.5194/wcd-7-2193-2026",
    "source": "Weather and Climate Dynamics",
    "kind": "research",
-   "published": "2026-11-09T21:09:03Z",
+   "published": "2026-11-09T21:20:07Z",
    "summary": "",
    "topics": [
     "Rain & Flooding"
@@ -11769,6 +11782,17 @@
    "first_seen": "2026-11-07T16:42:47Z"
   },
   {
+   "id": "e76274d980c3",
+   "title": "The moisture mode-to-gravity wave spectrum as a framework to define tropical weather systems",
+   "url": "https://doi.org/10.5194/wcd-7-2171-2026",
+   "source": "Weather and Climate Dynamics",
+   "kind": "research",
+   "published": "2026-11-06T21:20:07Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2026-11-06T17:47:45Z"
+  },
+  {
    "id": "0a067274b7b9",
    "title": "New method measures microplastics in the air using an uncrewed aerial system",
    "url": "https://phys.org/news/2026-11-method-microplastics-air-uncrewed-aerial.html",
@@ -11780,17 +11804,6 @@
     "Ice & Polar"
    ],
    "first_seen": "2026-11-07T16:42:47Z"
-  },
-  {
-   "id": "e76274d980c3",
-   "title": "The moisture mode-to-gravity wave spectrum as a framework to define tropical weather systems",
-   "url": "https://doi.org/10.5194/wcd-7-2171-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-11-06T21:09:03Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-11-06T17:47:45Z"
   },
   {
    "id": "3255a35e8610",
@@ -15090,138 +15103,6 @@
     "Emissions & Policy"
    ],
    "first_seen": "2026-10-25T14:44:10Z"
-  },
-  {
-   "id": "02d647380bb6",
-   "title": "Ancient stalagmites reveal exceptions to Asia–South America monsoon seesaw over the past 450,000 years",
-   "url": "https://phys.org/news/2026-10-ancient-stalagmites-reveal-exceptions-asiasouth.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-24T13:00:01Z",
-   "summary": "In places like South Asia, Africa and parts of the Americas, monsoon rains supply water for drinking, crops and hydropower for billions of people.",
-   "topics": [
-    "Rain & Flooding",
-    "Health & Society"
-   ],
-   "first_seen": "2026-10-24T14:11:52Z"
-  },
-  {
-   "id": "f9168dc17ce4",
-   "title": "Distributions of Short‐Duration High‐Intensity Precipitation Events in the United States Under Intermediate and Pessimistic Climate Change Scenarios",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122710?af=R",
-   "source": "Geophysical Research Letters",
-   "kind": "research",
-   "published": "2026-10-24T10:00:46Z",
-   "summary": "",
-   "topics": [
-    "Rain & Flooding"
-   ],
-   "first_seen": "2026-10-25T14:44:10Z"
-  },
-  {
-   "id": "01e113c4acce",
-   "title": "Enhanced Melt Supply Promotes Near‐Symmetric Oceanic Crustal Accretion at the Ultraslow Eastern Gakkel Ridge",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124470?af=R",
-   "source": "Geophysical Research Letters",
-   "kind": "research",
-   "published": "2026-10-24T09:47:27Z",
-   "summary": "",
-   "topics": [
-    "Oceans & Sea Level"
-   ],
-   "first_seen": "2026-10-25T14:44:10Z"
-  },
-  {
-   "id": "448a3a431478",
-   "title": "Typhoon Champi knocks out power to thousands in Taiwan",
-   "url": "https://phys.org/news/2026-10-typhoon-champi-power-thousands-taiwan.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-24T09:40:01Z",
-   "summary": "Emergency crews scrambled on Saturday to restore power to tens of thousands of homes in Taiwan after Typhoon Champi's fierce winds battered the island, with the storm moving toward China and Japan.",
-   "topics": [
-    "Hurricanes & Tropical"
-   ],
-   "first_seen": "2026-10-24T14:11:52Z"
-  },
-  {
-   "id": "92e8043dc418",
-   "title": "Gamma‐Ray Glows Commonly Followed by Lightning: A Statistical Study of the Spatio‐Temporal Relationship",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124814?af=R",
-   "source": "Geophysical Research Letters",
-   "kind": "research",
-   "published": "2026-10-24T09:35:02Z",
-   "summary": "",
-   "topics": [
-    "Severe Storms"
-   ],
-   "first_seen": "2026-10-25T14:44:10Z"
-  },
-  {
-   "id": "e09e53a23599",
-   "title": "On the Stability and Sensitivity of Climate‐Informed Flood Frequency Models",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124039?af=R",
-   "source": "Geophysical Research Letters",
-   "kind": "research",
-   "published": "2026-10-24T09:17:00Z",
-   "summary": "",
-   "topics": [
-    "Rain & Flooding"
-   ],
-   "first_seen": "2026-10-25T14:44:10Z"
-  },
-  {
-   "id": "cf07c980789b",
-   "title": "Study maps the human side of flood risk",
-   "url": "https://phys.org/news/2026-10-human-side.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-23T22:20:02Z",
-   "summary": "When heavy rain hits a city, knowing where water will accumulate is only part of the picture. Who lives in the affected buildings? How might flooding disrupt their lives? And where could additional support make the greatest difference?",
-   "topics": [
-    "Rain & Flooding"
-   ],
-   "first_seen": "2026-10-24T14:11:52Z"
-  },
-  {
-   "id": "9116432883cf",
-   "title": "As flood risk rises, some communities question the idea of resilience",
-   "url": "https://phys.org/news/2026-10-communities-idea-resilience.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-23T18:00:17Z",
-   "summary": "Climate change is increasing flood risk across the U.K. As floods become more frequent and intense, communities are increasingly encouraged to become resilient and \"live with water.\" Yet in some flood-prone areas, residents are rejecting these calls, concerned that resilience is less about helping…",
-   "topics": [
-    "Rain & Flooding"
-   ],
-   "first_seen": "2026-10-24T14:11:52Z"
-  },
-  {
-   "id": "6d02293486f9",
-   "title": "Scientists find key to predicting some El Niño events 12 months ahead",
-   "url": "https://phys.org/news/2026-10-scientists-key-el-nio-events.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-23T18:00:02Z",
-   "summary": "Scientists have identified the conditions that make it possible to predict some El Niño and La Niña events up to a year in advance, potentially giving communities and decision-makers significantly more time to prepare for weather extremes.",
-   "topics": [
-    "El Niño & La Niña"
-   ],
-   "first_seen": "2026-10-24T14:11:52Z"
-  },
-  {
-   "id": "5b5bcfe97e2a",
-   "title": "Massive carbon stocks in grasslands are ignored by climate finance",
-   "url": "https://phys.org/news/2026-10-massive-carbon-stocks-grasslands-climate.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-23T17:40:01Z",
-   "summary": "Open ecosystems—nonforested landscapes such as grasslands, shrublands and savannas—can store vast amounts of carbon while supporting water supply, biodiversity and other ecosystem services.",
-   "topics": [
-    "Drought & Water",
-    "Emissions & Policy"
-   ],
-   "first_seen": "2026-10-24T14:11:52Z"
   }
  ]
 }
