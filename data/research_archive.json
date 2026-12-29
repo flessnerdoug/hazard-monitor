@@ -1,6 +1,153 @@
 {
  "items": [
   {
+   "id": "8d07cec6b40b",
+   "title": "OUT OF THIS WORLD: NOAA's most stunning satellite images of 2026",
+   "url": "https://www.noaa.gov/stories/noaas-most-stunning-satellite-images-of-2026-ext",
+   "source": "NOAA News",
+   "kind": "news",
+   "published": "2026-12-29T16:26:57Z",
+   "summary": "",
+   "topics": [
+    "Forecasting & AI"
+   ],
+   "first_seen": "2026-12-29T18:28:25Z"
+  },
+  {
+   "id": "f02d1ee38c5d",
+   "title": "Aircraft emissions leave a growing sulfur and aerosol footprint in the stratosphere",
+   "url": "https://phys.org/news/2026-12-aircraft-emissions-sulfur-aerosol-footprint.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-29T16:20:04Z",
+   "summary": "Commercial aviation is altering the chemistry of the lower stratosphere in ways that could have implications for climate and the ozone layer.",
+   "topics": [
+    "Emissions & Policy",
+    "Air Quality"
+   ],
+   "first_seen": "2026-12-29T18:28:25Z"
+  },
+  {
+   "id": "adbfdb882c6d",
+   "title": "How solar radiation affects the Earth's upper atmosphere and satellite movement",
+   "url": "https://phys.org/news/2026-12-solar-affects-earth-upper-atmosphere.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-29T15:00:06Z",
+   "summary": "Using routine satellite navigation data to investigate the changes in the Earth's upper atmosphere is a promising approach to improve space-weather monitoring, report researchers from Science Tokyo.",
+   "topics": [
+    "Forecasting & AI"
+   ],
+   "first_seen": "2026-12-29T18:28:25Z"
+  },
+  {
+   "id": "f652db61012e",
+   "title": "New mapping method helps cities pinpoint sources of neighborhood air pollution",
+   "url": "https://phys.org/news/2026-12-method-cities-sources-neighborhood-air.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-29T14:40:05Z",
+   "summary": "Almost everyone on the planet is exposed to polluted air of some sort, whether from cooking over a gas stove or traveling in a city packed with fuel-burning cars, according to the World Health Organization.",
+   "topics": [
+    "Air Quality",
+    "Health & Society"
+   ],
+   "first_seen": "2026-12-29T18:28:25Z"
+  },
+  {
+   "id": "c0ee0adcd31f",
+   "title": "Offshore generators could turn ocean waves into electricity while helping beaches hold onto sand",
+   "url": "https://phys.org/news/2026-12-offshore-generators-ocean-electricity-beaches.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-29T14:40:01Z",
+   "summary": "Ocean waves constantly reshape Australia's coast. They sweep sand along the shores, eroding some beaches while building others up. But as sea levels slowly rise, erosion is gaining the upper hand on many of the world's beaches.",
+   "topics": [
+    "Oceans & Sea Level"
+   ],
+   "first_seen": "2026-12-29T18:28:25Z"
+  },
+  {
+   "id": "5e1944e7a9fd",
+   "title": "Floating plastic may be a breeding trap for some wildlife, lake experiment reveals",
+   "url": "https://phys.org/news/2026-12-plastic-wildlife-lake-reveals.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-29T13:00:01Z",
+   "summary": "Plastic waste is rapidly accumulating in many lakes, rivers, seas and oceans worldwide. Despite the efforts of some governments, clearing this debris or reversing its effects on aquatic habitats has so far proved very challenging.",
+   "topics": [
+    "Oceans & Sea Level"
+   ],
+   "first_seen": "2026-12-29T18:28:25Z"
+  },
+  {
+   "id": "0833310f0461",
+   "title": "Stunning photos from a hot, flooded, and fiery 2026",
+   "url": "https://yaleclimateconnections.org/2026/12/stunning-photos-from-a-hot-flooded-and-fiery-2026/",
+   "source": "Yale Climate Connections",
+   "kind": "news",
+   "published": "2026-12-29T12:00:00Z",
+   "summary": "A visual look at a climate-changed year.",
+   "topics": [
+    "Rain & Flooding"
+   ],
+   "first_seen": "2026-12-29T18:28:25Z"
+  },
+  {
+   "id": "c48f3db211a7",
+   "title": "How ‘superhero’ mangroves protect coastlines from flooding",
+   "url": "https://yaleclimateconnections.org/2026/12/how-superhero-mangroves-protect-coastlines-from-flooding/",
+   "source": "Yale Climate Connections",
+   "kind": "news",
+   "published": "2026-12-29T11:59:00Z",
+   "summary": "Thickets of mangroves break up strong waves as they hit the coast, limiting damaging and deadly floods.",
+   "topics": [
+    "Rain & Flooding"
+   ],
+   "first_seen": "2026-12-29T18:28:25Z"
+  },
+  {
+   "id": "97b0ed9dc0ce",
+   "title": "Understanding Mechanisms of the Zero Emission Commitment Using MIROC‐ES2L",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL123667?af=R",
+   "source": "Geophysical Research Letters",
+   "kind": "research",
+   "published": "2026-12-29T10:10:59Z",
+   "summary": "",
+   "topics": [
+    "Emissions & Policy"
+   ],
+   "first_seen": "2026-12-29T18:28:25Z"
+  },
+  {
+   "id": "643c74c98ba3",
+   "title": "Exposure to climate extremes could soar in fast-growing cities as climate change and urban growth collide",
+   "url": "https://phys.org/news/2026-12-exposure-climate-extremes-soar-fast.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-29T10:00:01Z",
+   "summary": "Climate change and fast-growing urban populations could combine to expose city dwellers to far more extreme heat and extreme rainfall by 2100, with cities in Asia and Africa facing the heaviest burdens, according to a new article published in Frontiers in Science.",
+   "topics": [
+    "Heat",
+    "Rain & Flooding"
+   ],
+   "first_seen": "2026-12-29T18:28:25Z"
+  },
+  {
+   "id": "459d37601c46",
+   "title": "Blending storm motion and deep learning to improve short-term rain forecasts for flood-prone basins",
+   "url": "https://phys.org/news/2026-12-blending-storm-motion-deep-short.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-28T21:20:01Z",
+   "summary": "When intense rain falls on steep mountain terrain, the water reaches the river fast, and a rain forecast that misplaces or mistimes a storm can soon become a wrong flood forecast. South Korea knows this problem well.",
+   "topics": [
+    "Rain & Flooding",
+    "Forecasting & AI"
+   ],
+   "first_seen": "2026-12-29T18:28:25Z"
+  },
+  {
    "id": "da56318fbabb",
    "title": "Antarctic air bubbles reveal a 500-year lag between temperature and CO₂ peaks during past warmings",
    "url": "https://phys.org/news/2026-12-antarctic-air-reveal-year-lag.html",
@@ -14892,206 +15039,6 @@
     "Forecasting & AI"
    ],
    "first_seen": "2026-10-28T16:56:33Z"
-  },
-  {
-   "id": "9b88b115e4c3",
-   "title": "Q&A: Why are UK energy bills so high – and how could they be lowered?",
-   "url": "https://www.carbonbrief.org/qa-why-are-uk-energy-bills-so-high-and-how-could-they-be-lowered",
-   "source": "Carbon Brief",
-   "kind": "news",
-   "published": "2026-10-27T16:47:54Z",
-   "summary": "Energy bills in the UK have continued to soar in 2026, with intense debate raging about how to bring them… The post Q&A: Why are UK energy bills so high – and how could they be lowered? appeared first on Carbon Brief .",
-   "topics": [
-    "Emissions & Policy"
-   ],
-   "first_seen": "2026-10-28T16:56:33Z"
-  },
-  {
-   "id": "1f91177c02fa",
-   "title": "Greenhouse gases hit record highs, yet again",
-   "url": "https://phys.org/news/2026-10-greenhouse-gases-highs.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-27T16:40:04Z",
-   "summary": "Levels of carbon dioxide (CO₂) and other major greenhouse gases in the atmosphere reached unprecedented highs in 2025, locking in more long-term warming for the planet, according to a new report from the World Meteorological Organization (WMO).",
-   "topics": [
-    "Emissions & Policy"
-   ],
-   "first_seen": "2026-10-28T16:56:33Z"
-  },
-  {
-   "id": "a6a4d3b1a31c",
-   "title": "Rainy Season Onset in Central America and the Influence of the ENSO Decaying Phase",
-   "url": "https://doi.org/10.1175/jcli-d-25-0706.1",
-   "source": "Journal of Climate",
-   "kind": "research",
-   "published": "2026-10-27T15:16:44Z",
-   "summary": "The description and understanding of physical mechanisms related to delayed rainy season onset in Central America can provide a framework for early warning systems based on a combination of sub-seasonal and seasonal forecasts.",
-   "topics": [
-    "El Niño & La Niña",
-    "Forecasting & AI"
-   ],
-   "first_seen": "2026-10-27T16:09:46Z"
-  },
-  {
-   "id": "726c923402bb",
-   "title": "Diversity of South China Sea Marine Heatwave Intensity Trends",
-   "url": "https://doi.org/10.1175/jcli-d-26-0001.1",
-   "source": "Journal of Climate",
-   "kind": "research",
-   "published": "2026-10-27T15:16:43Z",
-   "summary": "This study investigates the seasonal characteristics and physical drivers of marine heatwave (MHW) intensity trends in the South China Sea (SCS) during 1993–2022.",
-   "topics": [
-    "Heat",
-    "Oceans & Sea Level"
-   ],
-   "first_seen": "2026-10-27T16:09:46Z"
-  },
-  {
-   "id": "31815bf04c36",
-   "title": "Guest post: Greenland ice sheet shrinks for 30th year in a row",
-   "url": "https://www.carbonbrief.org/guest-post-greenland-ice-sheet-shrinks-for-30th-year-in-a-row",
-   "source": "Carbon Brief",
-   "kind": "news",
-   "published": "2026-10-27T14:07:31Z",
-   "summary": "Greenland has now marked the 30th consecutive year where it lost more ice than it gained. Over the 12-month period… The post Guest post: Greenland ice sheet shrinks for 30th year in a row appeared first on Carbon Brief .",
-   "topics": [
-    "Ice & Polar",
-    "Emissions & Policy"
-   ],
-   "first_seen": "2026-10-27T16:09:46Z"
-  },
-  {
-   "id": "2ecc132f2aab",
-   "title": "Greenhouse gas levels hit new record highs in 2025: UN",
-   "url": "https://phys.org/news/2026-10-greenhouse-gas-highs.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-27T14:02:50Z",
-   "summary": "Greenhouse gas concentrations in the atmosphere rose to new record highs in 2025, locking in climate impacts that will persist for centuries to come, the United Nations said Tuesday.",
-   "topics": [],
-   "first_seen": "2026-10-27T16:09:46Z"
-  },
-  {
-   "id": "ed84190b638e",
-   "title": "Colorado's glaciers thinned dramatically due to record-low snow and heat in 2026",
-   "url": "https://phys.org/news/2026-10-colorado-glaciers-thinned-due.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-27T14:01:38Z",
-   "summary": "The most prominent glaciers in Colorado thinned dramatically over the past year due to record-low mountain snow and record-warm temperatures, according to new research.",
-   "topics": [
-    "Heat",
-    "Snow & Winter",
-    "Ice & Polar"
-   ],
-   "first_seen": "2026-10-27T16:09:46Z"
-  },
-  {
-   "id": "40dfd98ada77",
-   "title": "A low-cost tool can help people plan successful evacuation routes during a tsunami",
-   "url": "https://phys.org/news/2026-10-tool-people-successful-evacuation-routes.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-27T12:40:06Z",
-   "summary": "People living in coastal communities sometimes have only minutes to reach a safe spot after an earthquake-triggered tsunami. But will the evacuation route that they've chosen lead them to safety?",
-   "topics": [
-    "Oceans & Sea Level"
-   ],
-   "first_seen": "2026-10-27T16:09:46Z"
-  },
-  {
-   "id": "cfd23d586d08",
-   "title": "Why whales are climate heroes — who also need our protection",
-   "url": "https://yaleclimateconnections.org/2026/10/why-whales-are-climate-heroes-who-also-need-our-protection/",
-   "source": "Yale Climate Connections",
-   "kind": "news",
-   "published": "2026-10-27T11:00:00Z",
-   "summary": "A leading marine scientist and conservation strategist explores the surprising relationship between whales, ocean health, and climate change – and what their recovery can teach us about protecting the planet.",
-   "topics": [
-    "Oceans & Sea Level",
-    "Health & Society"
-   ],
-   "first_seen": "2026-10-27T16:09:46Z"
-  },
-  {
-   "id": "702da1382a2a",
-   "title": "Can we harness the oceans’ energy?",
-   "url": "https://yaleclimateconnections.org/2026/10/can-we-harness-the-oceans-energy/",
-   "source": "Yale Climate Connections",
-   "kind": "news",
-   "published": "2026-10-27T10:59:00Z",
-   "summary": "Huge waves and tides contain massive amounts of energy, but technology to capture that energy has been slow to develop.",
-   "topics": [
-    "Oceans & Sea Level"
-   ],
-   "first_seen": "2026-10-27T16:09:46Z"
-  },
-  {
-   "id": "f418968c7fb3",
-   "title": "Poor apple crop blamed on early spring, late freeze",
-   "url": "https://yaleclimateconnections.org/2026/10/poor-apple-crop-blamed-on-early-spring-late-freeze/",
-   "source": "Yale Climate Connections",
-   "kind": "news",
-   "published": "2026-10-27T10:59:00Z",
-   "summary": "In a Maryland orchard, one researcher is searching for apple varieties that can handle these swings.",
-   "topics": [
-    "Health & Society"
-   ],
-   "first_seen": "2026-10-27T16:09:46Z"
-  },
-  {
-   "id": "0bfe83cebd59",
-   "title": "El Niño watch: The impacts around the world this week",
-   "url": "https://phys.org/news/2026-10-el-nio-impacts-world-week-1.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-27T10:20:01Z",
-   "summary": "The effects of El Niño are being felt globally, ranging from floods in Argentina to deadly fires in Peru and drought in French Guiana, and prompting a U.N. call for speedy action to face an unprecedented \"wrecking ball\" this year.",
-   "topics": [
-    "Rain & Flooding",
-    "Drought & Water",
-    "Wildfire & Smoke",
-    "El Niño & La Niña"
-   ],
-   "first_seen": "2026-10-27T16:09:46Z"
-  },
-  {
-   "id": "6637aa661821",
-   "title": "India orders evacuations as Cyclone Arnab looms",
-   "url": "https://phys.org/news/2026-10-india-braces-cyclone-arnab-evacuations.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-27T09:19:27Z",
-   "summary": "Indian authorities ordered nearly 100,000 people to evacuate homes in Andhra Pradesh and Odisha ahead of a severe cyclone the national weather office expects to make landfall by Wednesday.",
-   "topics": [
-    "Hurricanes & Tropical"
-   ],
-   "first_seen": "2026-10-27T16:09:46Z"
-  },
-  {
-   "id": "12db26b127d8",
-   "title": "Gasping for air: Borneo residents struggle as island burns",
-   "url": "https://phys.org/news/2026-10-gasping-air-borneo-residents-struggle.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-27T09:18:33Z",
-   "summary": "Sudarsono shuddered as he inhaled from an oxygen tank while being evacuated from his small house in Palangkaraya on Indonesian Borneo, yellow, acrid wildfire smoke billowing all around.",
-   "topics": [
-    "Wildfire & Smoke"
-   ],
-   "first_seen": "2026-10-27T16:09:46Z"
-  },
-  {
-   "id": "b296556572ec",
-   "title": "Freshwater flows reshape Coorong algae communities, 16 years of data reveal",
-   "url": "https://phys.org/news/2026-10-freshwater-reshape-coorong-algae-communities.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-26T22:00:01Z",
-   "summary": "Ongoing research is providing a clearer picture of how climate change can affect different aspects of the Coorong in South Australia—and is helping develop strong environmental strategies that can be adapted as the climate changes.",
-   "topics": [],
-   "first_seen": "2026-10-27T16:09:46Z"
   }
  ]
 }
