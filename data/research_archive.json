@@ -1,6 +1,60 @@
 {
  "items": [
   {
+   "id": "5c6908747aae",
+   "title": "California storms force Rose Parade delay as worst yet to come",
+   "url": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-31T17:40:01Z",
+   "summary": "Heavy rains and blinding mountain blizzards were slamming wide swaths of California on Wednesday, storms that threatened to dampen the New Year's holiday as organizers postponed the state's iconic Rose Parade.",
+   "topics": [
+    "Rain & Flooding",
+    "Snow & Winter"
+   ],
+   "first_seen": "2026-12-31T18:21:27Z"
+  },
+  {
+   "id": "808dce556185",
+   "title": "In a boost to renewables, grid-scale batteries boomed in 2026",
+   "url": "https://yaleclimateconnections.org/2026/12/in-a-boost-to-renewables-grid-scale-batteries-boomed-in-2026/",
+   "source": "Yale Climate Connections",
+   "kind": "news",
+   "published": "2026-12-31T11:59:00Z",
+   "summary": "The U.S. now has enough battery storage to power 7 million homes for a full day.",
+   "topics": [
+    "Emissions & Policy"
+   ],
+   "first_seen": "2026-12-31T18:21:27Z"
+  },
+  {
+   "id": "b1b8972a860a",
+   "title": "Uniting Physical Climate and Carbon Cycle Feedbacks as Earth System Resistance",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125130?af=R",
+   "source": "Geophysical Research Letters",
+   "kind": "research",
+   "published": "2026-12-31T03:45:08Z",
+   "summary": "",
+   "topics": [
+    "Emissions & Policy"
+   ],
+   "first_seen": "2026-12-31T18:21:27Z"
+  },
+  {
+   "id": "214b8ef804be",
+   "title": "Study identifies invasive plants that can intensify wildfires in Chile",
+   "url": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
+   "source": "Phys.org",
+   "kind": "news",
+   "published": "2026-12-31T01:20:01Z",
+   "summary": "Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread.",
+   "topics": [
+    "Drought & Water",
+    "Wildfire & Smoke"
+   ],
+   "first_seen": "2026-12-31T18:21:27Z"
+  },
+  {
    "id": "a4a07b205c60",
    "title": "How climate change is complicating lending to some of the world's poorest",
    "url": "https://phys.org/news/2026-12-climate-complicating-world-poorest.html",
@@ -14406,312 +14460,6 @@
     "Snow & Winter"
    ],
    "first_seen": "2026-10-30T16:55:19Z"
-  },
-  {
-   "id": "dfcd21515ede",
-   "title": "Key Atlantic currents could collapse this century, but the risk is missing from almost all national climate plans",
-   "url": "https://phys.org/news/2026-10-key-atlantic-currents-collapse-century.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-29T18:20:45Z",
-   "summary": "Icelandic government officials recently met to discuss a dramatic scenario: what if the current that circulates Atlantic waters weakened significantly, or collapsed altogether?",
-   "topics": [],
-   "first_seen": "2026-10-30T16:55:19Z"
-  },
-  {
-   "id": "821cc26d5f7d",
-   "title": "Analysis of Córdoba's urban trees identifies which species best tolerate heat",
-   "url": "https://phys.org/news/2026-10-analysis-crdoba-urban-trees-species.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-29T18:00:31Z",
-   "summary": "The orange tree emerges as one of the most heat-vulnerable trees, according to a University of Córdoba (UCO) study that analyzed 17 tree species found in Córdoba's urban environment.",
-   "topics": [
-    "Heat"
-   ],
-   "first_seen": "2026-10-30T16:55:19Z"
-  },
-  {
-   "id": "fd4f62e65e58",
-   "title": "Rains bring relief to Indonesian city weary of fire haze",
-   "url": "https://phys.org/news/2026-10-relief-indonesian-city-weary-haze.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-29T17:41:40Z",
-   "summary": "Residents and firefighters in an Indonesian city long shrouded in a toxic haze brought on by months of wildfires rushed outside dancing and chanting as rain this week brought a welcome respite.",
-   "topics": [
-    "Wildfire & Smoke"
-   ],
-   "first_seen": "2026-10-30T16:55:19Z"
-  },
-  {
-   "id": "56fb1b056714",
-   "title": "Dar a luz en la frontera",
-   "url": "https://yaleclimateconnections.org/2026/10/dar-a-luz-en-la-frontera/",
-   "source": "Yale Climate Connections",
-   "kind": "news",
-   "published": "2026-10-29T17:24:47Z",
-   "summary": "Las mujeres embarazadas de las colonias de Arizona viven cerca de campos fumigados con pesticidas y lejos de la atención médica. Los planes estatales de salud materna no tienen en cuenta ni la contaminación ni el calor extremo.",
-   "topics": [],
-   "first_seen": "2026-10-30T16:55:19Z"
-  },
-  {
-   "id": "6ebbeaa4953b",
-   "title": "Africa's water availability sometimes goes untapped",
-   "url": "https://phys.org/news/2026-10-africa-availability-untapped.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-29T17:10:01Z",
-   "summary": "Water demand in Africa grew by around 26% between 2010 and 2020, yet around 717 million people lacked a piped water supply in 2020, according to research published in Nature.",
-   "topics": [
-    "Drought & Water"
-   ],
-   "first_seen": "2026-10-29T17:16:25Z"
-  },
-  {
-   "id": "45188b17ee8a",
-   "title": "Rainfall can travel from mountain slopes to rivers far faster than expected in mountain catchments",
-   "url": "https://phys.org/news/2026-10-rainfall-mountain-slopes-rivers-faster.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-29T16:00:06Z",
-   "summary": "Researchers at University of Tsukuba have found that river responses to rainfall can reach rivers and appear as runoff much more rapidly than previously assumed in mountainous regions.",
-   "topics": [
-    "Rain & Flooding"
-   ],
-   "first_seen": "2026-10-29T17:16:25Z"
-  },
-  {
-   "id": "53c43f4f7a15",
-   "title": "Kirby Struhar",
-   "url": "https://www.noaa.gov/our-people/leadership/kirby-struhar",
-   "source": "NOAA News",
-   "kind": "news",
-   "published": "2026-10-29T15:59:00Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-11-02T20:36:18Z"
-  },
-  {
-   "id": "cf3beb15c98a",
-   "title": "How universities can help deliver global biodiversity goals",
-   "url": "https://phys.org/news/2026-10-universities-global-biodiversity-goals.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-29T15:40:06Z",
-   "summary": "\"Taking Action for Nature\" was the theme of CoP 17, the UN Biodiversity Conference 2026, which is drawing to a close in Yerevan, Armenia.",
-   "topics": [
-    "Emissions & Policy"
-   ],
-   "first_seen": "2026-10-29T17:16:25Z"
-  },
-  {
-   "id": "4523acdb2982",
-   "title": "Underpreparing for severe climate risks can cost the UK far more than overpreparing, experts warn",
-   "url": "https://phys.org/news/2026-10-underpreparing-severe-climate-uk-overpreparing.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-29T15:00:06Z",
-   "summary": "Experts in climate, nature, health, national security, and financial risk have joined forces to call for a more integrated approach to government climate and nature risk assessments.",
-   "topics": [
-    "Health & Society"
-   ],
-   "first_seen": "2026-10-29T17:16:25Z"
-  },
-  {
-   "id": "eddd1362ed3c",
-   "title": "What makes forest protection work?",
-   "url": "https://phys.org/news/2026-10-forest.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-29T14:40:06Z",
-   "summary": "A new study from the Institute for Food and Resource Economics at the University of Bonn shows that the success of nature conservation measures depends partly on the credible enforcement of environmental laws.",
-   "topics": [
-    "Health & Society"
-   ],
-   "first_seen": "2026-10-29T17:16:25Z"
-  },
-  {
-   "id": "ac25b1df6fd0",
-   "title": "Experts: What China wants from the COP31 climate talks",
-   "url": "https://www.carbonbrief.org/experts-what-china-wants-from-the-cop31-climate-talks",
-   "source": "Carbon Brief",
-   "kind": "news",
-   "published": "2026-10-29T14:25:40Z",
-   "summary": "With the COP31 climate summit in Turkey looming, all eyes are on China to see what the country will push… The post Experts: What China wants from the COP31 climate talks appeared first on Carbon Brief .",
-   "topics": [
-    "Emissions & Policy"
-   ],
-   "first_seen": "2026-10-29T17:16:25Z"
-  },
-  {
-   "id": "785945bbe36e",
-   "title": "Indoor plants could improve air quality and cooling",
-   "url": "https://phys.org/news/2026-10-indoor-air-quality-cooling.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-29T13:40:01Z",
-   "summary": "In a study published in Eco-Environment and Health, a team of 35 international experts led by Surrey's Global Centre for Clean Air Research (GCARE) reviewed several studies from across the world on the performance of indoor greenery.",
-   "topics": [
-    "Air Quality",
-    "Health & Society"
-   ],
-   "first_seen": "2026-10-29T17:16:25Z"
-  },
-  {
-   "id": "1cdfc512c6f8",
-   "title": "Saharan dust carries desert bacteria across the Atlantic to Amazon rainforest",
-   "url": "https://phys.org/news/2026-10-saharan-bacteria-atlantic-amazon-rainforest.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-29T13:20:01Z",
-   "summary": "Viewed under a microscope, the air above the Amazon rainforest teems with activity. It is full of pollen, fungal spores, tiny plant particles and bacteria. Normally, the composition of this bioaerosol community is quite stable.",
-   "topics": [
-    "Air Quality"
-   ],
-   "first_seen": "2026-10-29T17:16:25Z"
-  },
-  {
-   "id": "81fc0692ac7a",
-   "title": "Children bear the brunt of climate change, warns new report",
-   "url": "https://phys.org/news/2026-10-children-brunt-climate.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-29T12:40:01Z",
-   "summary": "Climate change is posing an increasing threat to the health and well-being of children and young people in Australia and New Zealand, with rising exposure to heat waves and widespread climate-related distress among young Australians, according to the annual MJA–Lancet Countdown Oceania report.",
-   "topics": [
-    "Heat",
-    "Oceans & Sea Level",
-    "Health & Society"
-   ],
-   "first_seen": "2026-10-29T17:16:25Z"
-  },
-  {
-   "id": "866c855d6454",
-   "title": "As ancient oceans warmed, carbon export and fish productivity surged",
-   "url": "https://phys.org/news/2026-10-ancient-oceans-carbon-export-fish.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-29T11:20:02Z",
-   "summary": "Ocean fish stocks have been increasingly exploited over time, and remote sensing shows they have declined in the open ocean over the last three decades, particularly in the tropics.",
-   "topics": [
-    "Oceans & Sea Level",
-    "Emissions & Policy"
-   ],
-   "first_seen": "2026-10-29T17:16:25Z"
-  },
-  {
-   "id": "a23a0e3c5b50",
-   "title": "Climate change helps insects devour more crops even as farmers spray more pesticides",
-   "url": "https://yaleclimateconnections.org/2026/10/climate-change-helps-insects-devour-more-crops-even-as-farmers-spray-more-pesticides/",
-   "source": "Yale Climate Connections",
-   "kind": "news",
-   "published": "2026-10-29T11:00:00Z",
-   "summary": "Many agricultural pests are benefiting from climate change.",
-   "topics": [
-    "Health & Society"
-   ],
-   "first_seen": "2026-10-29T17:16:25Z"
-  },
-  {
-   "id": "37eff2857c7a",
-   "title": "Electric cars help China weather the global energy crisis",
-   "url": "https://yaleclimateconnections.org/2026/10/electric-cars-help-china-weather-the-global-energy-crisis/",
-   "source": "Yale Climate Connections",
-   "kind": "news",
-   "published": "2026-10-29T10:59:00Z",
-   "summary": "The world’s largest importer of crude oil has cut transportation-related oil use by 16% since the Iran war started – in part by adopting EVs.",
-   "topics": [],
-   "first_seen": "2026-10-29T17:16:25Z"
-  },
-  {
-   "id": "fbe448bf1ce1",
-   "title": "Philippine island fights rising seas with nature, not concrete",
-   "url": "https://phys.org/news/2026-10-philippine-island-seas-nature-concrete.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-29T09:23:55Z",
-   "summary": "For years, residents of a flood-prone Philippine island north of Manila have elevated their homes atop layer upon layer of concrete, only to see floodwaters threaten them again.",
-   "topics": [
-    "Rain & Flooding"
-   ],
-   "first_seen": "2026-10-29T17:16:25Z"
-  },
-  {
-   "id": "a34680513775",
-   "title": "Why the WHO must declare climate change a public health emergency",
-   "url": "https://phys.org/news/2026-10-declare-climate-health-emergency.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-29T08:55:47Z",
-   "summary": "Across the world, people have felt the impacts of climate change firsthand. The Northern Hemisphere has had another record-breaking summer season of heat and extreme weather events. The Southern Hemisphere now faces a summer of heat waves, flooding, wildfires and droughts.",
-   "topics": [
-    "Heat",
-    "Rain & Flooding",
-    "Drought & Water",
-    "Wildfire & Smoke",
-    "Health & Society"
-   ],
-   "first_seen": "2026-10-29T17:16:25Z"
-  },
-  {
-   "id": "07d6881f3015",
-   "title": "128,000-year-old ice in Tibet could rewrite climate history",
-   "url": "https://www.sciencedaily.com/releases/2026/10/261028232713.htm",
-   "source": "ScienceDaily",
-   "kind": "news",
-   "published": "2026-10-29T08:10:47Z",
-   "summary": "Ancient ice discovered high in Tibet may be more than 128,000 years old, preserving an extraordinary record of Earth's climate that scientists previously thought had been lost.",
-   "topics": [],
-   "first_seen": "2026-10-29T17:16:25Z"
-  },
-  {
-   "id": "7fd13d78b558",
-   "title": "Analysis: China’s clean-tech exports in 2026 to avoid as much CO2 as Brazil emits in a year",
-   "url": "https://www.carbonbrief.org/analysis-chinas-clean-tech-exports-in-2026-to-avoid-as-much-co2-as-brazil-emits-in-a-year",
-   "source": "Carbon Brief",
-   "kind": "news",
-   "published": "2026-10-29T07:51:24Z",
-   "summary": "China’s exports in 2026 of clean-energy technologies, such as solar panels, batteries and electric vehicles, are on track to cut… The post Analysis: China’s clean-tech exports in 2026 to avoid as much CO2 as Brazil emits in a year appeared first on Carbon Brief .",
-   "topics": [
-    "Emissions & Policy"
-   ],
-   "first_seen": "2026-10-29T17:16:25Z"
-  },
-  {
-   "id": "933a27293e7b",
-   "title": "Optimistic climate futures for local communities in the UK imagined in a new report",
-   "url": "https://phys.org/news/2026-10-optimistic-climate-futures-local-communities.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-29T02:00:02Z",
-   "summary": "A new report co-authored by researchers from the University of York and WWF highlights how local communities across the U.K. imagine positive, sustainable, and resilient futures for the places where they live and work.",
-   "topics": [],
-   "first_seen": "2026-10-29T17:16:25Z"
-  },
-  {
-   "id": "f3204a497e37",
-   "title": "Scientists discover a hidden oxygen reservoir deep inside Earth",
-   "url": "https://www.sciencedaily.com/releases/2026/10/261027063702.htm",
-   "source": "ScienceDaily",
-   "kind": "news",
-   "published": "2026-10-29T01:13:05Z",
-   "summary": "Scientists have discovered that magma deep inside Earth can store surprising amounts of extra oxygen, potentially revealing a hidden contributor to our planet's oxygen-rich atmosphere.",
-   "topics": [],
-   "first_seen": "2026-10-29T17:16:25Z"
-  },
-  {
-   "id": "a319d5c6ffda",
-   "title": "How the Indian Ocean is linked to Europe's early-winter rain and storms",
-   "url": "https://phys.org/news/2026-10-indian-ocean-linked-europe-early.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-29T01:00:06Z",
-   "summary": "When we think about Europe's winter weather, the Indian Ocean is probably not the first place we look. We might picture Atlantic storms, cold air arriving from the north or rain sweeping across the Mediterranean.",
-   "topics": [
-    "Oceans & Sea Level"
-   ],
-   "first_seen": "2026-10-29T17:16:25Z"
   }
  ]
 }
