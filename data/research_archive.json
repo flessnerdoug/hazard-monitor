@@ -1,6 +1,46 @@
 {
  "items": [
   {
+   "id": "4f8a60e64187",
+   "title": "Why the world’s best coffee could taste worse in the future",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075917.htm",
+   "source": "ScienceDaily",
+   "kind": "news",
+   "published": "2027-01-01T14:09:49Z",
+   "summary": "Climate change could make coffee less flavorful, with rising nighttime temperatures and drought stress threatening the quality and market value of specialty beans. However, certain Ethiopian coffee varieties appear surprisingly resilient, offering hope for growers and coffee lovers alike.",
+   "topics": [
+    "Drought & Water"
+   ],
+   "first_seen": "2027-01-01T18:41:12Z"
+  },
+  {
+   "id": "f9a3f902334c",
+   "title": "Old solar panels find new life in school classrooms",
+   "url": "https://yaleclimateconnections.org/2027/01/old-solar-panels-find-new-life-in-school-classrooms/",
+   "source": "Yale Climate Connections",
+   "kind": "news",
+   "published": "2027-01-01T11:59:00Z",
+   "summary": "In Pennsylvania, people are turning retired solar panels into kits that help students learn about electricity and renewable energy.",
+   "topics": [
+    "Emissions & Policy"
+   ],
+   "first_seen": "2027-01-01T18:41:12Z"
+  },
+  {
+   "id": "674a4eda4597",
+   "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+   "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+   "source": "Carbon Brief",
+   "kind": "news",
+   "published": "2027-01-01T06:00:00Z",
+   "summary": "UK electricity demand rose for the third year in a row in 2026, after electric vehicle (EV) use surged, data… The post Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026 appeared first on Carbon Brief .",
+   "topics": [
+    "Heat",
+    "Emissions & Policy"
+   ],
+   "first_seen": "2027-01-01T18:41:12Z"
+  },
+  {
    "id": "5c6908747aae",
    "title": "California storms force Rose Parade delay as worst yet to come",
    "url": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html",
@@ -15,6 +55,20 @@
    "first_seen": "2026-12-31T18:21:27Z"
   },
   {
+   "id": "3cf9466e5584",
+   "title": "Resolving Retained Thin Sea Ice at Kilometer Scales in Ross Sea Coastal Polynyas",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125877?af=R",
+   "source": "Geophysical Research Letters",
+   "kind": "research",
+   "published": "2026-12-31T17:17:43Z",
+   "summary": "",
+   "topics": [
+    "Ice & Polar",
+    "Oceans & Sea Level"
+   ],
+   "first_seen": "2027-01-01T18:41:12Z"
+  },
+  {
    "id": "808dce556185",
    "title": "In a boost to renewables, grid-scale batteries boomed in 2026",
    "url": "https://yaleclimateconnections.org/2026/12/in-a-boost-to-renewables-grid-scale-batteries-boomed-in-2026/",
@@ -26,6 +80,19 @@
     "Emissions & Policy"
    ],
    "first_seen": "2026-12-31T18:21:27Z"
+  },
+  {
+   "id": "66bd07d60736",
+   "title": "Background Sea Ice Conditions Modulate Long‐Term Changes in Arctic Sea Ice Interannual Variability",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL123026?af=R",
+   "source": "Geophysical Research Letters",
+   "kind": "research",
+   "published": "2026-12-31T10:38:30Z",
+   "summary": "",
+   "topics": [
+    "Ice & Polar"
+   ],
+   "first_seen": "2027-01-01T18:41:12Z"
   },
   {
    "id": "b1b8972a860a",
@@ -14174,292 +14241,6 @@
    "summary": "A University of Massachusetts Amherst-led research team has discovered that weaker rock in mountain landscapes erodes three times faster than harder rock—even on gentler slopes—and is one of the main attributes governing mountain erosion.",
    "topics": [],
    "first_seen": "2026-10-31T15:56:38Z"
-  },
-  {
-   "id": "134d23d90640",
-   "title": "A decade of carbon dioxide data from space gets an upgrade",
-   "url": "https://phys.org/news/2026-10-decade-carbon-dioxide-space.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-30T18:40:08Z",
-   "summary": "Every day, two NASA space instruments known as the Orbiting Carbon Observatory-2 and -3 (OCO-2 and OCO-3) capture more than a million observations of sunlight reflecting off Earth's surface.",
-   "topics": [
-    "Emissions & Policy"
-   ],
-   "first_seen": "2026-10-31T15:56:38Z"
-  },
-  {
-   "id": "765c0df7e58d",
-   "title": "Q&A: Deep learning–enhanced air quality monitoring achieved using satellite data",
-   "url": "https://phys.org/news/2026-10-qa-deep-learningenhanced-air-quality.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-30T18:00:09Z",
-   "summary": "A doctoral dissertation by Andrea Porcheddu, MSc in the field of Technical Physics will be examined at the Faculty of Science, Forestry and Technology, Kuopio campus.",
-   "topics": [
-    "Forecasting & AI",
-    "Air Quality"
-   ],
-   "first_seen": "2026-10-31T15:56:38Z"
-  },
-  {
-   "id": "305c02e3a274",
-   "title": "The internal variability modulates marine heatwave duration changes by day-to-day ocean memory in the recent decades",
-   "url": "https://doi.org/10.1175/jcli-d-26-0002.1",
-   "source": "Journal of Climate",
-   "kind": "research",
-   "published": "2026-10-30T16:19:22Z",
-   "summary": "The duration of marine heatwaves (MHWs) determines the cumulative thermal stress imposed on marine organisms, thereby strongly influencing the severity of ecological consequences.",
-   "topics": [
-    "Heat",
-    "Oceans & Sea Level"
-   ],
-   "first_seen": "2026-10-30T16:55:19Z"
-  },
-  {
-   "id": "5dbdbd3b0407",
-   "title": "Influence of the Southern Indian Ocean Dipole on Interannual Variability in the Intensity of the South Asian Subtropical Westerly Jet in Boreal Winter",
-   "url": "https://doi.org/10.1175/jcli-d-26-0354.1",
-   "source": "Journal of Climate",
-   "kind": "research",
-   "published": "2026-10-30T16:19:21Z",
-   "summary": "In boreal winter, orographic blocking by the Iranian Plateau and Tibetan Plateau splits the upper-tropospheric westerly jet and gives rise to the South Asian subtropical westerly jet (SAJ) along the southern flank of the two plateaus.",
-   "topics": [
-    "Oceans & Sea Level"
-   ],
-   "first_seen": "2026-10-30T16:55:19Z"
-  },
-  {
-   "id": "a7414943e5c0",
-   "title": "From A-Train to EarthCARE: A Workshop on Advancing Science with Multidecadal Satellite Observations of Aerosols, Clouds, Precipitation, and Radiation",
-   "url": "https://doi.org/10.1175/bams-d-26-0316.1",
-   "source": "Bulletin of the AMS",
-   "kind": "research",
-   "published": "2026-10-30T15:49:03Z",
-   "summary": "",
-   "topics": [
-    "Rain & Flooding",
-    "Forecasting & AI",
-    "Air Quality"
-   ],
-   "first_seen": "2026-10-30T16:55:19Z"
-  },
-  {
-   "id": "cdc0a743ca42",
-   "title": "Potential Depictions of Noctilucent Clouds in William Ascroft’s Sketches in 1884",
-   "url": "https://doi.org/10.1175/bams-d-26-0095.1",
-   "source": "Bulletin of the AMS",
-   "kind": "research",
-   "published": "2026-10-30T15:49:03Z",
-   "summary": "Noctilucent clouds (NLCs) are the highest clouds in Earth’s atmosphere and occur at an altitude of about 83 km in the polar summer mesopause region. According to the current understanding, the first known observations of NLCs took place in the Northern Hemisphere in the summer of 1885.",
-   "topics": [],
-   "first_seen": "2026-10-30T16:55:19Z"
-  },
-  {
-   "id": "779a1c92f13d",
-   "title": "Deepening Mechanistic Understanding of Land Climate",
-   "url": "https://doi.org/10.1175/bams-d-26-0341.1",
-   "source": "Bulletin of the AMS",
-   "kind": "research",
-   "published": "2026-10-30T15:49:01Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-10-30T16:55:19Z"
-  },
-  {
-   "id": "beda487cbc78",
-   "title": "Advancing Space Geodetic Capacity across Africa through Open Training and Collaborative Learning—The Geodesy for a Resilient Africa Summer School",
-   "url": "https://doi.org/10.1175/bams-d-26-0286.1",
-   "source": "Bulletin of the AMS",
-   "kind": "research",
-   "published": "2026-10-30T15:48:32Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-10-30T16:55:19Z"
-  },
-  {
-   "id": "a57a88fb7389",
-   "title": "Snowfall and clouds may slow East Antarctic ice loss in a warmer world",
-   "url": "https://phys.org/news/2026-10-snowfall-clouds-east-antarctic-ice.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-30T14:40:08Z",
-   "summary": "A new modeling study, published in the journal Nature Climate Change, suggests that the East Antarctic Ice Sheet may be more resilient to extreme long-term warming than previously estimated.",
-   "topics": [
-    "Snow & Winter",
-    "Ice & Polar"
-   ],
-   "first_seen": "2026-10-30T16:55:19Z"
-  },
-  {
-   "id": "a6bfd940a4a6",
-   "title": "The asteroid killed the dinosaurs. Why did crocodiles survive?",
-   "url": "https://www.sciencedaily.com/releases/2026/10/261030002922.htm",
-   "source": "ScienceDaily",
-   "kind": "news",
-   "published": "2026-10-30T11:34:16Z",
-   "summary": "Scientists may have solved a 66-million-year-old mystery: how crocodiles survived the asteroid that wiped out the dinosaurs.",
-   "topics": [],
-   "first_seen": "2026-10-30T16:55:19Z"
-  },
-  {
-   "id": "8fa21019b010",
-   "title": "Unexpected Morphology and Dynamics of Lightning Continuing‐Current Channel as Seen in UV",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125258?af=R",
-   "source": "Geophysical Research Letters",
-   "kind": "research",
-   "published": "2026-10-30T11:06:23Z",
-   "summary": "",
-   "topics": [
-    "Severe Storms"
-   ],
-   "first_seen": "2026-10-31T15:56:38Z"
-  },
-  {
-   "id": "2d76d0562820",
-   "title": "Ancient corals reveal that El Niño events have gotten more extreme",
-   "url": "https://yaleclimateconnections.org/2026/10/ancient-corals-reveal-that-el-nino-events-have-gotten-more-extreme/",
-   "source": "Yale Climate Connections",
-   "kind": "news",
-   "published": "2026-10-30T10:59:00Z",
-   "summary": "Researchers analyzed the chemical composition of coral skeletons to study how the Pacific Ocean has changed over thousands of years.",
-   "topics": [
-    "Oceans & Sea Level",
-    "El Niño & La Niña"
-   ],
-   "first_seen": "2026-10-30T16:55:19Z"
-  },
-  {
-   "id": "05f04c1ad0ac",
-   "title": "Seasonal Modulation of ENSO Teleconnections to Horn of Africa Rainfall",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL123196?af=R",
-   "source": "Geophysical Research Letters",
-   "kind": "research",
-   "published": "2026-10-30T10:54:17Z",
-   "summary": "",
-   "topics": [
-    "Rain & Flooding",
-    "El Niño & La Niña"
-   ],
-   "first_seen": "2026-10-31T15:56:38Z"
-  },
-  {
-   "id": "722d297baac7",
-   "title": "Atmospheric stabilization of the East Antarctic ice sheet under warming",
-   "url": "https://doi.org/10.1038/s41558-026-02791-x",
-   "source": "Nature Climate Change",
-   "kind": "research",
-   "published": "2026-10-30T10:01:49Z",
-   "summary": "Most coupled Earth system models do not include fully interactive ice sheets, introducing uncertainty in future projections of polar climate and global sea level.",
-   "topics": [
-    "Ice & Polar",
-    "Oceans & Sea Level"
-   ],
-   "first_seen": "2026-10-30T16:55:19Z"
-  },
-  {
-   "id": "6994e28b7876",
-   "title": "Fire pollution killed 3,560 people in Indonesia in September: Report",
-   "url": "https://phys.org/news/2026-10-pollution-people-indonesia-september.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-30T09:30:05Z",
-   "summary": "Pollution from smoke emitted by months of wildfires across Indonesia caused an estimated 3,560 deaths in the vast Southeast Asian archipelago in September, according to a new study.",
-   "topics": [
-    "Wildfire & Smoke"
-   ],
-   "first_seen": "2026-10-30T16:55:19Z"
-  },
-  {
-   "id": "6ecb55afecad",
-   "title": "Scientists confirm global warming is accelerating faster than ever recorded",
-   "url": "https://www.sciencedaily.com/releases/2026/10/261027231200.htm",
-   "source": "ScienceDaily",
-   "kind": "news",
-   "published": "2026-10-30T03:50:51Z",
-   "summary": "Earth is warming faster than ever recorded, with scientists detecting a major acceleration in global temperatures since around 2015. A new study reveals that the warming rate has surged to approximately 0.35°C per decade, nearly double the average pace observed from 1970 to 2015.",
-   "topics": [],
-   "first_seen": "2026-10-30T16:55:19Z"
-  },
-  {
-   "id": "beb6cc7ea08b",
-   "title": "Using machine learning to build safer cities",
-   "url": "https://phys.org/news/2026-10-machine-safer-cities.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-29T23:40:01Z",
-   "summary": "In eThekwini, researchers have harnessed machine learning and satellite data to spot the city's most landslide-prone zones.",
-   "topics": [
-    "Forecasting & AI"
-   ],
-   "first_seen": "2026-10-30T16:55:19Z"
-  },
-  {
-   "id": "c10fd8be1598",
-   "title": "Faraway tectonic forces may have accelerated the Gulf of California rifting",
-   "url": "https://phys.org/news/2026-10-faraway-tectonic-gulf-california-rifting.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-29T23:10:02Z",
-   "summary": "When the Baja California peninsula broke from mainland Mexico nearly 12 million years ago, it gave rise to the Gulf of California. New research suggests that this process of continental rifting was greatly accelerated due to tectonic forces on the opposite side of the Pacific Ocean.",
-   "topics": [
-    "Oceans & Sea Level"
-   ],
-   "first_seen": "2026-10-30T16:55:19Z"
-  },
-  {
-   "id": "c486ab1266e0",
-   "title": "Researchers observe the arrival of El Niño in Monterey Bay",
-   "url": "https://phys.org/news/2026-10-el-nio-monterey-bay.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-29T22:30:01Z",
-   "summary": "For more than 30 years, MBARI technology has recorded real-time data about Monterey Bay, from oceanographic conditions at the surface to biological surveys in the depths of Monterey Canyon.",
-   "topics": [
-    "Oceans & Sea Level",
-    "El Niño & La Niña"
-   ],
-   "first_seen": "2026-10-30T16:55:19Z"
-  },
-  {
-   "id": "bf18ab46b384",
-   "title": "Climate change effects on analogues of contrasting extratropical cyclones over the UK, Ireland and France",
-   "url": "https://doi.org/10.5194/wcd-7-2087-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-10-29T22:22:16Z",
-   "summary": "",
-   "topics": [
-    "Hurricanes & Tropical"
-   ],
-   "first_seen": "2026-10-29T17:16:25Z"
-  },
-  {
-   "id": "552d0160e979",
-   "title": "Waves alter Antarctic polynyas by breaking up surrounding sea ice",
-   "url": "https://phys.org/news/2026-10-antarctic-polynyas-sea-ice.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-29T22:20:02Z",
-   "summary": "Polynyas are one of Antarctica's great counterintuitive features: recurring areas of open water surrounded by vast expanses of sea ice. These unusual environments are hot spots for sea-ice production, ocean–atmosphere exchange and biological productivity.",
-   "topics": [
-    "Ice & Polar",
-    "Oceans & Sea Level"
-   ],
-   "first_seen": "2026-10-30T16:55:19Z"
-  },
-  {
-   "id": "95b455874d39",
-   "title": "Fresh as the microplastic-laden Sierra snow: Storms can deliver pollution to even remote locations",
-   "url": "https://phys.org/news/2026-10-fresh-microplastic-laden-sierra-storms.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-29T19:20:01Z",
-   "summary": "For the first time, UC Riverside scientists have measured how much microplastic pollution falls on the Sierra Nevada during snowstorms and were surprised to find significant amounts even in the most remote locations.",
-   "topics": [
-    "Snow & Winter"
-   ],
-   "first_seen": "2026-10-30T16:55:19Z"
   }
  ]
 }
