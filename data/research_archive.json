@@ -1,6 +1,67 @@
 {
  "items": [
   {
+   "id": "a0fe682f2f98",
+   "title": "Scientists finally found the ocean’s missing plastic, and it’s worse than we thought",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221234548.htm",
+   "source": "ScienceDaily",
+   "kind": "news",
+   "published": "2027-01-02T15:37:19Z",
+   "summary": "Scientists have discovered an estimated 27 million tons of nanoplastics in the North Atlantic Ocean, potentially solving one of the biggest mysteries surrounding global plastic pollution.",
+   "topics": [
+    "Oceans & Sea Level"
+   ],
+   "first_seen": "2027-01-02T17:14:21Z"
+  },
+  {
+   "id": "0ecf5d106b4e",
+   "title": "High potential for bold actions for blue carbon under the Paris Agreement",
+   "url": "https://doi.org/10.1038/s41558-026-02823-6",
+   "source": "Nature Climate Change",
+   "kind": "research",
+   "published": "2027-01-02T14:44:24Z",
+   "summary": "",
+   "topics": [
+    "Emissions & Policy"
+   ],
+   "first_seen": "2027-01-02T17:14:21Z"
+  },
+  {
+   "id": "6690e53e0583",
+   "title": "Ambition disparity reveals unlocked blue carbon potential in the Paris Agreement",
+   "url": "https://doi.org/10.1038/s41558-026-02820-9",
+   "source": "Nature Climate Change",
+   "kind": "research",
+   "published": "2027-01-02T14:43:08Z",
+   "summary": "",
+   "topics": [
+    "Emissions & Policy"
+   ],
+   "first_seen": "2027-01-02T17:14:21Z"
+  },
+  {
+   "id": "b975be715761",
+   "title": "Distinct types of urban area require separate sets of climate solutions",
+   "url": "https://doi.org/10.1038/s41558-026-02803-w",
+   "source": "Nature Climate Change",
+   "kind": "research",
+   "published": "2027-01-02T14:42:39Z",
+   "summary": "",
+   "topics": [],
+   "first_seen": "2027-01-02T17:14:21Z"
+  },
+  {
+   "id": "b9ac859df53e",
+   "title": "A 4.1-billion-year-old meteorite reveals a time when Mars was more like Earth",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215225726.htm",
+   "source": "ScienceDaily",
+   "kind": "news",
+   "published": "2027-01-02T14:41:40Z",
+   "summary": "A rare 4.1-billion-year-old meteorite offers an unprecedented window into a warmer, wetter, and potentially habitable Mars. Its unusual chemical signatures reveal evidence of ancient water activity, providing valuable clues about when and where life might once have emerged on the Red Planet.",
+   "topics": [],
+   "first_seen": "2027-01-02T17:14:21Z"
+  },
+  {
    "id": "4f8a60e64187",
    "title": "Why the world’s best coffee could taste worse in the future",
    "url": "https://www.sciencedaily.com/releases/2026/12/261215075917.htm",
@@ -14193,54 +14254,6 @@
     "Emissions & Policy"
    ],
    "first_seen": "2026-11-02T20:36:18Z"
-  },
-  {
-   "id": "77080493f795",
-   "title": "COP17: Key outcomes agreed at the UN biodiversity conference in Yerevan",
-   "url": "https://www.carbonbrief.org/cop17-key-outcomes-agreed-at-the-un-biodiversity-conference-in-yerevan",
-   "source": "Carbon Brief",
-   "kind": "news",
-   "published": "2026-10-31T13:30:22Z",
-   "summary": "Countries have completed the first “global review” of their progress towards reversing nature loss by 2030 at the COP17 biodiversity… The post COP17: Key outcomes agreed at the UN biodiversity conference in Yerevan appeared first on Carbon Brief .",
-   "topics": [
-    "Emissions & Policy"
-   ],
-   "first_seen": "2026-10-31T15:56:38Z"
-  },
-  {
-   "id": "d6dff7d1d3b5",
-   "title": "Young Canadians focus on mental health at key climate trial",
-   "url": "https://phys.org/news/2026-10-young-canadians-focus-mental-health.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-31T11:00:07Z",
-   "summary": "At a landmark Canadian trial focused on the government's obligations to fight climate change, the young plaintiffs suing Ottawa over alleged policy failures have sought to focus attention on their mental health.",
-   "topics": [
-    "Health & Society"
-   ],
-   "first_seen": "2026-10-31T15:56:38Z"
-  },
-  {
-   "id": "68cdb4b1f734",
-   "title": "Large-scale drivers of compounding hot and dry events in three breadbasket regions",
-   "url": "https://doi.org/10.5194/wcd-7-2107-2026",
-   "source": "Weather and Climate Dynamics",
-   "kind": "research",
-   "published": "2026-10-30T22:09:21Z",
-   "summary": "",
-   "topics": [],
-   "first_seen": "2026-10-30T16:55:19Z"
-  },
-  {
-   "id": "73f6ee1dbbd4",
-   "title": "Hidden erosion: Study reveals soft mountain rock erodes three times faster than hard rock—with climate implications",
-   "url": "https://phys.org/news/2026-10-hidden-erosion-reveals-soft-mountain.html",
-   "source": "Phys.org",
-   "kind": "news",
-   "published": "2026-10-30T20:40:01Z",
-   "summary": "A University of Massachusetts Amherst-led research team has discovered that weaker rock in mountain landscapes erodes three times faster than harder rock—even on gentler slopes—and is one of the main attributes governing mountain erosion.",
-   "topics": [],
-   "first_seen": "2026-10-31T15:56:38Z"
   }
  ]
 }
